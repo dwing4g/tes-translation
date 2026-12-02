@@ -31251,20 +31251,20 @@ End yarnarScript"
  INFO.PNAM [00]
  INFO.NNAM "20901204871686511697$00"
  INFO.DATA [04 00 00 00 00 00 00 00 FF FF FF 00]
- INFO.NAME "瑞多然家族：奉命前往莫文府邸"
+ INFO.NAME "瑞多然家族：前往莫尔凡府邸的任务"
  INFO.QSTN [01]
 -INFO
  INFO.INAM "20901204871686511697$00"
  INFO.PNAM "1466622823306351020$00"
  INFO.NNAM "227364322170425612$00"
  INFO.DATA [04 00 00 00 0A 00 00 00 FF FF FF 00]
- INFO.NAME "布拉拉·莫文府邸让我把灰烬雕像从蟹骨西边的莫文府邸带到奥德'汝因神殿洛罗斯·萨拉诺那里，并让他毁掉它。"
+ INFO.NAME "布拉拉·莫尔凡让我把灰烬雕像从蟹骨西边的莫尔凡府邸带到奥德'汝因神殿洛罗斯·萨拉诺那里，并让他毁掉它。"
 -INFO
  INFO.INAM "3038565181222426711$00"
  INFO.PNAM "227364322170425612$00"
  INFO.NNAM [00]
  INFO.DATA [04 00 00 00 64 00 00 00 FF FF FF 00]
- INFO.NAME "布拉拉·莫文感谢我摧毁了灰烬雕像。"
+ INFO.NAME "布拉拉·莫尔凡感谢我摧毁了灰烬雕像。"
  INFO.QSTF [01]
 -DIAL
  DIAL.NAME "HR_ArobarKidnap$00"
@@ -33591,7 +33591,7 @@ End yarnarScript"
  INFO.PNAM "1907916974202594687$00"
  INFO.NNAM "20243125421355232246$00"
  INFO.DATA [04 00 00 00 05 00 00 00 FF FF FF 00]
- INFO.NAME "由于我杀害了一名瑞多然顾问，莫文说其他议员绝不会同意任命我为统谏使。 {咨询}"
+ INFO.NAME "由于我杀害了一名瑞多然顾问，莫尔凡说其他议员绝不会同意任命我为统谏使。 {咨询}"
 -DIAL
  DIAL.NAME "B5_LlethriHort$00"
  DIAL.DATA [04]
@@ -35576,7 +35576,7 @@ End yarnarScript"
  INFO.PNAM "15453285726824535$00"
  INFO.NNAM "229703099213055695$00"
  INFO.DATA [04 00 00 00 05 00 00 00 FF FF FF 00]
- INFO.NAME "为了更进一步，我必须建立一个堡垒来巩固哈拉鲁家族。我应该前往巴尔莫拉的哈拉鲁议会大厅，与堡垒建造者唐多斯·钻勒交谈。 {力量}"
+ INFO.NAME "为了更进一步，我必须建立一座堡垒来巩固哈拉鲁家族。我应该前往巴尔莫拉的哈拉鲁议会大厅，与堡垒建造者唐多斯·钻勒交谈。 {力量}"
 -INFO
  INFO.INAM "21482303261099531257$00"
  INFO.PNAM "116506408216839488$00"
@@ -64809,7 +64809,7 @@ Journal town_Vivec 5"
  INFO.NNAM "2425214692809324492$00"
  INFO.DATA [00 00 00 00 1E 00 00 00 FF FF FF 00]
  INFO.ONAM "galar rothan$00"
- INFO.NAME "卢妮拉·勒兰说，她在锻莫遗迹里看到了一些防御措施，她想融入到她的下一个堡垒里。"
+ INFO.NAME "卢妮拉·勒兰说，她在锻莫遗迹里看到了一些防御措施，她想融入到她的下一座堡垒里。"
 -INFO
  INFO.INAM "2425214692809324492$00"
  INFO.PNAM "15502249981206313375$00"
@@ -66703,7 +66703,7 @@ Journal town_Vivec 5"
  INFO.DATA [00 00 00 00 1E 00 00 00 FF FF FF 00]
  INFO.FNAM "Redoran$00"
  INFO.ANAM "Ald-ruhn$00"
- INFO.NAME "莫文府邸被尸化怪物占领了。我还以为他们逃不出幽魂屏障呢。"
+ INFO.NAME "莫尔凡府邸被尸化怪物占领了。我还以为他们逃不出幽魂屏障呢。"
  INFO.SCVR "02sX4Random100"
  INFO.INTV [46 00 00 00]
  #0: Global-short Random100 < 70
