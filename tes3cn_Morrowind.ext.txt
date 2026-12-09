@@ -85222,7 +85222,7 @@ Jeanne thanked me for my help, and rewarded me well for my efforts.
 
 > INFO.NAME eb_deed 2159810269257649
 I've heard rumors that Alusaron, a smith in the Foreign Quarter of Vivec, has been losing a lot of business, and his nearest competitor recently got a big contract.
-我听说有传言说，维威克外邦区的铁匠铺阿鲁萨隆最近生意大不如前，他最近的竞争对手得到了一份大合同。
+我听说有传言说，维威克外邦区的铁匠阿鲁萨隆最近生意大不如前，他最近的竞争对手得到了一份大合同。
 
 > INFO.NAME eb_deed 3378110026759332
 Alusaron has been having some problems of late with his shop. He has been losing a good deal of business to Ralen Tilvur, a competing smith in the Foreign Quarter of Vivec.
@@ -134518,7 +134518,7 @@ Why are you here, Hortator? Take the battle to our enemies, the Sixth House and 
 
 > INFO.NAME greeting 5 82512034256356453
 I trust Athyn Sarethi's judgement. I will support you as the Redoran Hortator.
-我相信艾辛·萨雷提的判断力，作为瑞多然统谏使，我会支持你的。
+我相信艾辛·萨雷提的判断。我会支持你成为瑞多然统谏使。
 
 > INFO.NAME greeting 5 16251322258068901
 As a councilor of House Redoran, I am a very busy man. I hope this is important.
@@ -134566,7 +134566,7 @@ What can I do for you, Hortator?
 
 > INFO.NAME greeting 5 19938273822762515665
 I will give you my support as the Redoran Hortator. I will try to use my influence with the other councilors.
-我会以瑞多然统谏使的身份支持你。我会尽量利用我对其他议员的影响力。
+我会支持你成为瑞多然统谏使。我会尽力动用我的影响力说服其他议员。
 
 > INFO.NAME greeting 5 23872452874788287
 I am Athyn Sarethi, a councilor of House Redoran. What can I do for you?
@@ -134786,7 +134786,7 @@ Did my son arrive safely at the Koal Cave?
 
 > INFO.NAME greeting 5 116959856114234640
 I am Tuveso Beleth, and this is my son, Deval. I am a smith of House Redoran.
-我是图维索·贝莱斯，这是我儿子德瓦尔·贝莱斯。我是瑞多然家族的铁匠铺。
+我是图维索·贝莱斯，这是我儿子德瓦尔·贝莱斯。我是瑞多然家族的铁匠。
 
 > INFO.NAME greeting 5 2128531722165943961
 Hello again, %PCName. What can I do for you?
@@ -140302,7 +140302,7 @@ Welcome, %PCName. I'm %Name. This is the fishing village of Ald Velothi. Can I h
 
 > INFO.NAME greeting 9 18696176822029015
 This is Ald Velothi, outlander. Looking for someone in particular? You need services? Or are you looking for some specific place?
-我是奥德-维洛提，外地人。在找某个特定的人吗？需要服务吗？还是在找某个特别的地点？
+这里是奥德-维洛提，外地人。在找某个特定的人吗？需要服务吗？还是在找某个特别的地点？
 
 > INFO.NAME greeting 9 274125546349017383
 What brings you to Ald Velothi, stranger? Looking for a good time? You won't find it here.
@@ -140318,7 +140318,7 @@ Ald Velothi. You're looking at it, stranger. It's not very big, as you can see. 
 
 > INFO.NAME greeting 9 310111353469141139
 This is Ald Velothi, stranger. It's just a little fishing village up here on the edge of the world. Can I help you?
-这就是陌生人里的奥德-维洛提，这里只是个小渔村。在世界的边缘。有什么事吗？
+这里是奥德-维洛提，陌生人。这里只是个小渔村。在世界的边缘。有什么事吗？
 
 > INFO.NAME greeting 9 1359342322314428097
 Welcome to Ald Velothi, outlander. I don't believe I've seen you around here before. What can I do for you?
@@ -146026,7 +146026,7 @@ I'm glad you didn't resort to violence.
 
 > INFO.NAME code book 18434310311958528613
 These orders you've been given seem okay with me. Just try not to kill Sottilde to get that book. I've heard she's a pushover. I'm sure you can convince her to hand it over.
-我对你的指示没意见，只是尽量不要为了得到那本书而杀了索提尔德。我听说她很难对付。我相信你能说服她交出那本书的。
+我对你得到的指示没意见，只不过尽量别为了拿到那本书而杀了索提尔德。我听说她挺好说话的，你肯定能说服她交出那本书。 
 
 > INFO.NAME code book 104192271555732400
 Look, you've got the book. Just leave me alone. It won't do you any good, anyway.
@@ -149890,7 +149890,7 @@ I am a trader, a general merchant. I travel, look for opportunities to make a pr
 
 > INFO.NAME my trade 2994039581074732093
 I am a smith. I make, sell, and repair weapons and armor. I can tell you about the basic armor styles and weapon types. I can also tell you how to take care of worn weapons and worn armor, and sell you the armorer tools you need. I also repair weapons and armor, for a fee.
-我是一名铁匠铺主。我制造、出售和修理武器和盔甲。我可以告诉你基本的盔甲样式和武器种类。我还可以告诉你如何通过修理保养磨损的武器和破旧的盔甲，并向你出售所需的盔甲工具。我还可以收费修理武器和盔甲。 {需要}
+我是一名铁匠。我制造、出售和修理武器和盔甲。我可以告诉你基本的盔甲样式和武器种类。我还可以告诉你如何通过修理保养磨损的武器和破旧的盔甲，并向你出售所需的盔甲工具。我还可以收费修理武器和盔甲。 {需要}
 
 > INFO.NAME my trade 16121119831397932765
 I am a slave, sera. I serve my owner and master as commanded. I clean, prepare food, fetch and carry, do the shopping and marketing, and do other tasks too tiresome or menial for my master.
@@ -150966,7 +150966,7 @@ Mebestien Ence, the Breton, he's a trader, deals in a bit of everything. Uulerni
 
 > INFO.NAME services 1529690363068611610
 Services like trainers and tradesmen are in the northwest tower. We call it the Services Tower. Who wouldn't? Milar Maryon is our healer. Alenus Vendu is an enchanter. An Altmer, Andil, is our apothecary, and Mirvon Andrethi is a monk. If you need traders, smiths, or other services, the village of Vos is close by to the east, and Tel Mora, the tower of Mistress Dratha, has a larger settlement with many merchants and tradesmen.
-训练师和商人等服务区在西北塔楼。我们称之为塔楼服务区。谁不想呢？米拉尔·马里昂是我们的治疗师。阿莱娜斯·文杜是一名附魔师。傲特莫安迪尔是我们的药剂师，米尔文·安德雷提是修道士。如果你需要商人、铁匠铺或其他服务，沃斯村就在东边附近，而泰尔-莫拉，也就是德拉萨夫人的塔楼服务区，有一个更大的定居点，里面有许多商人和贸易商。
+训练师和商人等服务区在西北塔楼。我们称之为塔楼服务区。谁不想呢？米拉尔·马里昂是我们的治疗师。阿莱娜斯·文杜是一名附魔师。傲特莫安迪尔是我们的药剂师，米尔文·安德雷提是修道士。如果你需要商人、铁匠铺或其它服务，沃斯村就在东边附近，而泰尔-莫拉，也就是德拉萨夫人的塔楼服务区，有一个更大的定居点，里面有许多商人和贸易商。
 
 > INFO.NAME services 31644168978961655
 Thanks to Master Aryon, now we have a Tribunal priest, Eldrilu Dalen, at the Vos Chapel, and a new tradehouse, the Varo Tradehouse. Burcanius Varo can rent you beds there, and sell food and sundries. And at Tel Vos, Master Aryon has a healer, enchanter, apothecary, and monk who provide services to Telvanni. Master Aryon says we are all his clients, and we can come get services at Tel Vos whenever we want.
@@ -150990,7 +150990,7 @@ Get food and rooms from Sethan's Tradehouse. Galen Berer sells and repairs armor
 
 > INFO.NAME services 2976914359150945474
 Public services, including an enchanter, a smith, a trader, and an apothecary, lie northeast of the tower. There's a publican at the Plot and Plaster tradehouse, and a Mages Guild member in residence there who offers training. Savile Imayn runs the Festival Slave Market northwest of the tower. At Tel Aruhn tower itself, we have an apothecary, alchemist, enchanter, healer, all House Telvanni retainers. Daynas Darys is the shipmaster for the docks to the south.
-公共服务区，包括一名附魔师、一名铁匠铺、一名贸易商和一名药剂师，位于塔楼的东北方向。阴谋与膏药贸易行有一名公会成员，还有一名法师公会成员在那里居住并提供训练。萨维尔·伊曼在塔楼西北方经营节日奴隶市场。泰尔-阿汝因塔楼本身有药剂师、炼金术士、附魔师和治疗师，他们都是泰瓦尼家族的家臣。黛娜丝·达里斯是南面码头的船长。
+公共服务区，包括一名附魔师、一名铁匠、一名贸易商和一名药剂师，位于塔楼的东北方向。阴谋与膏药贸易行有一名公会成员，还有一名法师公会成员在那里居住并提供训练。萨维尔·伊曼在塔楼西北方经营节日奴隶市场。泰尔-阿汝因塔楼本身有药剂师、炼金术士、附魔师和治疗师，他们都是泰瓦尼家族的家臣。黛娜丝·达里斯是南面码头的船长。
 
 > INFO.NAME services 322422437341418749
 For Temple services, go to the Suran Temple. For services for House Hlaalu retainers and kin, go to Oran Manor. Our local tradesmen and trainers include Dranas Sarathram at the Suran Slave Market, Garothmuk gro-Muzg$FAb the smith, Ibarnadad Assirnarari the apothecary, Goldyn Belaram the pawnbroker, Verara Rendo the clothier, Ranosa Gilvayn the trader, and Ralds Oril the trader.
@@ -151010,7 +151010,7 @@ Some Telvanni and Temple services are available at Council Hall; other Telvanni 
 
 > INFO.NAME services 279211377419581643
 Saetring the Nord is our local independent smith, and Vasesius Viciulus is a trader. The slaver trader is Zabarbael. The Temple faithful will find a monk, healer, and apothecary at Molag Mar Temple. Redoran retainers and kin have their own smith, drillmaster, trader, and savant with the Redoran garrison.
-诺德人赛灵是当地的独立铁匠，瓦塞西乌斯·维库卢斯是一名贸易商。奴隶贸易商是扎巴贝尔尔。信仰神殿的信徒可以在莫拉格-玛尔神殿找到僧侣、治疗师和药剂师。瑞多然的家臣和亲属在瑞多然驻军中有自己的铁匠铺、教官、贸易商与学者。
+诺德人赛灵是当地的独立铁匠，瓦塞西乌斯·维库卢斯是一名贸易商。奴隶贸易商是扎巴贝尔尔。信仰神殿的信徒可以在莫拉格-玛尔神殿找到僧侣、治疗师和药剂师。瑞多然的家臣和亲属在瑞多然驻军中有自己的铁匠、教官、贸易商与学者。
 
 > INFO.NAME services 168363113941948225
 We have several priests -- two at the Tower shrine and one at the Maar Gan Outpost. We also have a Redoran smith, master-at-arms, drillmaster, and scout at the Outpost. Manse Andus at the Andus Tradehouse rents rooms and sells food and sundries.
@@ -151038,7 +151038,7 @@ House Redoran maintains a hostel with beds, food, and sundries in the Tower of D
 
 > INFO.NAME services 716021976685527181
 Agning is the publican of the Six Fishes; he rents beds and sells food and sundries. The Imperial cult shrine services include a priest, healer, monk, enchanter, apothecary, trader, and savant. The Imperial Legion services of the Hawkmoth Legion Garrison include a healer, smith, master-at-arms, scout, trader, chaplain, and battlemage. For other services, visit Vivec City -- the Foreign Quarter, in particular, for Fighters Guild and Mages Guild services, and the Great House compounds for kin and retainers.
-艾格宁是六鱼的老板；他出租床位，出售食物和杂物。帝国教团圣祠的服务人员包括牧师、医士、僧侣、附魔师、药剂师、贸易商和学者。鹰蛾军团驻军的帝国军团服务包括治疗师、铁匠铺、武器大师、斥候、贸易商、牧师和战斗法师。如需其他服务，请访问维威克城——特别是外邦区的战士公会和法师公会服务，以及大家族行政区的亲属和家臣服务。 {帝国人}
+艾格宁是六鱼的老板；他出租床位，出售食物和杂物。帝国教团圣祠的服务人员包括牧师、医士、僧侣、附魔师、药剂师、贸易商和学者。鹰蛾军团驻军的帝国军团服务包括治疗师、铁匠、武器大师、斥候、贸易商、牧师和战斗法师。如需其他服务，请访问维威克城——特别是外邦区的战士公会和法师公会服务，以及大家族行政区的亲属和家臣服务。 {帝国人}
 
 > INFO.NAME services 25879152062699229239
 This is a private plantation. But some people may be willing to train you on the side. Drillmaster Arver Rethul, Scout Suvryn Doves, Master-at-Arms Ivrosa Verethi, and Savant Guldrise Dralor have shacks in the western part of the compound.
