@@ -65291,7 +65291,7 @@ Journal town_Vivec 5"
  INFO.PNAM "119292668938188446$00"
  INFO.NNAM "1091125581126610899$00"
  INFO.DATA [00 00 00 00 00 00 00 00 FF FF FF 00]
- INFO.NAME "我听说你触犯了法律。你为什么不付钱给地方法官？你知道你欠钱，为什么不还呢？ {认识你}"
+ INFO.NAME "我听说你触犯了法律。你为什么不付钱给地方官？你知道你欠钱，为什么不还呢？ {认识你}"
  INFO.SCVR "01433"
  INFO.INTV [64 00 00 00]
  #0: Function-PC_Clothing_Modifier >= 100
