@@ -31,7 +31,7 @@ local discoverCursor = 0
 local discoverPerFrame = 4
 local workList = {}
 local pending = {}
-local actorData = {} -- async refreshed {barOffset, currentHealth, maxHealth, isDead, stanceFilter, actorScale, model}
+local actorData = {} -- async refreshed {barOffset, currentHealth, maxHealth, isDead, stanceFilter, actorScale, model, stealthAlpha}
 local crosshairFilter = false
 local cameraPos = camera.getPosition()
 local nowSim = core.getSimulationTime()
@@ -47,6 +47,7 @@ local statFetchers = {
 	magickaStat = function(a) return types.Actor.stats.dynamic.magicka(a) end,
 	activeSpells = function(a) return types.Actor.activeSpells(a) end,
 	activeEffects = function(a) return types.Actor.activeEffects(a) end,
+	levelStat = function(a) return types.Actor.stats.level(a) end,
 }
 local function cachedStat(actor, key)
 	local id = actor.id
@@ -84,7 +85,16 @@ local function refreshActor(actor)
 	if ONLY_IN_COMBAT and types.Actor.getStance(actor) == types.Actor.STANCE.Nothing and (not AI_DB[id] or math.max(AI_DB[id].Combat, AI_DB[id].Pursue) < nowSim-1) then
 		stanceFilter = false
 	end
-	if not ((c or not isDead) and (stanceFilter or (DAMAGED_ACTORS and currentHealth ~= maxHealth) or checkBuffs(actor, "debuffs") or crosshairFilter == true or crosshairFilter == actor or ALWAYS_SHOW_NAME)) then
+	local stealthAlpha = 1
+	if actor ~= self.object then
+		local effects = cachedStat(actor, "activeEffects")
+		if effects:getEffect("invisibility").magnitude > 0 then
+			stealthAlpha = 0
+		else
+			stealthAlpha = math.min(1, math.max(0.04, 1.01 - effects:getEffect("chameleon").magnitude / 105))
+		end
+	end
+	if not (stealthAlpha > 0 and (c or not isDead) and (stanceFilter or (DAMAGED_ACTORS and currentHealth ~= maxHealth) or checkBuffs(actor, "debuffs") or crosshairFilter == true or crosshairFilter == actor or ALWAYS_SHOW_NAME)) then
 		pending[id] = nil
 		actorData[id] = nil
 		return
@@ -93,7 +103,7 @@ local function refreshActor(actor)
 	local actorPos = actor.position
 	local actorRecordId = actor.recordId
 	local actorScale = actor.scale
-	if not boxCache[actorRecordId] or math.random() < 0.015 then
+	if not boxCache[actorRecordId] or math.random() < 0.1 then
 		local npcRecord = types.NPC.record(actorRecordId)
 		if npcRecord then
 			if not boxCache[actorRecordId] then
@@ -178,7 +188,42 @@ local function refreshActor(actor)
 		local animPct = (c.deathTimer/0.75)^2
 		barOffset = c.lastBarOffset*(1-animPct) + c.lastBarOffset*0.8*animPct
 	end
+	
+	--local hugeness1 = (boxCache[actorRecordId][2].x+boxCache[actorRecordId][2].y)
+	--
+	local hugeness2 = 0.85
+	local hugeness3 = 0.85
+	local hugeness = 0.85--model and customScales[model] and customScales[model]/100 or 1
+	if model then
+		local height = boxCache[actorRecordId][2].z*2
+		if customHeights[model] then
+			height = math.max(height,customHeights[model])
+		end
+		if computedBoxes[model] then
+			height = math.max(height, computedBoxes[model][2].z)
+		end
+		height = height*actorScale
+		if height < 110 then
+			hugeness = 0.66 + height/323								
+		else
+			hugeness = 1 + 3*(1-0.7^((height-110)/215))
+		end
+		if computedBoxes[model] then
+			hugeness2 = (computedBoxes[model][2].x*computedBoxes[model][2].y*computedBoxes[model][2].z)^0.333 / 90
+			hugeness3 = (computedBoxes[model][2].x*computedBoxes[model][2].y)^0.333 / 90
+		else
+			hugeness2 = (boxCache[actorRecordId][2].x*boxCache[actorRecordId][2].y*boxCache[actorRecordId][2].z)^0.333 / 90
+			hugeness3 = (boxCache[actorRecordId][2].x*boxCache[actorRecordId][2].y)^0.5 / 90
+		end
+	end
+		
+	hugeness = 0.3 + hugeness/4 + hugeness2/4 + hugeness3/4 + math.log10(maxHealth/10)/4
+	if model then
+		hugeness = hugeness + (customScales[model] or 0)
+	end
+	
 	actorData[id] = {
+		hugeness = hugeness,
 		barOffset = barOffset,
 		currentHealth = currentHealth,
 		maxHealth = maxHealth,
@@ -186,6 +231,7 @@ local function refreshActor(actor)
 		stanceFilter = stanceFilter,
 		actorScale = actorScale,
 		model = model,
+		stealthAlpha = stealthAlpha,
 	}
 end
 
@@ -547,8 +593,8 @@ local function update(c,currentHealth,maxHealth,sizeMult)
 		HPBAR_COL = util.color.rgb(unpackV3(NEUTRAL_COL:asRgb()*healthPct+NEUTRAL_DAMAGED_COL:asRgb()*(1-healthPct)))
 	end
 	if c.reactionCache == nil then c.reactionCache = reaction end
-	local playerLevel = types.Actor.stats.level(self).current
-	local level = types.Actor.stats.level(c.actor).current
+	local playerLevel = cachedStat(self.object, "levelStat").current
+	local level = cachedStat(c.actor, "levelStat").current
 	if (LEVEL ~= "hidden" or BORDER_COLOR == "relative level") and c.actor ~= self.object then
 		if LEVEL == "color-coded" or BORDER_COLOR == "relative level" then
 			local r = math.max(0,math.min(1,1-(playerLevel-level)/LEVEL_COLOR_RANGE))
@@ -1300,6 +1346,7 @@ local function onFrame(dt)
 						raytracing[actor.id].lastHit = 0
 						raytracing[actor.id].actor = actor
 						raytracing[actor.id].failedHits = 0
+						raytracing[actor.id].occlusionAlpha = 0
 					end
 					raytracing[actor.id].healthPct = currentHealth/maxHealth
 					raytracing[actor.id].lastHealthUpdate = now
@@ -1309,47 +1356,16 @@ local function onFrame(dt)
 					local rayCheck = true
 					local raytracingAlphaMult = 1
 					if RAYTRACING then
-						if raytracing[actor.id].lastHit < now-1 then
+						local ray = raytracing[actor.id]
+						local occluded = ray.lastHit == 0 or ray.failedHits >= 2
+						ray.occlusionAlpha = math.max(0, math.min(1, ray.occlusionAlpha + (occluded and -dt or dt*3)))
+						raytracingAlphaMult = ray.occlusionAlpha
+						if raytracingAlphaMult <= 0 then
 							rayCheck = false
-						elseif raytracing[actor.id].lastHit < now-0.05 then
-							raytracingAlphaMult = 1-(now - raytracing[actor.id].lastHit)/1
 						end
 					end
 					if rayCheck then
-						--local hugeness1 = (boxCache[actorRecordId][2].x+boxCache[actorRecordId][2].y)
-						--
-						local hugeness2 = 0.85
-						local hugeness3 = 0.85
-						local hugeness = 0.85--model and customScales[model] and customScales[model]/100 or 1
-						if model then
-							local height = boxCache[actorRecordId][2].z*2
-							if customHeights[model] then
-								height = math.max(height,customHeights[model])
-							end
-							if computedBoxes[model] then
-								height = math.max(height, computedBoxes[model][2].z)
-							end
-							height = height*actorScale
-							if height < 110 then
-								hugeness = 0.66 + height/323								
-							else
-								hugeness = 1 + 3*(1-0.7^((height-110)/215))
-							end
-						end
-						if model then
-							if computedBoxes[model] then
-								hugeness2 = (computedBoxes[model][2].x*computedBoxes[model][2].y*computedBoxes[model][2].z)^0.333 / 90
-								hugeness3 = (computedBoxes[model][2].x*computedBoxes[model][2].y)^0.333 / 90
-							else
-								hugeness2 = (boxCache[actorRecordId][2].x*boxCache[actorRecordId][2].y*boxCache[actorRecordId][2].z)^0.333 / 90
-								hugeness3 = (boxCache[actorRecordId][2].x*boxCache[actorRecordId][2].y)^0.5 / 90
-							end
-						end
-							
-						hugeness = 0.3 + hugeness/4 + hugeness2/4 + hugeness3/4 + math.log10(maxHealth/10)/4
-						if model then
-							hugeness = hugeness + (customScales[model] or 0)
-						end
+						local hugeness = ad.hugeness
 						local offsetScale = 500/ viewPos_XYZ.z*SCALE
 						if offsetScale >1 then
 							offsetScale = 1 + 10.7*(1-0.75^((offsetScale-1)/3))
@@ -1427,7 +1443,7 @@ local function onFrame(dt)
 							end
 							if c.bar then
 								c.bar.layout.props.position = viewpPos
-								c.bar.layout.props.alpha = math.max(0,math.min(1, 1.1-(1.219^(c.deathTimer*5)-1) ))*raytracingAlphaMult
+								c.bar.layout.props.alpha = math.max(0,math.min(1, 1.1-(1.219^(c.deathTimer*5)-1) ))*raytracingAlphaMult*ad.stealthAlpha
 								c.bar.layout.props.size = v2(100*sizeMult+2,28*sizeMult+2)
 								updateBars[sizeMult] = c.bar
 							end
@@ -1487,6 +1503,7 @@ local function onFrame(dt)
 				local startPos = cameraPos
 				nearby.asyncCastRenderingRay(
 					async:callback(function(res)
+						if not raytracing[actorId] then return end
 						if not res.hit or res.hitObject and res.hitObject == raytracing[actorId].actor then
 							raytracing[actorId].lastHit = now
 							raytracing[actorId].failedHits = 0
@@ -1496,7 +1513,7 @@ local function onFrame(dt)
 							raytracing[actorId].lastHit = now
 							raytracing[actorId].failedHits = 0
 						end
-					end), 
+					end),
 					cameraPos,rayTarget )
 			end
 			if rayCounter >= raysPerTick then
@@ -1527,7 +1544,7 @@ local function offFrameTick()
 	async:newUnsavableSimulationTimer(0.001, offFrameCallback)
 	-- bar recompute: only actors rendered this frame, gated against the stale prune
 	buildBars()
-	-- refresh barOffset, currentHealth, maxHealth, isDead, stanceFilter, actorScale, model
+	-- refresh barOffset, currentHealth, maxHealth, isDead, stanceFilter, actorScale, model, stealthAlpha
 	if not barCache[nextRefresh] then
 		nextRefresh = nil
 	end
