@@ -1,5 +1,5 @@
 -TES3
- TES3.HEDR [66 66 A6 3F 00 00 00 00 54 61 6D 72 69 65 6C 20 52 65 62 75 69 6C 74 20 54 65 61 6D 00 00 00 00 00 00 00 00 00 00 00 00 46 61 63 74 69 6F 6E 20 46 69 6C 65 20 76 32 35 2E 30 35 0D 0A 0D 0A 49 6E 63 72 65 61 73 65 73 20 66 61 63 74 69 6F 6E 20 61 64 76 61 6E 63 65 6D 65 6E 74 20 72 65 71 75 69 72 65 6D 65 6E 74 73 2C 20 65 78 74 65 6E 64 73 20 54 65 6C 76 61 6E 6E 69 20 48 6F 72 74 61 74 6F 72 20 71 75 65 73 74 73 20 74 6F 20 6D 61 69 6E 6C 61 6E 64 20 63 6F 75 6E 63 69 6C 6F 72 73 20 61 6E 64 20 65 78 74 65 6E 64 73 20 4E 65 72 65 76 61 72 69 6E 65 20 71 75 65 73 74 73 20 74 6F 20 6D 61 69 6E 6C 61 6E 64 20 41 73 68 6C 61 6E 64 65 72 20 63 61 6D 70 73 2E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 F6 00 00 00]
+ TES3.HEDR [66 66 A6 3F 00 00 00 00 54 61 6D 72 69 65 6C 20 52 65 62 75 69 6C 74 20 54 65 61 6D 00 00 00 00 00 00 00 00 00 00 00 00 46 61 63 74 69 6F 6E 20 46 69 6C 65 20 76 32 36 2E 31 31 61 0D 0A 0D 0A 49 6E 63 72 65 61 73 65 73 20 66 61 63 74 69 6F 6E 20 61 64 76 61 6E 63 65 6D 65 6E 74 20 72 65 71 75 69 72 65 6D 65 6E 74 73 2C 20 65 78 74 65 6E 64 73 20 54 65 6C 76 61 6E 6E 69 20 48 6F 72 74 61 74 6F 72 20 71 75 65 73 74 73 20 74 6F 20 6D 61 69 6E 6C 61 6E 64 20 63 6F 75 6E 63 69 6C 6F 72 73 20 61 6E 64 20 65 78 74 65 6E 64 73 20 4E 65 72 65 76 61 72 69 6E 65 20 71 75 65 73 74 73 20 74 6F 20 6D 61 69 6E 6C 61 6E 64 20 41 73 68 6C 61 6E 64 65 72 20 63 61 6D 70 73 2E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 F6 00 00 00]
  TES3.MAST "Morrowind.esm$00"
  TES3.DATA [75 39 C2 04 00 00 00 00]
  TES3.MAST "Tribunal.esm$00"
@@ -7,9 +7,9 @@
  TES3.MAST "Bloodmoon.esm$00"
  TES3.DATA [36 F8 92 00 00 00 00 00]
  TES3.MAST "Tamriel_Data.esm$00"
- TES3.DATA [E3 29 E3 00 00 00 00 00]
+ TES3.DATA [DD 70 06 01 00 00 00 00]
  TES3.MAST "TR_Mainland.esm$00"
- TES3.DATA [27 1F 93 0D 00 00 00 00]
+ TES3.DATA [8E F4 94 0E 00 00 00 00]
 -FACT
  FACT.NAME "Redoran$00"
  FACT.FNAM "Great House Redoran$00"
@@ -66,6 +66,12 @@
  FACT.INTV [FD FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [FE FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [02 00 00 00]
+ FACT.ANAM "East Empire Company"
+ FACT.INTV [01 00 00 00]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [FF FF FF FF]
 -FACT
  FACT.NAME "Thieves Guild$00"
  FACT.FNAM "Thieves Guild$00"
@@ -120,6 +126,10 @@
  FACT.INTV [FF FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [FE FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [FF FF FF FF]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [FF FF FF FF]
 -FACT
  FACT.NAME "Temple$00"
  FACT.FNAM "Temple$00"
@@ -178,6 +188,12 @@
  FACT.INTV [FF FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [02 00 00 00]
+ FACT.ANAM "Clan Aundae"
+ FACT.INTV [FD FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [03 00 00 00]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [FE FF FF FF]
 -FACT
  FACT.NAME "Imperial Cult$00"
  FACT.FNAM "Imperial Cult$00"
@@ -240,6 +256,12 @@
  FACT.INTV [FF FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [FE FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [FE FF FF FF]
+ FACT.ANAM "East Empire Company"
+ FACT.INTV [02 00 00 00]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [02 00 00 00]
 -FACT
  FACT.NAME "Hlaalu$00"
  FACT.FNAM "Great House Hlaalu$00"
@@ -298,6 +320,12 @@
  FACT.INTV [FF FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [02 00 00 00]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [01 00 00 00]
+ FACT.ANAM "East Empire Company"
+ FACT.INTV [02 00 00 00]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [02 00 00 00]
 -FACT
  FACT.NAME "Telvanni$00"
  FACT.FNAM "Great House Telvanni$00"
@@ -347,6 +375,12 @@
  FACT.ANAM "T_Mw_Clan_Baluath"
  FACT.INTV [FF FF FF FF]
  FACT.ANAM "T_Mw_Clan_Orlukh"
+ FACT.INTV [FF FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [FF FF FF FF]
+ FACT.ANAM "East Empire Company"
+ FACT.INTV [FF FF FF FF]
+ FACT.ANAM "Royal Guard"
  FACT.INTV [FF FF FF FF]
 -FACT
  FACT.NAME "Fighters Guild$00"
@@ -408,6 +442,12 @@
  FACT.INTV [FF FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [FF FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [FF FF FF FF]
+ FACT.ANAM "East Empire Company"
+ FACT.INTV [01 00 00 00]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [01 00 00 00]
 -FACT
  FACT.NAME "Morag Tong$00"
  FACT.FNAM "Morag Tong$00"
@@ -488,6 +528,12 @@
  FACT.INTV [FE FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [FE FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [FF FF FF FF]
+ FACT.ANAM "East Empire Company"
+ FACT.INTV [02 00 00 00]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [02 00 00 00]
 -FACT
  FACT.NAME "Mages Guild$00"
  FACT.FNAM "Mages Guild$00"
@@ -552,6 +598,12 @@
  FACT.INTV [FF FF FF FF]
  FACT.ANAM "T_Mw_Shinathi"
  FACT.INTV [FE FF FF FF]
+ FACT.ANAM "T_Mw_Ordinators"
+ FACT.INTV [FE FF FF FF]
+ FACT.ANAM "East Empire Company"
+ FACT.INTV [01 00 00 00]
+ FACT.ANAM "Royal Guard"
+ FACT.INTV [01 00 00 00]
 -FACT
  FACT.NAME "East Empire Company$00"
  FACT.FNAM "East Empire Company$00"
@@ -933,7 +985,7 @@ End"
  BOOK.MODL "m\Text_Octavo_01.NIF$00"
  BOOK.FNAM "Yellow Book of 3E 426$00"
  BOOK.BKDT [00 00 40 40 14 00 00 00 00 00 00 00 FF FF FF FF 00 00 00 00]
- BOOK.SCRI [79 65 6C 6C 6F 77 42 6F 6F 6B 53 63 72 69 70 74 00]
+ BOOK.SCRI "yellowBookScript$00"
  BOOK.ITEX "m\Tx_octavo_01.tga$00"
  BOOK.TEXT "<DIV ALIGN=""CENTER""><FONT COLOR=""000000"" SIZE=""3"" FACE=""Magic Cards""><BR>
 Yellow Book of Great House Hlaalu<BR>
@@ -996,7 +1048,7 @@ A minor tax revolt in Balmora was suppressed without undue harm to life and prop
  BOOK.MODL "m\Text_Octavo_05.nif$00"
  BOOK.FNAM "Brown Book of 3E 426$00"
  BOOK.BKDT [00 00 40 40 4B 00 00 00 00 00 00 00 FF FF FF FF 00 00 00 00]
- BOOK.SCRI [62 72 6F 77 6E 42 6F 6F 6B 53 63 72 69 70 74 00]
+ BOOK.SCRI "brownBookScript$00"
  BOOK.ITEX "m\Tx_book_04.tga$00"
  BOOK.TEXT "<DIV ALIGN=""CENTER""><FONT COLOR=""000000"" SIZE=""3"" FACE=""Magic Cards""><BR>
 Brown Book of Great House Telvanni<BR><BR>
@@ -1164,24 +1216,24 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  DOOR.NAME "TR_m1_Tel_CouncilDoor$00"
  DOOR.MODL "d\in_t_door_small.nif$00"
  DOOR.FNAM "Mouth's Door$00"
- DOOR.SCRI [54 52 5F 6D 31 5F 54 65 6C 5F 43 6F 75 6E 63 69 6C 44 6F 6F 72 5F 73 63 00]
+ DOOR.SCRI "TR_m1_Tel_CouncilDoor_sc$00"
  DOOR.SNAM "mysticism area$00"
  DOOR.ANAM "mysticism hit$00"
 -ACTI
  ACTI.NAME "TR_m0_NecromKeyAPlacer$00"
  ACTI.MODL "EditorMarker.NIF$00"
  ACTI.FNAM "I add a key to Gavas Drin$00"
- ACTI.SCRI [54 52 5F 6D 30 5F 4E 65 63 72 6F 6D 4B 65 79 41 50 6C 61 63 65 72 5F 73 63 00]
+ ACTI.SCRI "TR_m0_NecromKeyAPlacer_sc$00"
 -ACTI
  ACTI.NAME "TR_m0_NecromKeyVPlacer$00"
  ACTI.MODL "EditorMarker.NIF$00"
  ACTI.FNAM "I add a key to Tholer Saryoni$00"
- ACTI.SCRI [54 52 5F 6D 30 5F 4E 65 63 72 6F 6D 4B 65 79 56 50 6C 61 63 65 72 5F 73 63 00]
+ ACTI.SCRI "TR_m0_NecromKeyVPlacer_sc$00"
 -ACTI [00 00 00 00 00 04 00 00]
  ACTI.NAME "TR_m1_DralHortDisableControl$00"
  ACTI.MODL "EditorMarker.NIF$00"
  ACTI.FNAM "I disable Rilvin Dral in the MQ$00"
- ACTI.SCRI [54 52 5F 6D 31 5F 44 72 61 6C 48 6F 72 74 44 69 73 61 62 6C 65 5F 73 63 00]
+ ACTI.SCRI "TR_m1_DralHortDisable_sc$00"
 -DIAL
  DIAL.NAME "B8_All_Nerevarine$00"
  DIAL.DATA [04]
@@ -1439,8 +1491,10 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "16DX0TR_m4_Mibdinahaz"
  INFO.INTV [01 00 00 00]
+ #1: Dead-Dead TR_m4_Mibdinahaz = 1
 -INFO
  INFO.INAM "2474023659324475839$00"
  INFO.PNAM "17743318054714483$00"
@@ -1450,6 +1504,7 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "You have been named Nerevarine by four Ashlander tribes. You have fulfilled that part of the prophecy. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM "Journal ""B8_All_Nerevarine"" 50"
 -INFO
  INFO.INAM "24096222712567117956$00"
@@ -1460,6 +1515,7 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "You have been named Erabenimsun Nerevarine. You have fulfilled one part of that prophecy. But you must be named Nerevarine by four Ashlander tribes before you have fulfilled the Fifth Trial."
  INFO.SCVR "04JX3B4_KillWarLovers"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal B4_KillWarLovers >= 50
 -DIAL
  DIAL.NAME "naming the Nerevarine$00"
  DIAL.DATA [00]
@@ -1472,6 +1528,7 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "For you to fulfill the prophecy and unite the four tribes, you must be named as the Nerevarine by four Ashlander tribes. When you tell your story to the ashkhan of each tribe, and show them your proofs, he should acknowledge you as Nerevarine on behalf of his tribe. But it may not be so simple. An ashkhan may take the opportunity to extract a favor or service from you. Or the Erabenimsun may not be so ready to accept an outlander as Nerevarine."
  INFO.SCVR "04JX3B1_UnifyUrshilaku"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B1_UnifyUrshilaku >= 1
  INFO.BNAM ";Sul-Matuul; Journal ""A2_6_Incarnate"" >= 50;"
 -DIAL
  DIAL.NAME "Urshilaku Nerevarine$00"
@@ -1485,8 +1542,10 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "16DX0TR_m4_Mibdinahaz"
  INFO.INTV [01 00 00 00]
+ #1: Dead-Dead TR_m4_Mibdinahaz = 1
 -INFO
  INFO.INAM "2760712338141454142$00"
  INFO.PNAM "5549258341209411614$00"
@@ -1496,6 +1555,7 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "You have been named Nerevarine by four Ashlander tribes. You have fulfilled that part of the prophecy. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM "Journal ""B8_All_Nerevarine"" 50"
 -INFO
  INFO.INAM "15192301459513027$00"
@@ -1506,6 +1566,7 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "You have been named Urshilaku Nerevarine. You have fulfilled one part of that prophecy. But you must be named Nerevarine by four Ashlander tribes before you have fulfilled the Fifth Trial."
  INFO.SCVR "04JX3B1_UnifyUrshilaku"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal B1_UnifyUrshilaku >= 50
 -INFO
  INFO.INAM "31000125462503519757$00"
  INFO.PNAM "14409236331790110459$00"
@@ -1515,6 +1576,7 @@ ATTACHMENT F: Fighters Guild Chapters in Deshaan District, Province of Morrowind
  INFO.NAME "Before my hearth and kin, and before the People of the Wastes, I name you Urshilaku Nerevarine, War Leader of the Urshilaku, and Protector of the People. In token of this, I give you the Teeth, which shall be a sign to all Dunmer, that you are the Nerevarine, and that the Urshilaku shall follow you, in all things, even unto death, until the Enemy is defeated, or until you are dead, or until you give this back into my hand."
  INFO.SCVR "04JX3B1_UnifyUrshilaku"
  INFO.INTV [19 00 00 00]
+ #0: Journal-Journal B1_UnifyUrshilaku >= 25
  INFO.BNAM "; Sul-Matuul; Journal ""B1_UnifyUrshilaku"" >= 25; 
 Journal ""B1_UnifyUrshilaku"" 50
 ModDisposition 10
@@ -1533,8 +1595,10 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "16DX0TR_m4_Mibdinahaz"
  INFO.INTV [01 00 00 00]
+ #1: Dead-Dead TR_m4_Mibdinahaz = 1
 -INFO
  INFO.INAM "833423368211258763$00"
  INFO.PNAM "437068011742827838$00"
@@ -1544,6 +1608,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_Failed_Nerevarine"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_Failed_Nerevarine >= 1
 -INFO
  INFO.INAM "1291293512183729376$00"
  INFO.PNAM "833423368211258763$00"
@@ -1553,6 +1618,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "You have been named Nerevarine by four Ashlander tribes. You have fulfilled that part of the prophecy. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM "Journal ""B8_All_Nerevarine"" 50"
 -INFO
  INFO.INAM "287647117171597680$00"
@@ -1563,6 +1629,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "You have been named Ishanuran Nerevarine. You have fulfilled one part of that prophecy. But you must be named Nerevarine by four Ashlander tribes before you have fulfilled the Fifth Trial."
  INFO.SCVR "04JX0TR_m4_Ish_Nerevarine"
  INFO.INTV [64 00 00 00]
+ #0: Journal-Journal TR_m4_Ish_Nerevarine = 100
 -INFO
  INFO.INAM "2007537932175628786$00"
  INFO.PNAM "287647117171597680$00"
@@ -1572,6 +1639,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "You must go to Ishanuran camp. I have heard the Ishanuran tribe has faced a rebellion led by a group of mabrigashes. Speak with their askhan Mibdinahaz and wise woman Yan-Ahhe and assist them in dealing with consequences, and perhaps they will name you Ishanuran Nerevarine."
  INFO.SCVR "04JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal A2_6_Incarnate >= 50
 -DIAL
  DIAL.NAME "Ahemmusa Nerevarine$00"
  DIAL.DATA [00]
@@ -1584,8 +1652,10 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "16DX0TR_m4_Mibdinahaz"
  INFO.INTV [01 00 00 00]
+ #1: Dead-Dead TR_m4_Mibdinahaz = 1
 -INFO
  INFO.INAM "183557536996218764$00"
  INFO.PNAM "2441720251260509742$00"
@@ -1595,6 +1665,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "You have been named Nerevarine by four Ashlander tribes. You have fulfilled that part of the prophecy. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM "Journal ""B8_All_Nerevarine"" 50"
 -INFO
  INFO.INAM "28791783845511839$00"
@@ -1605,6 +1676,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "You have been named Ahemmusa Nerevarine. You have fulfilled one part of that prophecy. But you must be named Nerevarine by four Ashlander tribes before you have fulfilled the Fifth Trial."
  INFO.SCVR "04JX3B2_AhemmusaSafe"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal B2_AhemmusaSafe >= 50
 -DIAL
  DIAL.NAME "name you Nerevarine$00"
  DIAL.DATA [00]
@@ -1617,6 +1689,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "You have made this place safe for the Ahemmusa. And so I name you Ahemmusa Nerevarine, War Leader of the Ahemmusa, and Protector of the People. I also give you the Madstone of the Ahemmusa, which shall be a sign to all Dunmer, that you are the Nerevarine, and that the Ahemmusa shall follow you, in all things, even unto death, until the Enemy is defeated, or until you are dead. Now, I can stay only briefly. Soon I must return to Ahemmusa camp and make preparations to relocate here."
  INFO.SCVR "04JX3B2_AhemmusaSafe"
  INFO.INTV [28 00 00 00]
+ #0: Journal-Journal B2_AhemmusaSafe >= 40
  INFO.BNAM "; Sinnammu Mirpal; Journal ""B2_AhemmusaSafe"" >= 40; 
 Journal ""B2_AhemmusaSafe"" 50
 AiWander 512 6 0 40 30 20 0 0 0 0 0 0
@@ -1634,6 +1707,7 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "Thank you, %PCName. I promise that, as ashkhan, I shall do my best to amend the dark reputation of the Erabenimsun. And as my first action as chief, I now name you Erabenimsun Nerevarine, Champion of the Erabenimsun, and Protector of the People. You must also go to wise woman Manirai and get from her the Seizing of the Erabenimsun, an enchanted heirloom of the tribe, which shall be a sign to all Dunmer that the Erabenimsun have named you Nerevarine."
  INFO.SCVR "04JX3B4_KillWarLovers"
  INFO.INTV [23 00 00 00]
+ #0: Journal-Journal B4_KillWarLovers >= 35
  INFO.BNAM "; Han-Ammu; Journal ""B4_KillWarLovers"" >= 35
 Journal ""B4_KillWarLovers"" 50
 Player->ModReputation 1
@@ -1650,10 +1724,13 @@ set TR_Fac_NerevarineCount to ( TR_Fac_NerevarineCount + 1 )"
  INFO.NAME "You have also been named Nerevarine by four tribes of the Ashlanders. The archcanon wishes to speak with you in his private quarters, but I warn you... avoid confrontations with Ordinators at all costs. If the blood of faithful servants of the Temple is spilled, it will make a reconciliation all that much more difficult."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "12sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #1: Global-short TR_Fac_NerevarineCount >= 4
  INFO.SCVR "51500"
  INFO.INTV [01 00 00 00]
+ #5: Function-Alarmed = 1
  INFO.BNAM "; Danso Indules; Journal ""B8_MeetVivec"" = 1;
 Journal B8_All_Hortator 50
 Journal B8_All_Nerevarine 50"
@@ -1666,8 +1743,10 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "But you have not been named Nerevarine by four tribes of the Ashlanders. I thought the conditions of the archcanon's offer were clear. There is no reason for a meeting until you have fulfilled both the Hortator and Nerevarine conditions of the prophecies. I'm sure the archcanon would have nothing to say to you at this point."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "51500"
  INFO.INTV [01 00 00 00]
+ #5: Function-Alarmed = 1
  INFO.BNAM "; Danso Indules; Journal ""B8_MeetVivec"" = 1;"
 -DIAL
  DIAL.NAME "Obainat Nerevarine$00"
@@ -1681,8 +1760,10 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "16DX0TR_m4_Mibdinahaz"
  INFO.INTV [01 00 00 00]
+ #1: Dead-Dead TR_m4_Mibdinahaz = 1
 -INFO
  INFO.INAM "2851825737606022291$00"
  INFO.PNAM "170648638283288$00"
@@ -1692,6 +1773,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_Failed_Nerevarine"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_Failed_Nerevarine >= 1
 -INFO
  INFO.INAM "12115267113129031325$00"
  INFO.PNAM "2851825737606022291$00"
@@ -1701,6 +1783,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "You have been named Nerevarine by four Ashlander tribes. You have fulfilled that part of the prophecy. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM "Journal ""B8_All_Nerevarine"" 50"
 -INFO
  INFO.INAM "27403135463829713$00"
@@ -1711,6 +1794,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "You have been named Obainat Nerevarine. You have fulfilled one part of that prophecy. But you must be named Nerevarine by four Ashlander tribes before you have fulfilled the Fifth Trial."
  INFO.SCVR "04JX0TR_m4_Ob_Ancestral_Guidance"
  INFO.INTV [64 00 00 00]
+ #0: Journal-Journal TR_m4_Ob_Ancestral_Guidance = 100
 -INFO
  INFO.INAM "4547294183190515524$00"
  INFO.PNAM "27403135463829713$00"
@@ -1720,6 +1804,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "You must go to Obainat camp. I have heard the Obainat tribe is broken and left without an ashkhan. Speak with the members of the tribe, and perhaps their leaders will name you Obainat Nerevarine."
  INFO.SCVR "04JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal A2_6_Incarnate >= 50
 -DIAL
  DIAL.NAME "Telvanni Hortator$00"
  DIAL.DATA [00]
@@ -1733,8 +1818,10 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "As sole surviving councilor of House Telvanni, you must declare yourself Hortator of House Telvanni. And when you have been declared Hortator of all three Houses, Redoran, Hlaalu, and Telvanni, then you will have fulfilled the Fourth Trial."
  INFO.SCVR "02sX2TelvanniDead"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short TelvanniDead > 11
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.BNAM "Journal B7_TelvanniHort 60"
 -INFO
  INFO.INAM "104506177262206892$00"
@@ -1753,6 +1840,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "You are Hortator of House Telvanni."
  INFO.SCVR "44JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #4: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "3657220882252614030$00"
  INFO.PNAM "2109115025160187683$00"
@@ -1762,6 +1850,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "As you have the votes of all surviving Telvanni councilors, you are now the Hortator of House Telvanni. Do you know about the Robe of the Hortator? If not, speak with Master Aryon. It's a clan heirloom created for the Hortator. It goes with your office."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal ""B7_TelvanniHort"" 50"
 -INFO
  INFO.INAM "2261627790255571114$00"
@@ -1772,6 +1861,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "Yes, I have cast my vote for you."
  INFO.SCVR "34JX3TR_B7_MithrasHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_B7_MithrasHort >= 50
 -INFO
  INFO.INAM "2593311404284020675$00"
  INFO.PNAM "2261627790255571114$00"
@@ -1781,6 +1871,7 @@ Journal B8_All_Nerevarine 50"
  INFO.NAME "Of course, %PCName. I understand, and trust you with my vote. I also wish to help you. Please accept these scrolls."
  INFO.SCVR "34JX3TR_m1_RR_MQ_1"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_m1_RR_MQ_1 >= 50
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 50
 StartScript CountTelvanniHortator
 Player->additem ""sc_lordmhasvengeance"" 3
@@ -1794,8 +1885,10 @@ Player->additem ""sc_argentglow"" 1"
  INFO.NAME "I understand, %PCName. And I would like to think that I can trust you with this. I will vote for you to be the Hortator. I also wish to help. Please take this scroll."
  INFO.SCVR "34JX3TR_m1_RR_MQ_1"
  INFO.INTV [1E 00 00 00]
+ #3: Journal-Journal TR_m1_RR_MQ_1 >= 30
  INFO.SCVR "44JX1TR_m1_RR_MQ_1"
  INFO.INTV [23 00 00 00]
+ #4: Journal-Journal TR_m1_RR_MQ_1 != 35
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 50
 StartScript CountTelvanniHortator
 Player->additem ""sc_lordmhasvengeance"" 1"
@@ -1808,8 +1901,10 @@ Player->additem ""sc_lordmhasvengeance"" 1"
  INFO.NAME "I understand, %PCName. And my people here in Ranyon-Ruhn consider you trustworthy. I will vote for you to be the Hortator."
  INFO.SCVR "34JX3TR_m1_RR_Romance"
  INFO.INTV [28 00 00 00]
+ #3: Journal-Journal TR_m1_RR_Romance >= 40
  INFO.SCVR "44JX0TR_m1_RR_Slander"
  INFO.INTV [5A 00 00 00]
+ #4: Journal-Journal TR_m1_RR_Slander = 90
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -1821,8 +1916,10 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I understand, %PCName. And my people here in Ranyon-Ruhn consider you trustworthy. I will vote for you to be the Hortator."
  INFO.SCVR "34JX3TR_m1_RR_Romance"
  INFO.INTV [28 00 00 00]
+ #3: Journal-Journal TR_m1_RR_Romance >= 40
  INFO.SCVR "44JX3TR_m1_RR_Drunkard"
  INFO.INTV [46 00 00 00]
+ #4: Journal-Journal TR_m1_RR_Drunkard >= 70
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -1834,8 +1931,10 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I understand, %PCName. And my people here in Ranyon-Ruhn consider you trustworthy. I will vote for you to be the Hortator."
  INFO.SCVR "34JX0TR_m1_RR_Slander"
  INFO.INTV [5A 00 00 00]
+ #3: Journal-Journal TR_m1_RR_Slander = 90
  INFO.SCVR "44JX3TR_m1_RR_Drunkard"
  INFO.INTV [46 00 00 00]
+ #4: Journal-Journal TR_m1_RR_Drunkard >= 70
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -1856,6 +1955,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I must decline. I cannot say that your story is not true. Perhaps it is. You do seem capable. But for all your prowess, you have never done anything for my people, and I cannot trust you to be the Hortator."
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 30"
 -INFO
  INFO.INAM "5741265493050632399$00"
@@ -1866,6 +1966,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I must decline. I cannot say that your story is not true. Perhaps it is. It remains that you are not trusted by me or my people, and I cannot support someone I cannot trust as Hortator."
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 30"
 -INFO
  INFO.INAM "2474423759293804624$00"
@@ -1883,6 +1984,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I'm not certain. I recall that all the Telvanni councilors must vote to choose a Hortator, and the vote must be unanimous. Why?"
  INFO.SCVR "01500"
  INFO.INTV [01 00 00 00]
+ #0: Function-Alarmed = 1
 -INFO
  INFO.INAM "30220315573246221799$00"
  INFO.PNAM "278635295122807132$00"
@@ -1892,6 +1994,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "You'll have to speak directly to Master Mithras about this. I can't help you. This is too important for me to act without his approval."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Journal ""TR_B7_MithrasHort"" 5"
 -INFO
  INFO.INAM "281503026560548664$00"
@@ -1902,8 +2005,10 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I think a Hortator is a special champion and war leader among the Great Houses. House Telvanni unites under a Telvanni Hortator in times of war. Why?"
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "56DX0TR_m1_T_Mithras"
  INFO.INTV [00 00 00 00]
+ #5: Dead-Dead TR_m1_T_Mithras = 0
  INFO.BNAM "Choice ""Ask how a Hortator is chosen."" 1 ""Tell your story and ask to be confirmed as Hortator."" 2"
 -INFO
  INFO.INAM "5290243072210324575$00"
@@ -1922,6 +2027,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "You are Hortator of Great House Telvanni."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "11817256532144024548$00"
  INFO.PNAM "3153031374313793476$00"
@@ -1931,6 +2037,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "You have the votes of all the surviving Telvanni councilors. That means you are Hortator of Great House Telvanni. You have yet to don the official raiments of your office. You must talk to Master Aryon about this."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal B7_TelvanniHort 50"
 -INFO
  INFO.INAM "1870014716751518805$00"
@@ -1941,6 +2048,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "Yes, %PCName. You have my vote."
  INFO.SCVR "34JX3TR_B7_RathraHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_B7_RathraHort >= 50
 -INFO
  INFO.INAM "2877348722155611313$00"
  INFO.PNAM "1870014716751518805$00"
@@ -1950,8 +2058,10 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I have been keeping an eye on your actions. If this is why you have been opening up the ranks of our council, the matter must be serious. Very well. I agree, and vote for you to be named Hortator."
  INFO.SCVR "02sX3TelvanniDead"
  INFO.INTV [03 00 00 00]
+ #0: Global-short TelvanniDead >= 3
  INFO.SCVR "16DX0TR_m1_T_Eldale"
  INFO.INTV [00 00 00 00]
+ #1: Dead-Dead TR_m1_T_Eldale = 0
  INFO.BNAM "Journal ""TR_B7_RathraHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -1974,6 +2084,7 @@ Journal ""TR_B7_RathraHort"" 31"
  INFO.NAME "I have heard your story. Your arguments are sound. You have the abilities required of a War Leader. Very well. I consent to it. I will vote for you."
  INFO.SCVR "16DX0TR_m1_T_Eldale"
  INFO.INTV [00 00 00 00]
+ #1: Dead-Dead TR_m1_T_Eldale = 0
  INFO.BNAM ";not Imperial Legion, but race Imperial or Mages Guild
 Journal ""TR_B7_RathraHort"" 50
 StartScript CountTelvanniHortator"
@@ -1987,6 +2098,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I have heard your story. Your arguments are sound. You have the abilities required of a War Leader. And you have worked for me before. Very well. I consent to it. I will vote for you. When this is over, perhaps we may again collaborate to our mutual advantage."
  INFO.SCVR "04JX0TR_m1_HT_Ra2"
  INFO.INTV [65 00 00 00]
+ #0: Journal-Journal TR_m1_HT_Ra2 = 101
  INFO.BNAM "Journal ""TR_B7_RathraHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -1998,6 +2110,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "No. Your pretexts matter little to me. You mean to further encroach on our House in the interests of the Empire, and this will not pass. If you do not put an end to your scheming, I will kill you."
  INFO.SCVR "02sX0PCRace"
  INFO.INTV [05 00 00 00]
+ #0: Global-short PCRace = 5
  INFO.BNAM "ModFight 20
 ModDisposition -50
 Journal ""TR_B7_RathraHort"" 31"
@@ -2039,6 +2152,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "You are Hortator of House Telvanni."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "15615248352411623217$00"
  INFO.PNAM "19767120142519831110$00"
@@ -2048,6 +2162,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "All the Telvanni councilors must vote to choose a Hortator, and the vote must be unanimous. It's an ancient tradition. Archaic, since a Hortator's duty is to lead a Great House in war, and we haven't had a war in a very long time. We've had no need of a Hortator in my lifetime. Why?"
  INFO.SCVR "01500"
  INFO.INTV [01 00 00 00]
+ #0: Function-Alarmed = 1
 -INFO
  INFO.INAM "2505123140126575765$00"
  INFO.PNAM "15615248352411623217$00"
@@ -2057,6 +2172,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "We've heard talk about a reborn Nerevar for years, and thought it was just Ashlander superstition. And it sounds like a crisis is coming with Dagoth Ur and the Sixth House. You'll have to speak directly to Mistress Rathra about this. She lives in Tel Ouada. You should be able to find a river strider to take you there."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Journal ""TR_B7_RathraHort"" 5"
 -INFO
  INFO.INAM "15629195492603227918$00"
@@ -2067,8 +2183,10 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "A Hortator is a special champion and war leader among the Great Houses. House Telvanni would unite under a Telvanni Hortator when faced with a war. In theory."
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "56DX0TR_m1_T_Rathra"
  INFO.INTV [00 00 00 00]
+ #5: Dead-Dead TR_m1_T_Rathra = 0
  INFO.BNAM "Choice ""Ask how a Hortator is chosen."" 1 ""Tell your story and ask to be confirmed as Hortator."" 2"
 -INFO
  INFO.INAM "2980711584664815450$00"
@@ -2087,6 +2205,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "You are Hortator."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "23493496844934267$00"
  INFO.PNAM "13226110352905919322$00"
@@ -2096,6 +2215,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "All the surviving councilors have voted in your favor. I suppose this means you are now Hortator. Please take these matters to Aryon from now on."
  INFO.SCVR "02sX3HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes >= 11
  INFO.BNAM "Journal B7_TelvanniHort 50"
 -INFO
  INFO.INAM "8999189342905518063$00"
@@ -2106,6 +2226,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "You have my vote. Enough about that."
  INFO.SCVR "34JX3TR_B7_FarunaHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_B7_FarunaHort >= 50
 -INFO
  INFO.INAM "28518004705225733$00"
  INFO.PNAM "8999189342905518063$00"
@@ -2131,6 +2252,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "You are Hortator of House Telvanni."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "1609729521485311773$00"
  INFO.PNAM "119726486155847$00"
@@ -2140,6 +2262,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "All the Telvanni councilors must vote to choose a Hortator, and the vote must be unanimous. It's an old tradition, rarely used -- never in my lifetime. A Hortator's duty is to lead a Great House in war, and we haven't had a war in a very long time."
  INFO.SCVR "01500"
  INFO.INTV [01 00 00 00]
+ #0: Function-Alarmed = 1
 -INFO
  INFO.INAM "6229238272671780$00"
  INFO.PNAM "1609729521485311773$00"
@@ -2149,6 +2272,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "You'll have to speak directly to Mistress Faruna about this. Her tower, Tel Oren, is south-east of Firewatch, in the Molagreahd, on the eastern coast of the Inner Sea. There's no convenient way to get there. I must also warn you. Mistress Faruna is reclusive and takes little interest in such matters. You should make your case swiftly and not bother her with long arguments."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Journal ""TR_B7_FarunaHort"" 5"
 -INFO
  INFO.INAM "2016370602823619999$00"
@@ -2159,8 +2283,10 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "That's a title given to a special champion and war leader among the Great Houses. Why?"
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "56DX0TR_m1_T_Faruna"
  INFO.INTV [00 00 00 00]
+ #5: Dead-Dead TR_m1_T_Faruna = 0
  INFO.BNAM "Choice ""Ask how a Hortator is chosen."" 1 ""Tell your story and ask to be confirmed as Hortator."" 2"
 -INFO
  INFO.INAM "316081827329705909$00"
@@ -2179,6 +2305,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "Yes, you are this Hortator."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "31300102271611916085$00"
  INFO.PNAM "1311543482199520124$00"
@@ -2188,6 +2315,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "You have the votes of all the surviving Telvanni councilors. You are therefore the Hortator of House Telvanni. You should speak with Master Aryon about this."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal B7_TelvanniHort 50"
 -INFO
  INFO.INAM "10947305872091416180$00"
@@ -2198,6 +2326,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "You have my vote."
  INFO.SCVR "34JX3TR_B7_EldaleHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_B7_EldaleHort >= 50
 -INFO
  INFO.INAM "450121602828511699$00"
  INFO.PNAM "10947305872091416180$00"
@@ -2207,6 +2336,7 @@ Journal ""TR_B7_RathraHort"" 30"
  INFO.NAME "I... ah, I certainly would not want to interpose myself in these native affairs. There is no need for any hostility between us, rest assured. You will have my vote."
  INFO.SCVR "02sX3TelvanniDead"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TelvanniDead >= 4
  INFO.BNAM "Journal ""TR_B7_EldaleHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -2218,8 +2348,10 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I have no interest in ancient native conflicts, and you would not be the brightest candidate for this position in the best of times. But hese events endanger the House, and these are not the best of times. We cannot wait for a better option. You will have my vote."
  INFO.SCVR "04JX0TR_M1_GS_MQ_4"
  INFO.INTV [3C 00 00 00]
+ #0: Journal-Journal TR_M1_GS_MQ_4 = 60
  INFO.SCVR "16DX0TR_m1_T_Rathra"
  INFO.INTV [00 00 00 00]
+ #1: Dead-Dead TR_m1_T_Rathra = 0
  INFO.BNAM "Journal ""TR_B7_EldaleHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -2231,6 +2363,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "As you say. These native prophecies might well be more than empty prognostication after all. But you would claim to be the solution to this? No, I don't believe so."
  INFO.SCVR "04JX0TR_M1_GS_MQ_4"
  INFO.INTV [3C 00 00 00]
+ #0: Journal-Journal TR_M1_GS_MQ_4 = 60
  INFO.BNAM "Journal ""TR_B7_EldaleHort"" 30"
 -INFO
  INFO.INAM "23564300681897719036$00"
@@ -2241,6 +2374,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "Intriguing. This is why you seek to be War Leader. Those who are willing to listen will judge by your martial abilities and forgo the test of wits. You have, however, proved your cunning to me before. Certainly. I will name you Hortator."
  INFO.SCVR "04JX0TR_M1_GS_MQ_4"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal TR_M1_GS_MQ_4 = 50
  INFO.BNAM "Journal ""TR_B7_EldaleHort"" 50
 StartScript CountTelvanniHortator"
 -INFO
@@ -2269,6 +2403,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "You are Hortator of House Telvanni."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "12935242892858916598$00"
  INFO.PNAM "18847283243007123262$00"
@@ -2278,6 +2413,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "Well. I don't remember, exactly. I'm fairly sure that all the Telvanni councilors must vote to choose a Hortator, and the vote must be unanimous. Since a Hortator's duty is to lead a Great House in war, it stands to reason that the candidate would have to know something about war."
  INFO.SCVR "01500"
  INFO.INTV [01 00 00 00]
+ #0: Function-Alarmed = 1
 -INFO
  INFO.INAM "14045324601784922146$00"
  INFO.PNAM "12935242892858916598$00"
@@ -2287,6 +2423,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "You'll have to speak directly to Mistress Eldale about this. Her tower, Tel Darys, lies just south of Port Telvannis. You can take a river strider, or simply fly there."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Journal ""TR_B7_EldaleHort"" 5"
 -INFO
  INFO.INAM "1275427287133816157$00"
@@ -2297,8 +2434,10 @@ StartScript CountTelvanniHortator"
  INFO.NAME "Isn't that a special champion and war leader among the Great Houses?"
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "56DX0TR_m1_T_Eldale"
  INFO.INTV [00 00 00 00]
+ #5: Dead-Dead TR_m1_T_Eldale = 0
  INFO.BNAM "Choice ""Ask how a Hortator is chosen."" 1 ""Tell your story and ask to be confirmed as Hortator."" 2"
 -INFO
  INFO.INAM "142853100214925760$00"
@@ -2317,6 +2456,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "You're Hortator. What else do you want?"
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "4529257632112422670$00"
  INFO.PNAM "6451322436826813$00"
@@ -2326,6 +2466,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "You have the votes of all the surviving Telvanni councilors. That means you are Hortator of House Telvanni. Fine. For the ceremonials, go talk to Aryon."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal B7_TelvanniHort 50"
 -INFO
  INFO.INAM "600325582146130202$00"
@@ -2336,6 +2477,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "Yes, I have voted for you."
  INFO.SCVR "34JX3TR_B7_VaerinHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_B7_VaerinHort >= 50
 -INFO
  INFO.INAM "723074231531628423$00"
  INFO.PNAM "600325582146130202$00"
@@ -2346,6 +2488,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "I care little what sort of schismatic or acolyte you are. You will not see this through."
  INFO.SCVR "34JX0TR_B7_VaerinHort"
  INFO.INTV [1F 00 00 00]
+ #3: Journal-Journal TR_B7_VaerinHort = 31
  INFO.BNAM "ModFight 20
 ModDisposition -70
 Goodbye"
@@ -2379,6 +2522,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "Again with your superstitions? I said no. Now leave."
  INFO.SCVR "34JX0TR_B7_VaerinHort"
  INFO.INTV [1E 00 00 00]
+ #3: Journal-Journal TR_B7_VaerinHort = 30
  INFO.BNAM "ModDisposition -50
 ModFight 10
 Goodbye"
@@ -2408,6 +2552,7 @@ Goodbye"
  INFO.NAME "You are Hortator of House Telvanni."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "4262200102909229979$00"
  INFO.PNAM "10311827894621101$00"
@@ -2417,6 +2562,7 @@ Goodbye"
  INFO.NAME "All the Telvanni councilors must vote to choose a Hortator, and the vote must be unanimous. It's an old tradition, rarely used -- never in my lifetime. A Hortator's duty is to lead a Great House in war, and we haven't had a war in a very long time."
  INFO.SCVR "01500"
  INFO.INTV [01 00 00 00]
+ #0: Function-Alarmed = 1
 -INFO
  INFO.INAM "234424747253015562$00"
  INFO.PNAM "4262200102909229979$00"
@@ -2426,6 +2572,7 @@ Goodbye"
  INFO.NAME "I see. Well. It sounds important. You'll have to speak directly to Master Vaerin about this. His tower, Tel Vaerin, stands atop Alt Bosara, south of Lake Boethiah. River striders from Llothanis can take you there."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Journal ""TR_B7_VaerinHort"" 5"
 -INFO
  INFO.INAM "1447911287349319271$00"
@@ -2436,8 +2583,10 @@ Goodbye"
  INFO.NAME "That's a title given to a special champion and war leader among the Great Houses. Why?"
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "56DX0TR_m2_Master_Vaerin"
  INFO.INTV [00 00 00 00]
+ #5: Dead-Dead TR_m2_Master_Vaerin = 0
  INFO.BNAM "Choice ""Ask how a Hortator is chosen."" 1 ""Tell your story and ask to be confirmed as Hortator."" 2"
 -INFO
  INFO.INAM "31628276862829416282$00"
@@ -2448,6 +2597,7 @@ Goodbye"
  INFO.NAME "You are Hortator of House Telvanni."
  INFO.SCVR "34JX3B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal B7_TelvanniHort >= 50
 -INFO
  INFO.INAM "1349750101807032310$00"
  INFO.PNAM "31628276862829416282$00"
@@ -2457,6 +2607,7 @@ Goodbye"
  INFO.NAME "You have the votes of all the surviving Telvanni councilors, and are now Hortator. You should speak with Master Aryon in Tel Vos. He is the custodian of the Robe of the Hortator, which represents your office."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal ""B7_TelvanniHort"" 50"
 -INFO
  INFO.INAM "195559436122342464$00"
@@ -2467,6 +2618,7 @@ Goodbye"
  INFO.NAME "You have Lord Dral's vote for Hortator."
  INFO.SCVR "34JX3TR_B7_DralHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_B7_DralHort >= 50
 -INFO
  INFO.INAM "2500929416849818756$00"
  INFO.PNAM "195559436122342464$00"
@@ -2476,6 +2628,7 @@ Goodbye"
  INFO.NAME "All the Telvanni councilors must vote to choose a Hortator, and the vote must be unanimous. It's an old tradition, rarely used -- never in my lifetime. A Hortator's duty is to lead a Great House in war, and we haven't had a war in a very long time."
  INFO.SCVR "01500"
  INFO.INTV [01 00 00 00]
+ #0: Function-Alarmed = 1
 -INFO
  INFO.INAM "2932711266812222595$00"
  INFO.PNAM "2500929416849818756$00"
@@ -2485,8 +2638,10 @@ Goodbye"
  INFO.NAME "I see. I have consulted with Lord Dral. He... Lord Dral's vote is cast in your favor, %PCName. Yes, you must be named Hortator. And as the surviving councilors have also voted for you, you are now the Hortator of House Telvanni. You should speak with Master Aryon in Tel Vos. He is the custodian of the Robe of the Hortator, which represents your office."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.SCVR "12sX2HortatorVotes"
  INFO.INTV [0A 00 00 00]
+ #1: Global-short HortatorVotes > 10
  INFO.BNAM "PlaySound, ""Spell Failure Mysticism""
 Journal ""TR_B7_DralHort"" 50
 Journal ""B7_TelvanniHort"" 50"
@@ -2499,6 +2654,7 @@ Journal ""B7_TelvanniHort"" 50"
  INFO.NAME "I see. I have consulted with Lord Dral. He... Lord Dral's vote is cast in your favor, %PCName. Yes, you must be named Hortator of House Telvanni."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.BNAM "PlaySound, ""Spell Failure Mysticism""
 Journal ""TR_B7_DralHort"" 50
 StartScript CountTelvanniHortator"
@@ -2511,6 +2667,7 @@ StartScript CountTelvanniHortator"
  INFO.NAME "[After a long while, Malvas Relvani's mouth opens and silently outlines a few words.]"
  INFO.SCVR "01500"
  INFO.INTV [62 00 00 00]
+ #0: Function-Alarmed = 98
  INFO.BNAM "PlaySound, ""windbag""
 FadeOut 1
 FadeIn 3
@@ -2526,6 +2683,7 @@ Choice ""Continue"" 99"
 ... Very well. The process is as unpleasant to me as the interruption is to him, but I will bid for his attention..."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Choice ""Continue"" 98"
 -INFO
  INFO.INAM "247782622113572991$00"
@@ -2538,8 +2696,10 @@ Choice ""Continue"" 99"
 ... Very well. The process is as unpleasant to me as the interruption is to him, but I will bid for his attention..."
  INFO.SCVR "04JX3TR_B7_DralHort"
  INFO.INTV [05 00 00 00]
+ #0: Journal-Journal TR_B7_DralHort >= 5
  INFO.SCVR "14JX5TR_B7_DralHort"
  INFO.INTV [1E 00 00 00]
+ #1: Journal-Journal TR_B7_DralHort <= 30
  INFO.BNAM "Choice ""Continue"" 98"
 -INFO
  INFO.INAM "9510956651510264$00"
@@ -2550,10 +2710,13 @@ Choice ""Continue"" 99"
  INFO.NAME "Yes. How inconvenient."
  INFO.SCVR "04JX3TR_B7_DralHort"
  INFO.INTV [05 00 00 00]
+ #0: Journal-Journal TR_B7_DralHort >= 5
  INFO.SCVR "14JX5TR_B7_DralHort"
  INFO.INTV [1E 00 00 00]
+ #1: Journal-Journal TR_B7_DralHort <= 30
  INFO.SCVR "21500"
  INFO.INTV [61 00 00 00]
+ #2: Function-Alarmed = 97
  INFO.BNAM "If ( GetJournalIndex, ""TR_B7_DralHort"" == 20 )
 Journal ""TR_B7_DralHort"" 10
 Endif"
@@ -2566,8 +2729,10 @@ Endif"
  INFO.NAME "You'll have to speak directly to Lord Dral on a matter of such importance."
  INFO.SCVR "04JX3TR_B7_DralHort"
  INFO.INTV [05 00 00 00]
+ #0: Journal-Journal TR_B7_DralHort >= 5
  INFO.SCVR "14JX5TR_B7_DralHort"
  INFO.INTV [1E 00 00 00]
+ #1: Journal-Journal TR_B7_DralHort <= 30
  INFO.BNAM "If ( GetJournalIndex, ""TR_B7_DralHort"" >= 20 )
 Choice ""You know that can't be done."" 97
 Endif"
@@ -2580,6 +2745,7 @@ Endif"
  INFO.NAME "The situation is troublesome, if what you say is true. However, you'll have to speak directly to Lord Dral on a matter of such importance."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Journal ""TR_B7_DralHort"" 5
 addtopic ""Rilvin Dral"""
 -INFO
@@ -2591,8 +2757,10 @@ addtopic ""Rilvin Dral"""
  INFO.NAME "That's the traditional title given to a special champion and war leader among the Great Houses. Why are you interested?"
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "56DX0TR_m1_T_Rilvin_Dral"
  INFO.INTV [00 00 00 00]
+ #5: Dead-Dead TR_m1_T_Rilvin_Dral = 0
  INFO.BNAM "StartScript CountTelvanniHortator
 Choice ""Ask how a Hortator is chosen."" 1 ""Tell your story and ask to be confirmed as Hortator."" 2"
 -INFO
@@ -2604,6 +2772,7 @@ Choice ""Ask how a Hortator is chosen."" 1 ""Tell your story and ask to be confi
  INFO.NAME "You gave all the councilors a hormador? No? That thing you showed me, then? I'm glad, dear, really."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal ""B7_TelvanniHort"" 50
 Goodbye"
 -INFO
@@ -2615,6 +2784,7 @@ Goodbye"
  INFO.NAME "So? You've got the votes of all the surviving Telvanni councilors? That's very good news. Now you are officially the Hortator of House Telvanni. Go with Azura's blessing. And do you know about the Robe of the Hortator? If not, you should speak with Master Aryon. It's a clan heirloom created for the Hortator, and you should have it to go with your office."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal ""B7_TelvanniHort"" 50"
 -INFO
  INFO.INAM "2596722682133732133$00"
@@ -2625,6 +2795,7 @@ Goodbye"
  INFO.NAME "So? You got the votes of all the surviving Telvanni councilors? Yes, I know. That means you are Hortator of House Telvanni. But what makes you think I give a damn? Go pester Master Aryon if you want someone to talk to."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal B7_TelvanniHort 50"
 -INFO
  INFO.INAM "97061008048819821$00"
@@ -2635,8 +2806,10 @@ Goodbye"
  INFO.NAME "I see you've gathered the votes of all the surviving Telvanni councilors. I, too, am willing to vote for you as Hortator.  That means you are now the Hortator of House Telvanni. And I have something for you. It's called the ""Robe of the Hortator."" It is an ancient artifact, and hasn't been used in centuries. But I think you'll be pleased. I wish you luck, Hortator. I may even pray for you."
  INFO.SCVR "04JX4B7_AryonHort"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal B7_AryonHort < 50
  INFO.SCVR "12sX2HortatorVotes"
  INFO.INTV [0A 00 00 00]
+ #1: Global-short HortatorVotes > 10
  INFO.BNAM "Journal ""B7_TelvanniHort"" 50
 Journal ""B7_TelvanniHort"" 70
 Player->ModReputation 4
@@ -2650,6 +2823,7 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "I see you've gathered the votes of all the surviving Telvanni councilors. That means you are now the Hortator of House Telvanni. And I have something for you. It's called the ""Robe of the Hortator."" It is an ancient artifact, and hasn't been used in centuries. But I think you'll be pleased. I wish you luck, Hortator. I may even pray for you."
  INFO.SCVR "02sX2HortatorVotes"
  INFO.INTV [0B 00 00 00]
+ #0: Global-short HortatorVotes > 11
  INFO.BNAM "Journal ""B7_TelvanniHort"" 50
 Journal ""B7_TelvanniHort"" 70
 Player->ModReputation 4
@@ -2664,8 +2838,10 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra and Master Vaerin will also be an issue, given your affiliations with the Empire and the Temple. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.SCVR "14JX2TR_TT_Q1"
  INFO.INTV [0A 00 00 00]
+ #1: Journal-Journal TR_TT_Q1 > 10
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "549224644139059594$00"
@@ -2677,8 +2853,10 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra and Master Vaerin will also be an issue, given your affiliations with the Empire and the Temple. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.SCVR "14JX2TT_SevenGraces"
  INFO.INTV [0A 00 00 00]
+ #1: Journal-Journal TT_SevenGraces > 10
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "25232173142371717272$00"
@@ -2690,8 +2868,10 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra and Master Vaerin will also be an issue, given your ties with the Empire and the Temple. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.SCVR "12sX0PCRace"
  INFO.INTV [05 00 00 00]
+ #1: Global-short PCRace = 5
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "296673567227811994$00"
@@ -2703,8 +2883,10 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra and Master Vaerin will also be an issue, given your ties with the Empire and the Temple. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.SCVR "14JX2TR_TT_Q1"
  INFO.INTV [0A 00 00 00]
+ #1: Journal-Journal TR_TT_Q1 > 10
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "20990293361482230812$00"
@@ -2716,8 +2898,10 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra and Master Vaerin will also be an issue, given your ties with the Empire and the Temple. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.SCVR "14JX2TT_SevenGraces"
  INFO.INTV [0A 00 00 00]
+ #1: Journal-Journal TT_SevenGraces > 10
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "1686816753253421260$00"
@@ -2729,6 +2913,7 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra will also be an issue, given your affiliation with the Empire. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Master Vaerin habitually takes issue with the Temple. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "2792019854673432095$00"
@@ -2739,8 +2924,10 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra will also be an issue, because you are an Imperial. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Master Vaerin habitually takes issue with the Temple. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.SCVR "12sX0PCRace"
  INFO.INTV [05 00 00 00]
+ #1: Global-short PCRace = 5
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "1913012758305977282$00"
@@ -2752,6 +2939,7 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Mistress Rathra will also be an issue, given your ties with the Imperial Mages Guild. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Master Vaerin habitually takes issue with the Temple. Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "1186366132054626932$00"
@@ -2763,6 +2951,7 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Master Vaerin will also be an issue, given your affiliation with the Temple. Yes, they may seem less directly concerned, but you will still need the votes of the mainland Telvanni councilors. Mistress Faruna and Master Mithras are not often involved in political matters. Mistress Rathra resents Imperial influence. Her ally Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to convince his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "1959082081349730736$00"
@@ -2773,6 +2962,7 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "The Telvanni councilors on the mainland may seem less directly concerned, but you will still need their votes. Mistress Faruna and Master Mithras are not often involved in political matters, and Master Vaerin habitually takes issue with the Temple. Mistress Rathra resents Imperial influence. Her ally Mistress Eldale is new to the council, which makes her less predictable. Archmagister Dral isn't known to be in the Mundus, so you will have to speak to his Mouth."
  INFO.SCVR "01500"
  INFO.INTV [63 00 00 00]
+ #0: Function-Alarmed = 99
  INFO.BNAM "Journal ""TR_B7_AryonHort"" 13"
 -INFO
  INFO.INAM "80314179200425331$00"
@@ -2783,8 +2973,10 @@ Player->AddItem hortatorrobe 1"
  INFO.NAME "Yes, I understand. You are willing to take the responsibility, and I am willing to vote for you as Hortator. I think most of the other Telvanni councilors will also cooperate, though some might need a little persuading. Master Neloth is ill-tempered, Mistress Dratha doesn't like men, and Mistress Therana is losing her mind. Archmagister Gothren is another problem. He will not refuse you directly, but will delay indefinitely. I recommend that you kill Archmagister Gothren."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.SCVR "11440"
  INFO.INTV [01 00 00 00]
+ #1: Function-PC_Crime_Level = 1
  INFO.BNAM "Journal ""B7_AryonHort"" 55
 Choice ""Continue"" 99
 addtopic ""Mistress Eldale""
@@ -2802,6 +2994,7 @@ addtopic ""Rilvin Dral"""
  INFO.NAME "Yes, I understand. You are willing to take the responsibility, and I am willing to vote for you as Hortator. I think most of the other Telvanni councilors will also cooperate, though some might need a little persuading. Master Neloth is ill-tempered and Mistress Therana is losing her mind. You are not a male, so Mistress Dratha will like you. Archmagister Gothren is another problem. He will not refuse you directly, but will delay indefinitely. I recommend that you kill Archmagister Gothren."
  INFO.SCVR "01500"
  INFO.INTV [02 00 00 00]
+ #0: Function-Alarmed = 2
  INFO.BNAM "Journal ""B7_AryonHort"" 50
 Choice ""Continue"" 99
 addtopic ""Mistress Eldale""
@@ -2822,8 +3015,10 @@ addtopic ""Rilvin Dral"""
  INFO.NAME "Since you have killed one of the leaders of the Ashlander tribes, there is no possibility that you could be considered the Nerevarine of prophecy. If it had been part of the traditional struggles for tribal leadership, it would not have been dishonorable. But you slew a tribal leader for your own interests, not for the good of the tribe, and the Ashlanders will not accept such a foul murderer as their Nerevarine."
  INFO.SCVR "04JX3B8_MeetVivec"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B8_MeetVivec >= 1
  INFO.SCVR "16DX0TR_m4_Mibdinahaz"
  INFO.INTV [01 00 00 00]
+ #1: Dead-Dead TR_m4_Mibdinahaz = 1
 -INFO
  INFO.INAM "518828099127173574$00"
  INFO.PNAM "2391717183755017147$00"
@@ -2833,6 +3028,7 @@ addtopic ""Rilvin Dral"""
  INFO.NAME "You have been named Nerevarine by four Ashlander tribes. You have fulfilled that part of the prophecy. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM "Journal ""B8_All_Nerevarine"" 50"
 -INFO
  INFO.INAM "2124324789138728996$00"
@@ -2843,6 +3039,7 @@ addtopic ""Rilvin Dral"""
  INFO.NAME "You have been named Zainab Nerevarine. You have fulfilled one part of that prophecy. But you must be named Nerevarine by four Ashlander tribes before you have fulfilled the Fifth Trial."
  INFO.SCVR "04JX3B3_ZainabBride"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal B3_ZainabBride >= 50
 -DIAL
  DIAL.NAME "Telvanni bride$00"
  DIAL.DATA [00]
@@ -2855,6 +3052,7 @@ addtopic ""Rilvin Dral"""
  INFO.NAME "This is my new bride? I am very pleased with your gift, %PCName... though she is not so generous in the hips as I would like. I promise to make her a happy bride, and to do her honor as a high-born Telvanni lady. And, as I have said, I will now name you Zainab Nerevarine, War Leader of the Zainab, and Protector of the People. I must also give you the Zainab Thong, an enchanted heirloom of the tribe, which shall be a sign to all Dunmer that the Zainab have named you Nerevarine."
  INFO.SCVR "04JX3B3_ZainabBride"
  INFO.INTV [2F 00 00 00]
+ #0: Journal-Journal B3_ZainabBride >= 47
  INFO.BNAM ";Ashkhan Kaushad; Journal ""B3_ZainabBride"" >= 47; 
 Journal ""B3_ZainabBride"" 50
 ModDisposition 20
@@ -2897,8 +3095,10 @@ ShowMap ""Obainat Camp"""
  INFO.NAME "Thus are joined four tribes of the Ashlanders under one leader, %PCName, the Nerevarine. and together we will hunt the creatures of Dagoth Ur."
  INFO.SCVR "04JX3B8_All_Nerevarine"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal B8_All_Nerevarine >= 50
  INFO.SCVR "14JX3B1_UnifyUrshilaku"
  INFO.INTV [32 00 00 00]
+ #1: Journal-Journal B1_UnifyUrshilaku >= 50
 -INFO
  INFO.INAM "6591144992537117246$00"
  INFO.PNAM "2664515124226204483$00"
@@ -2908,6 +3108,7 @@ ShowMap ""Obainat Camp"""
  INFO.NAME "The Fifth Trial is to join four tribes of the Ashlanders under the Nerevarine. They must put aside pride and tribal squabbles and together face the blighted hosts of Dagoth Ur. The Urshilaku shall name you Nerevarine, but you must concern yourself with the other tribes: the meek Ahemmusa, the wily Zainab, the war-loving Erabenimsun, the tenacious Ishanuran, and the foundling Obainat. They may not be so quick in naming the Nerevarine as the Urshilaku."
  INFO.SCVR "04JX3B1_UnifyUrshilaku"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B1_UnifyUrshilaku >= 1
  INFO.BNAM ";Sul-Matuul; Journal ""A2_6_Incarnate"" >= 50;"
 -INFO
  INFO.INAM "28005266921576122606$00"
@@ -2918,6 +3119,7 @@ ShowMap ""Obainat Camp"""
  INFO.NAME "You have been named Nerevarine by four Ashlander tribes. You have fulfilled that part of the prophecy. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM ";Nibani Maesa"
 -INFO
  INFO.INAM "28489239331556417029$00"
@@ -2928,6 +3130,7 @@ ShowMap ""Obainat Camp"""
  INFO.NAME "The Fifth Trial is: 'A stranger's hand unites the Velothi/Four Tribes call him Nerevarine.'  The Four Tribes are the four tribes of Vvardenfell, the Urshilaku, the Ahemmusa, the Zainab, and the Erabenimsun, as well as the tribes of the mainland, the Ishanuran and the Obainat. When you have been named 'Nerevarine' by four Ashlander tribes, come to me for further guidance, for you will have passed the Fifth Trial."
  INFO.SCVR "04JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal A2_6_Incarnate >= 50
  INFO.BNAM ";Nibani Maesa ;Journal ""A2_6_Incarnate"" >= 50; 
 Journal ""A2_6_Incarnate"" 64"
 -INFO
@@ -2939,6 +3142,7 @@ Journal ""A2_6_Incarnate"" 64"
  INFO.NAME "The Ashlanders are sometimes called the Velothi, for the prophet Veloth who guided us to this land many, many centuries ago. And though there are many more than Four Tribes, tt would truly be a miracle to unite even four who have so long raided and warred with one another. But the Nerevarine must be one who performs miracles."
  INFO.SCVR "04JX3A2_1_MeetSulMatuul"
  INFO.INTV [2D 00 00 00]
+ #0: Journal-Journal A2_1_MeetSulMatuul >= 45
 -DIAL
  DIAL.NAME "Rilvin Dral$00"
  DIAL.DATA [00]
@@ -2951,12 +3155,16 @@ Journal ""A2_6_Incarnate"" 64"
  INFO.NAME "Yes, he has been out of reach for a long time. You would normally have to bid for his Mouth's approval, but since the latter is now out of the picture as well, there is no one to oppose your claim for his vote."
  INFO.SCVR "06DX2TR_m1_T_Malvas_Relvani"
  INFO.INTV [00 00 00 00]
+ #0: Dead-Dead TR_m1_T_Malvas_Relvani > 0
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "44JX4B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #4: Journal-Journal B7_TelvanniHort < 50
  INFO.SCVR "54JX4TR_B7_DralHort"
  INFO.INTV [32 00 00 00]
+ #5: Journal-Journal TR_B7_DralHort < 50
 -INFO
  INFO.INAM "19151168553274821969$00"
  INFO.PNAM "23990262672670216810$00"
@@ -2966,10 +3174,13 @@ Journal ""A2_6_Incarnate"" 64"
  INFO.NAME "Yes, he has been out of reach for a long time. It suspect his Mouth is the one you will need to convince."
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "44JX3TR_B7_DralHort"
  INFO.INTV [0A 00 00 00]
+ #4: Journal-Journal TR_B7_DralHort >= 10
  INFO.SCVR "54JX5TR_B7_DralHort"
  INFO.INTV [1E 00 00 00]
+ #5: Journal-Journal TR_B7_DralHort <= 30
 -INFO
  INFO.INAM "1285380031218317198$00"
  INFO.PNAM "19151168553274821969$00"
@@ -2979,16 +3190,22 @@ Journal ""A2_6_Incarnate"" 64"
  INFO.NAME "Archmagister Dral has not been seen in recent times. His Mouth Malvas Relvani is dead and therefore will not oppose you."
  INFO.SCVR "06DX2TR_m1_T_Malvas_Relvani"
  INFO.INTV [00 00 00 00]
+ #0: Dead-Dead TR_m1_T_Malvas_Relvani > 0
  INFO.SCVR "1CsX0T_Local_NoLore"
  INFO.INTV [00 00 00 00]
+ #1: NotLocal-short T_Local_NoLore = 0
  INFO.SCVR "23sX0TR_Map"
  INFO.INTV [01 00 00 00]
+ #2: Local-short TR_Map = 1
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "44JX4B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #4: Journal-Journal B7_TelvanniHort < 50
  INFO.SCVR "54JX4TR_B7_DralHort"
  INFO.INTV [32 00 00 00]
+ #5: Journal-Journal TR_B7_DralHort < 50
 -INFO
  INFO.INAM "15101229852789621287$00"
  INFO.PNAM "1285380031218317198$00"
@@ -2998,16 +3215,22 @@ Journal ""A2_6_Incarnate"" 64"
  INFO.NAME "Archmagister Dral has not been seen in recent times. Talk to his Mouth, Mage Malvas Relvani, in the Council House of Port Telvannis."
  INFO.SCVR "07XX0TR_m1_T_Malvas_Relvani"
  INFO.INTV [01 00 00 00]
+ #0: NotID-NotID TR_m1_T_Malvas_Relvani = 1
  INFO.SCVR "1CsX0T_Local_NoLore"
  INFO.INTV [00 00 00 00]
+ #1: NotLocal-short T_Local_NoLore = 0
  INFO.SCVR "23sX0TR_Map"
  INFO.INTV [01 00 00 00]
+ #2: Local-short TR_Map = 1
  INFO.SCVR "34JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "44JX4B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #4: Journal-Journal B7_TelvanniHort < 50
  INFO.SCVR "54JX4TR_B7_DralHort"
  INFO.INTV [32 00 00 00]
+ #5: Journal-Journal TR_B7_DralHort < 50
  INFO.BNAM "if ( GetJournalIndex ""TR_B7_DralHort"" == 5 )
 Journal ""TR_B7_DralHort"" 30
 elseif ( GetJournalIndex ""TR_B7_DralHort"" < 20 )
@@ -3025,6 +3248,7 @@ endif"
  INFO.NAME "You have been named Nerevarine by four tribes of the Ashlanders. You have fulfilled the Fifth Trial of the Seven Visions."
  INFO.SCVR "02sX3TR_Fac_NerevarineCount"
  INFO.INTV [04 00 00 00]
+ #0: Global-short TR_Fac_NerevarineCount >= 4
  INFO.BNAM ";Nibani Maesa ;
 Journal ""B8_All_Nerevarine"" 50"
 -INFO
@@ -3036,6 +3260,7 @@ Journal ""B8_All_Nerevarine"" 50"
  INFO.NAME "Sul-Matuul has named you Urshilaku Nerevarine. But until you have been named Nerevarine by four trbes of the Ashlanders, you have not passed the Fifth Trial."
  INFO.SCVR "04JX3B1_UnifyUrshilaku"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal B1_UnifyUrshilaku >= 50
  INFO.BNAM ";Nibani Maesa ;Journal ""B1_UnifyUrshilaku"" >= 50;"
 -INFO
  INFO.INAM "188218893783614073$00"
@@ -3046,6 +3271,7 @@ Journal ""B8_All_Nerevarine"" 50"
  INFO.NAME "In times of great danger, the Ashlander tribes unite under a single war leader. If you can prove to four tribes that you are the Nerevarine, and that the tribes must unite against the threat of the Sixth House, then each ashkhan will declare you 'Nerevarine' and war leader of all tribes. You must go to all the tribal ashkhans, but go first to Sul-Matuul, who is your friend, and who will surely grant you the honor."
  INFO.SCVR "04JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #0: Journal-Journal A2_6_Incarnate >= 50
  INFO.BNAM ";Nibani Maesa ;Journal ""A2_6_Incarnate"" >= 50; 
 Journal ""A2_6_Incarnate"" 66
 addtopic ""Urshilaku Nerevarine""
@@ -3066,6 +3292,7 @@ addtopic ""Obainat Nerevarine"""
  INFO.NAME "The Ishanuran of Armun Ashlands on the mainland are solemn and respectful to Ashlander custom. Long presumed dead in the past, they are nevertheless the last of the established Ashlander tribes of Armun. Seek counsel of their Ashkhan Mibdinahaz and wise woman Yan-Ahhe in Ishanuran camp."
  INFO.SCVR "04JX3B1_UnifyUrshilaku"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B1_UnifyUrshilaku >= 1
  INFO.BNAM ";Sul-Matuul; Journal ""A2_6_Incarnate"" >= 50;"
 -INFO
  INFO.INAM "17325107393060012873$00"
@@ -3096,6 +3323,7 @@ ShowMap ""Obainat camp"""
  INFO.NAME "The foundling Obainat of the Roth Roryn on the mainland represent a union between numerous smaller tribes of Adairenat, Damanu, Harambub and Yeshorbat, brought together by askhan Asha-tara Undunbael in Obainat camp. If you can help them establish their tribe's identity, they might welcome you as a clan friend."
  INFO.SCVR "04JX3B1_UnifyUrshilaku"
  INFO.INTV [01 00 00 00]
+ #0: Journal-Journal B1_UnifyUrshilaku >= 1
  INFO.BNAM ";Sul-Matuul; Journal ""A2_6_Incarnate"" >= 50;"
 -DIAL
  DIAL.NAME "chores$00"
@@ -3110,12 +3338,16 @@ ShowMap ""Obainat camp"""
  INFO.NAME "You are still after the status of Telvanni Hortator. That takes precedence. You can concern yourself with chores after the matter is resolved."
  INFO.SCVR "06DX0TR_m1_T_Rilvin_Dral"
  INFO.INTV [00 00 00 00]
+ #0: Dead-Dead TR_m1_T_Rilvin_Dral = 0
  INFO.SCVR "14JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #1: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "24JX4B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #2: Journal-Journal B7_TelvanniHort < 50
  INFO.SCVR "34JX3TR_B7_DralHort"
  INFO.INTV [32 00 00 00]
+ #3: Journal-Journal TR_B7_DralHort >= 50
 -INFO
  INFO.INAM "1898116688849216552$00"
  INFO.PNAM "552127352755731765$00"
@@ -3126,12 +3358,16 @@ ShowMap ""Obainat camp"""
  INFO.NAME "Lord Dral is absent, and you've been inquiring about the Telvanni Hortator. We may talk of chores after this is over."
  INFO.SCVR "06DX0TR_m1_T_Rilvin_Dral"
  INFO.INTV [00 00 00 00]
+ #0: Dead-Dead TR_m1_T_Rilvin_Dral = 0
  INFO.SCVR "14JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #1: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "24JX4B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #2: Journal-Journal B7_TelvanniHort < 50
  INFO.SCVR "34JX3TR_B7_DralHort"
  INFO.INTV [05 00 00 00]
+ #3: Journal-Journal TR_B7_DralHort >= 5
 -INFO
  INFO.INAM "3058211202287012045$00"
  INFO.PNAM "1898116688849216552$00"
@@ -3142,7 +3378,10 @@ ShowMap ""Obainat camp"""
  INFO.NAME "Lord Dral is absent. I may have chores for you later."
  INFO.SCVR "06DX0TR_m1_T_Rilvin_Dral"
  INFO.INTV [00 00 00 00]
+ #0: Dead-Dead TR_m1_T_Rilvin_Dral = 0
  INFO.SCVR "14JX3A2_6_Incarnate"
  INFO.INTV [32 00 00 00]
+ #1: Journal-Journal A2_6_Incarnate >= 50
  INFO.SCVR "24JX4B7_TelvanniHort"
  INFO.INTV [32 00 00 00]
+ #2: Journal-Journal B7_TelvanniHort < 50
