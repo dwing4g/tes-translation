@@ -880,7 +880,7 @@ Choose
 
 > ST_HardcodedContent::LOC_HC_MenuGamesettings_sClairvoyanceFail
 Clairvoyance could not find a path
-千里眼找不到前行路径
+洞察术找不到前行路径
 
 > ST_HardcodedContent::LOC_HC_MenuGamesettings_sClass
 class
@@ -6632,7 +6632,7 @@ While your compass' quest marker shows you the straight-line direction to your c
 This can be very useful if you become lost in a tortuous cave or ruin."""
 """洞察术能创造一道蓝光<RT_BlueMed>指引你前往当前目标</>。
 
-虽然指南针上的任务标记显示了到当前目标的直线方向，但千里眼能向你展示出具体的路线<RT_BlueMed>，包括弯道和上下坡</>。
+虽然指南针上的任务标记显示了到当前目标的直线方向，但洞察术能向你展示出具体的路线<RT_BlueMed>，包括弯道和上下坡</>。
 
 在迷失于错综复杂的洞穴和遗迹中时，这个法术会非常有用。"""
 
@@ -8339,7 +8339,7 @@ Wishing to grab objects at a distance or to absorb your enemies' spells? Mages s
 <RT_BlueMed>使目标有一定几率反射受到的物理或法术攻击。</>法术强度决定反射的成功率。如果成功，伤害或法术效果将弹回到攻击者身上。
 
 <img id="Clairvoyance" height="desired" width="desired"/>
-<RT_BlueMed>• 千里眼 •</>
+<RT_BlueMed>• 洞察术 •</>
 <RT_BlueMed>向施法者显示到达当前目标的路径。</>"""
 
 > ST_AltarDynamicTexts::LOC_AD_Help_EntryContent_SchoolOfRestoration
@@ -9176,7 +9176,7 @@ Managing Fatigue
 
 > ST_AltarDynamicTexts::LOC_AD_Help_EntryTitle_Clairvoyance
 Clairvoyance
-千里眼
+洞察术
 
 > ST_AltarDynamicTexts::LOC_AD_Help_EntryTitle_CombatSkills
 Combat Skills
@@ -9810,7 +9810,7 @@ Any unsaved progress will be lost. Would you like to restart now?"""
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_0
 I was born 87 years ago.
-我出生于87年前。
+我出生于87年前
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_1
 For 65 years, I've ruled as Tamriel’s Emperor
@@ -9818,95 +9818,95 @@ For 65 years, I've ruled as Tamriel’s Emperor
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_2
 but for all these years,
-但这么多年以来，
+但这么多年以来
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_3
 I've never been the ruler of my own dreams.
-我却从未统御过自己的梦境。
+我却从未统御过自己的梦境
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_4
 I have seen the gates of Oblivion,
-我曾见过湮灭之门，
+我曾见过湮灭之门
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_5
 beyond which no waking eye may see.
-那凡人之眼所不得见的。
+那凡人之眼所不得见的
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_6
 Behold... in darkness a doom sweeps the land.
-看啊…末日在黑暗中席卷大地。
+看啊…末日在黑暗中席卷大地
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_7
 This is the 27th of Last Seed, the year of Akatosh 433.
-这阿卡托什历433年，末种月27日。
+如今是阿卡托什历433年，末种月27日
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_8
 These are the closing days of the Third Era
-这第三纪元末期
+第三纪元已时日无多
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_INTRO_9
 and the final hours of my life.
-我生命中最后的时光。
+我生命中最后的时光
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_0
 The amulet is shattered.
-护符已碎。
+护符破碎
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_1
 Dagon is defeated.
-大衮被打败了。
+大衮已然溃败
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_10
 When the next Elder Scroll is written,
-当下一份上古卷轴著成之时，
+当下一份上古卷轴著成之时
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_11
 you shall be its scribe.
-你便是它的书写者。
+你将成为它的抄写员
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_12
 The shape of the future,
-未来的格局，
+未来的风起云涌
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_13
 the fate of the Empire,
-帝国的命运，
+帝国的昭昭天命
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_14
 these things... now... belong to you.
-这一切的一切，都将由你谱写。
+一切的一切，现在都将由你谱写
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_2
 With the dragon's blood and the Amulet of Kings
-龙之血脉与众王护符也是如此。
+蒙龙之血脉与众王护符之福
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_3
 we have sealed the Gates of Oblivion, forever.
-我们永久封印了湮灭之门。
+我们永久封印了湮灭之门
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_4
 The last of the Septims passes now into history.
-塞普汀王朝最后的血脉也沉入历史长河。
+塞普汀王朝最后的血脉也沉入历史长河
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_5
 I go gladly, for I know my sacrifice is not in vain.
-我十分欣喜，因为我深知，我的牺牲并没有白费。
+我在欣喜中离去，只因我深知，我的牺牲没有白费
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_6
 I take my place with my father,
-我与我的父亲，
+我与我的父亲
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_7
 and my father's fathers.
-以及历代先祖同在。
+以及历代先祖同在
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_8
 The Third Age has ended,
-第三纪元已然终结，
+第三纪元已经结束
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Subtitles_OUTRO_9
 and a new age dawns.
-新纪元的黎明也已到来。
+新纪元的黎明也已到来
 
 > ST_AltarDynamicTexts::LOC_AD_Main_Title_EULATitle
 End User License Agreement
@@ -15260,7 +15260,7 @@ May the Nine guard and guide you!"""
 
 *公会区*
 
-安维尔最热闹的地方在公会区大门(或者叫"正门"或"北门")内侧附近。在这里你可以看到安维尔最漂亮和最丑陋的建筑并排站在一起。公会会馆保持着整洁，被良好地维护着。按照西罗帝尔的通常标准来说，法师公会和战士公会是雄心勃勃和勤奋的。法师公会的首领卡拉希尔，是一位声誉良好的学者，也是亡灵法术，召唤术和黑魔法的公开敌人。这里的战斗公会人员充足，非常活跃，没有任何迹象表明它像西罗帝尔其他地方的战斗公会那样无能和士气低下。然而，法师公会旁边是一处废墟，长时间的封闭和废弃，是个非常碍眼的地方。
+安维尔最热闹的地方在公会区大门(或者叫"正门"或"北门")内侧附近。在这里你可以看到安维尔最漂亮和最丑陋的建筑并排站在一起。公会会馆保持着整洁，被良好地维护着。按照西罗帝尔的通常标准来说，法师公会和战士公会是雄心勃勃和勤奋的。法师公会的首领卡拉希尔，是一位声誉良好的学者，也是死灵法术，召唤术和黑魔法的公开敌人。这里的战斗公会人员充足，非常活跃，没有任何迹象表明它像西罗帝尔其他地方的战斗公会那样无能和士气低下。然而，法师公会旁边是一处废墟，长时间的封闭和废弃，是个非常碍眼的地方。
 
  
 
@@ -15451,7 +15451,7 @@ Follow the Nine to Glory!"""
 
 　其中一个移民就是现在的夏丁赫尔伯爵。安德尔·因达瑞斯是晨风哈拉鲁家族的成员，但他来夏丁赫尔是为了寻求更好的机遇。他突然进入了西罗帝尔贵族中的最高阶层，这很难解释，西罗帝尔大多数的古老家族都理所当然地认为他是一个专横的暴发户。然而，伯爵夫人娜莎萨·因达瑞斯被发现在市政厅楼梯下被重殴致死，立即引发了丑闻。有关伯爵放荡，暴怒和不忠的传闻表明，她死亡背后隐藏着一个更为黑暗的秘密。
 
-　夏丁赫尔的阿尔凯教堂很少有人做礼拜。伯爵树立了一个不好的榜样，他从不踏进教堂一步。但是，也许是出于对生灵的审判的恐惧，他才避免把自己置于九圣灵的眼皮底下！夏丁赫尔的主教，祭司和治疗师都是善良的人，是信仰坚定的讲师，但教堂中最高贵，最受人尊敬的神职人员是埃兰迪尔，阿尔凯活生生圣徒，一位不知疲倦的圣教战士。他反对魔法公会和帝国战斗学院对于亡灵法术的邪恶实践。
+　夏丁赫尔的阿尔凯教堂很少有人做礼拜。伯爵树立了一个不好的榜样，他从不踏进教堂一步。但是，也许是出于对生灵的审判的恐惧，他才避免把自己置于九圣灵的眼皮底下！夏丁赫尔的主教，祭司和治疗师都是善良的人，是信仰坚定的讲师，但教堂中最高贵，最受人尊敬的神职人员是埃兰迪尔，阿尔凯活生生圣徒，一位不知疲倦的圣教战士。他反对魔法公会和帝国战斗学院对于死灵法术的邪恶实践。
 
 　从外表上看，夏丁赫尔的两个客栈都很体面，但"新土地"客栈的老板是一个卑鄙，世俗的暗精灵恶棍，而夏丁赫尔桥畔客栈的老板是一位高贵，虔诚的帝国妇女。所以我相信你知道哪个地方会为你提供优良，合理的食物，并为你提供一张安全，干净的床。在那里你不太可能因为你的钱包而被杀。夏丁赫尔书店的老板是马奇-娜，一个阿尔贡，我从未见过一个比她更粗鲁，更不讨人喜欢的人。尽管如此，她挑选的书还是很好的，而且价格也很合理。
 
@@ -16207,7 +16207,7 @@ In Morrowind, both worshippers and sorcerers summon lesser Daedra and bound Daed
 
 波耶西亚，阿祖拉和梅法拉是善良迪德拉。饥饿是阴谋之父波耶西亚手下强大而暴力的小迪德拉。它行动灵活，长肢长尾，有野兽般的头骨，以其接触便能让人麻痹以及使武器与护甲解体破碎的能力而闻名。影暮翼人是黄昏和黎明女神阿祖拉的信使。它与西方野蛮凶残的鹰妖类似，不过它女性化的一面要更加迷人，其长而尖锐的钩状尾巴是极其致命的武器。蛛魔是梅法拉的仆人，它们是蜘蛛人形生物，拥有人类比例的裸露头部，躯干和手臂，下半身是巨大蜘蛛的八条腿和甲壳。可惜，这些迪德拉十分凶猛，毫不讲理，因此不能相信它们听从织歌者的命令。因此，晨风很少有术士愿意召唤或与这种生物建立契约。
 
-梅鲁涅斯·大衮，马拉卡斯，谢尔格拉斯和莫拉格·巴尔是邪恶迪德拉。与梅鲁涅斯·大衮有关的有以下三个迪德拉：敏捷而讨厌的劣魔，凶猛而形似野兽的惊惧兽，以及高贵而致命的魔人。被称为魔鳄兽的鳄鱼头人形迪德拉是莫拉格·巴尔的仆人，巨大但愚钝的奥格瑞姆是马拉卡斯的仆人。谢尔格拉斯的小迪德拉(黄金圣徒)外表是个衣着单薄的人类女性，魔法抗性很强，是危险的咒术师。
+梅鲁涅斯·大衮，马拉卡斯，谢尔格拉斯和莫拉格·巴尔是邪恶迪德拉。与梅鲁涅斯·大衮有关的有以下三个迪德拉：敏捷而讨厌的劣魔，凶猛而形似野兽的惊惧兽，以及高贵而致命的魔人。被称为魔鳄兽的鳄鱼头人形迪德拉是莫拉格·巴尔的仆人，巨大但愚钝的奥格力姆是马拉卡斯的仆人。谢尔格拉斯的小迪德拉(黄金圣徒)外表是个衣着单薄的人类女性，魔法抗性很强，是危险的咒术师。
 
 侍灵(元素迪德拉)是晨风另一种常见的小迪德拉。侍灵与大君之间具有没有约束性的亲属关系或结盟关系，他们随心所欲地听命于掌管某个领域的大君，面对眼前的诱惑，蛊惑或机会，他们会视情况改变自己的立场。
 
@@ -16745,7 +16745,7 @@ The most powerful mages in Tamriel were once beginners. They all had similar ear
 
 
 
-晨风省诞生简史
+论晨风
 帝国省份巡礼
 
 
@@ -19248,39 +19248,39 @@ By the intercession of St. Alessia, you may be so filled with grace, and the str
 <font face=1>九圣灵十诫
 
 <div align="left">
-通过圣阿莱西亚的代祷，你身上会充盈着恩典，以及恩典带来的力量与智慧。通过这些教义，你将了解九圣灵及其荣耀的真正含义。要把所有的真理和美德巨细无遗地传达给人类，必须用尽汪洋般的笔墨，将他们的智慧写满穹苍般的纸张。然而睿智的阿卡托什知道人类没有耐心，也不愿踏上艰险的求真之路，于是他留下了这十条极为清晰，简洁的规诫供人记诵。
+蒙圣·阿莱西亚代祷，愿你得以充满恩典，以及恩典带来的力量与智慧。借由这些教诲，领会九圣灵的真义与祂们的荣光。若要向世人的心灵阐明真理与美德那万千精微奥义，纵使四海为墨，苍穹为纸，也难以尽书。然而，阿卡托什以其智慧，深知人心何其浮躁，又何其厌恶艰险的求真之路，故而准许这十条简明诫命昭示于世，以有力之措辞，作凝练之阐释。
 
 
-1，斯滕达尔说道：对泰姆瑞尔大陆上的人们都要友善和慷慨。保护弱者，医治病者，并向需要帮助的人施以援手。
+一、斯滕达尔如是说： 善待泰姆瑞尔的人民，慷慨施予。保护弱者，医治病患，接济贫乏。
 
-2，阿尔凯说道：尊敬脚下的土地，尊敬土地上的众生以及灵魂，尊敬活着的和已亡故的。守卫并管理凡人世界的边境，不要亵渎死者的灵魂。
+二、阿尔凯如是说： 敬重大地与万物生灵，以及生者与死者之魂。守护照看凡世的边界，切勿亵渎逝者的灵魂。
 
-3，玛拉说道：要有严肃的处事作风并安宁地生活着。尊敬你的父母，保证你的家园和家庭的和平和安定。
+三、玛拉如是说： 生活应当节制而平和。孝敬父母，维护家园与家庭的和平与安宁。
 
-4，泽尼萨尔说道：努力地工作，你将会受到奖赏。明智地消费，你将会得到舒适的生活。不要偷盗，否则你将会受到应有的惩罚。
+四、泽尼萨尔如是说： 勤勉劳作，你将有所收获。谨慎理财，你将生活安逸。切勿偷窃，你将受到惩戒。
 
-5，塔洛斯说道：在战争中显示你的强壮。在对付敌人和邪恶时要表现勇敢。保护泰姆瑞尔大陆上的子民。
+五、塔洛斯如是说： 为战争而锤炼自身。勇敢面对敌人与邪恶，捍卫泰姆瑞尔的人民。
 
-6，吉娜瑞斯说道：明智地使用自然给予的礼物。尊敬大自然的力量，敬畏大自然的怒火。
+六、吉娜瑞斯如是说： 明智地运用自然的恩赐。敬畏她的力量，也要畏惧她的怒火。
 
-7，蒂贝拉说道：向艺术以及爱情的奥秘敞开心扉。珍惜朋友间的友谊。寻找乐趣并从爱情的奥秘中获得灵感。
+七、蒂贝拉如是说： 敞开心扉，领悟艺术与爱情的高贵奥秘。珍视友谊带来的馈赠。在爱情的神秘中寻求喜悦与启迪。
 
-8，尤利安诺斯说道：了解事实的真相。遵守法律。在犹豫不决时寻求智者的帮助。
+八、尤利安诺斯如是说： 探求真理，遵守律法。心存疑惑之时，向智者求取智慧。
 
-9，阿卡托什说道：为你的帝王服务并遵从他的意愿。学习那次契约。尊敬九圣灵，做好你的本职工作，注意来自圣徒们和祭司们的命令。
+九、阿卡托什如是说： 效忠并服从皇帝。研习圣约。崇拜九圣灵，恪尽己任，并谨遵圣徒与祭司的训诫。
 
-10，九圣灵说道：遵守以上的教义，这将会对每个人都有好处。
+十、九圣灵如是说： 最重要的是，彼此善待。
 
  
-　只要每个人都照一下由这些神令所组成的明镜，那么从镜中折射出来的福佑将会与他紧紧拥抱，他会觉的沮丧，感到自己的卑微并从内心深感悔悟，之后他就会开始严格遵守这些来自九圣灵的十诫。严格遵守十诫的人可以去九圣灵的祭坛并受到神的祝福，他将会得到九圣灵给予的医疗或是安慰，在接受嘱咐后他也许会奉上自己的感谢之情。
+倘若世人皆能以这些诫命为镜，窥见那一心谨守诫命便可拥入怀中的福乐，那么他必将心生敬畏，谦卑自省，痛改前非。顺从诫命之人，可以前往九圣灵的圣坛，蒙受九圣灵的祝福，得到祂们的慰藉与疗愈，并为所受的诸多恩典献上感恩。
 
-　不遵守十诫以及内心邪恶的人将不允许靠近神的祭坛。全知，睿智的九圣灵给予他的那些智慧将会离他而去，他将会在无知和罪过的双重枷锁下度过自己的余生。他将会背起由他所犯罪行所组成的重担。他的恶行将会暴露在众人和众神面前，因此他将得不到来自九圣灵祭坛的神的祝福以及神的慰藉。
+恶人却罔顾训诫、转身背离，抛弃全知全智的九圣灵赐予的朴素智慧，终其一生沉沦于罪业与愚昧之中。他将背负罪行的可怖枷锁，他的恶名昭于世人与神灵，休想从九圣灵的圣坛与神龛求得祝福或慰藉。
 
-　但那些邪恶的而又愚蠢的人的命运却不会被注定，因为神灵们有着无限的仁慈，九圣灵说道，"悔过并多行善事，来自恩典之泉的泉水将会再次撒泼到你的身上。"
+然而，恶人与愚者并非永遭弃绝。九圣灵怀着无边的慈悲如此宣示：“诚心悔改，力行善举，恩典之泉将再度倾注于你。”
 
- 　忏悔你的罪行！交付由帝国规定的罚金，你上交的罚金可能会用于教义的传播还可以使全民受益！
+ 忏悔你的罪行！向皇帝缴纳罚金，它将用以向世人传播信仰，让万民得享恩泽！
 
-　多做善事，这样你就可以通过那些神圣的契约来赎回你那已经逝去的名声！让九圣灵以及所有人都看见你的正直一面，你将可以再次接近九圣灵的祭坛以及教堂的神殿以获得来自圣灵们的祝福和慰藉。"""
+力行你的善举！以光辉的善行洗刷恶名！向世人与九圣灵彰显义人之美名，如此你便能再次走近教堂的圣坛与神龛，领受九圣灵的慰藉与祝福。"""
 
 > ST_BookContent::LOC_BK_Book2ReligiousTheAmuletofKings
 """<div align="center">
@@ -20938,7 +20938,7 @@ The Argonian Account
 锻莫古代传说，第十一部
 马罗巴·苏尔著
 
-纳契尔巴年轻的时候喜欢冒险，后来成长为一位富有智慧的老锻莫。他一生追求真理，反对迷信。他有许多发明，并提出了许多以他名字命名的学术理论。但世上的许多东西仍令他困惑不已，而令他最不解的是伊德拉和迪德拉的本质。经过许多研究，他断定许多神是由人类和精灵虚构出来的。
+纳契尔巴年轻的时候喜欢冒险，后来成长为一位富有智慧的老锻莫。他一生追求真理，反对迷信。他有许多发明，并提出了许多以他名字命名的学术理论。但世上的许多东西仍令他困惑不已，而令他最不解的是艾德拉和迪德拉的本质。经过许多研究，他断定许多神是由人类和精灵虚构出来的。
 
 然而，他最不明白的是，神到底有多大的力量。是神在掌握着这个世界，还是由卑微的生物决定自己的命运？纳契尔巴即将步入终年，他一定要弄清楚这个最基础的问题。
 
@@ -21548,23 +21548,23 @@ A novice thief breaks many picks while learning his trade. Only with time and pr
 <DIV ALIGN="LEFT">
 
 
-缇薇芭：当然不是，大人！我只是来打扫您的房间的。
+尾巴翘翘：当然不是，大人！我只是来打扫您的房间的。
 
 克兰提乌斯·科尔托：真的吗？没别的理由吗？小宝贝？只是打扫房间？
 
-缇薇芭：我不知道您在说什么，主人。我只是个卑贱的阿尔贡女仆。
+尾巴翘翘：我不知道您在说什么，主人。我只是个卑贱的阿尔贡女仆。
 
 克兰提乌斯·科尔托：是吗？小妹妹。身材真不错啊。看看那双美腿，还有那匀称标致的尾巴。
 
-缇薇芭：您让我很难堪，大人！
+尾巴翘翘：您让我很难堪，大人！
 
 克兰提乌斯·科尔托：别怕，你在我这里很安全。
 
-缇薇芭：我必须把房间打扫完，大人。否则女主人会要我的脑袋的！
+尾巴翘翘：我必须把房间打扫完，大人。否则女主人会要我的脑袋的！
 
 克兰提乌斯·科尔托：打扫是吧？那我给你找点事干。来，擦擦我的长枪。
 
-缇薇芭：可它这么大！这得花上一晚上的！
+尾巴翘翘：可它这么大！这得花上一晚上的！
 
 克兰提乌斯·科尔托：我们有的是时间，亲爱的。有的是时间。
 
@@ -22525,7 +22525,7 @@ Probably the most rare and even outlawed item of all the great prizes is the Dae
 <DIV align="center">
 术士之戒
 <DIV align="left">
-　大法师锡拉巴内的术士之戒是神话和传说中最受欢迎的宝物之一。在泰姆瑞尔的古代历史中，锡拉巴内通过明智地使用他的戒指拯救了整个大陆，从那以后，它帮助了那些没有那么崇高目标的冒险家。它最有名的能力是能反射施放在穿戴者身上的魔法，提高施法者的速度和恢复生命力。没有一个冒险家能长时间戴着术士之戒，因为据说只有锡拉巴内自己才能支配这枚戒指。
+　大法师西拉巴内的术士之戒是神话和传说中最受欢迎的宝物之一。在泰姆瑞尔的古代历史中，西拉巴内通过明智地使用他的戒指拯救了整个大陆，从那以后，它帮助了那些没有那么崇高目标的冒险家。它最有名的能力是能反射施放在穿戴者身上的魔法，提高施法者的速度和恢复生命力。没有一个冒险家能长时间戴着术士之戒，因为据说只有西拉巴内自己才能支配这枚戒指。
 
  
 <DIV align="center">
@@ -23278,7 +23278,7 @@ Varieties Of Daedra
 
 魔人的最高级别是魔人王士，又叫"王孙"。这类战士公爵属于"魔人王士"，即梅鲁涅斯·大衮的私人卫队。魔人王士很少会在泰姆瑞尔现身，他们往往会留在梅鲁涅斯·大衮身旁，或者指挥大衮极为看重或关注的行动。
 
-我在迪维斯·菲尔的尸化病疗养院服务期间，还遇到了魔人之外的其它各种迪德拉：奥格瑞姆和黄金圣徒，魔鳄兽和影暮翼人，还有劣魔和惊惧兽。关于这些迪德拉，可以说的东西有很多，有用或可靠的内容却很少。
+我在迪维斯·菲尔的尸化病疗养院服务期间，还遇到了魔人之外的其它各种迪德拉：奥格力姆和黄金圣徒，魔鳄兽和影暮翼人，还有劣魔和惊惧兽。关于这些迪德拉，可以说的东西有很多，有用或可靠的内容却很少。
 
 不过我也注意到，迪维斯·菲尔希望找到与魔人性格相似，但力量更强大，更独立自主，或者本身就是主宰级的迪德拉，因此他召唤了希维莱。他们的性格与脾气都与魔人相似，但厌恶被他人支配，一旦认为自己没有得到应有的尊重，就容易做出不忠和背叛之举。
 
@@ -25252,12 +25252,12 @@ Servatius Quintilius was recently promoted to Watch Captain to replace Hieronymu
 """<FONT face=1><DIV align="center">
 <IMG ID="BOOK/BROADSHEETHEADER01.DDS" width="desired" height="desired"/> 
 
-新巡卫队长上任
+新戍卫队长上任
 
 <DIV align="left">
-瑟瓦提乌斯·昆蒂里乌斯最近被提拔为巡卫队长，填补了赫罗尼穆斯·莱克斯留下的空缺。在莱克斯队长的职业生涯中，最大的亮点就是与神秘大盗和团伙首领"灰狐"之间的斗智斗勇。而与此同时，赫罗尼穆斯·莱克斯也宣布自己将应安维尔的米罗娜·乌布兰诺克斯伯爵夫人之邀，前往就任她的卫队队长一职。
+瑟瓦提乌斯·昆蒂里乌斯最近被提拔为戍卫队长，填补了赫罗尼穆斯·莱克斯留下的空缺。在莱克斯队长的职业生涯中，最大的亮点就是与神秘大盗和团伙首领"灰狐"之间的斗智斗勇。而与此同时，赫罗尼穆斯·莱克斯也宣布自己将应安维尔的米罗娜·乌布兰诺克斯伯爵夫人之邀，前往就任她的卫队队长一职。
 
-昆蒂里乌斯队长讲求实际，他并不相信盗贼公会和传奇宗师灰狐是真正存在的。他作出保证，在他的管理下，各地区都能享受到平和有序的生活。守卫的巡逻路线都会公布，方便市民们在需要时能迅速找到巡卫帮忙。
+昆蒂里乌斯队长讲求实际，他并不相信盗贼公会和传奇宗师灰狐是真正存在的。他作出保证，在他的管理下，各地区都能享受到平和有序的生活。守卫的巡逻路线都会公布，方便市民们在需要时能迅速找到戍卫帮忙。
 
 在被问及这样公开信息是否也会让小偷们有机可乘，昆蒂里乌斯队长回答道："当然不会。犯罪分子都很蠢，否则早就去做正经工作了，对吧？这是显而易见的。你们信使都是聪明人，还是把打击罪犯的工作交给我这样的专业人士吧。""""
 
@@ -25985,7 +25985,7 @@ Your penitent lover"""
 
 > ST_BookContent::LOC_BK_ClutterPotionRecipe04
 <FONT face=5>For a minor Restore Health potion, crumble some Cairn Bolete cap over roasted Boar Meat. Chop finely and mix together with a mortar and pestle. Add water to create a solution that can be drunk.
-<FONT face=5>要制作小剂量的恢复生命药水，需要将一些石冢松茸菌盖洒在烤野猪肉上。剁碎，然后用研钵和杵混合研磨。加水制成可以饮用的溶液。
+<FONT face=5>要制作小剂量的恢复生命药水，需要将一些石冢牛肝菌菌盖洒在烤野猪肉上。剁碎，然后用研钵和杵混合研磨。加水制成可以饮用的溶液。
 
 > ST_BookContent::LOC_BK_ClutterPotionRecipe05
 <FONT face=5>A potion of Restore Willpower is made by heating Minotaur Horn and Primrose Leaves. Grind the results together with a mortar and pestle. Add water to create a drinkable fluid.
@@ -26426,7 +26426,7 @@ Rejoice in succeeding our test;"""
 梦想实现已经不远；
 
 寻找那位志同道合的姐妹，
-羞怯的暗精灵，期待与你相会；
+羞怯的丹莫，期待与你相会；
 熟知招火唤炎之术，
 她将指引你前往火葬柴堆，
 
@@ -26654,7 +26654,8 @@ Varsa Baalim
 <FONT FACE=4>
 
 
-大衮的试炼<DIV align='left'>
+Test of Dagon
+<FONT FACE=5>（大衮的试炼）<DIV align='left'>
 <FONT FACE=1>
 
 
@@ -27149,11 +27150,11 @@ Jobasha Bookseller
 护盾，强化耐力
 
 尤利安诺斯灼腹：
-圣莲子，羽衫草叶 x2
+圣莲子，碎米荠叶 x2
 抵抗冰霜，强化生命
 
 麻肤蜜酒：
-龙舌，羽衫草叶 x2
+龙舌，碎米荠叶 x2
 抵抗火焰，强化生命
 
 醉人秘酿：
@@ -27419,7 +27420,7 @@ Jobasha Bookseller
 """<font face=5>
 
 
-应您的要求，我已经雇佣了亚松队长，一名退役的军团军官，拥有无可挑剔的资历，负责战角城堡的武装部队。我已经指示他自行雇佣两名额外的武装人员，以充实城堡守卫的编制。我相信这符合您的要求。
+应您的要求，我已经雇佣了城堡长亚松，一名退役的军团军官，拥有无可挑剔的资历，负责战角城堡的武装部队。我已经指示他自行雇佣两名额外的武装人员，以充实城堡守卫的编制。我相信这符合您的要求。
 一如既往，您的老相识，
 尼尔法斯·奥姆里安
 市场区，商人酒馆
@@ -40995,7 +40996,7 @@ Vangaril
 
 十步标志着蛆虫之王的愤怒，十一步穿过焦灼的湮灭之门！
 
-<font face=4>死亡之虫占据着万加里尔
+<font face=4>Worm of Death Take Vangaril<font face=5>（死亡之虫占据着万加里尔）
  """
 
 > ST_BookContent::LOC_BK_LostBoyCaverns003
@@ -41031,7 +41032,7 @@ Your days are at an end, your blind bureaucracy finished! Your maggot-filled hea
 """<font face=5>
 致法师公会的公开信
 你们的日子到头了，你们愚蠢的官僚作风将被清除！你们那充满蛆虫的心脏会在我内殿的屋檐下腐烂，你们的血肉不过是破烂的死肉，你们那渺小的灵魂将被抹除！我会一个接一个地吞噬你们！巫妖依兰杜尔-万加里尔的可怕力量将成为你们的终结！达德拉艾卡！曼尼马克代德洛斯科瓦奇曼尼马克
-<font face=4>依兰杜尔·万加里尔
+<font face=4>Erandur Vangaril<font face=5>（依兰杜尔·万加里尔）
 <font face=5>湮灭茨卡茨卡塔卡艾什！"""
 
 > ST_BookContent::LOC_BK_MG05FingersScroll
@@ -41419,7 +41420,7 @@ by Mankar Camoran
 曼卡·卡莫兰著
 
 <DIV align="center">
-<font face=4>大衮
+<font face=4>DAGON
 
 <font face=1><DIV align="left">
 <IMG ID="BOOK/FANCY_FONT/G_68X61.DDS" width="desired" height="desired"/>新人教徒，向你致以问候，首先我向你保证：曼卡·卡莫兰曾经和你一样，懵懂地沉睡于无知的迷雾中。我等凡人离开母胎的梦境之时，皆是赤裸无依，唯有与母亲的神圣连结作为庇护。我们必须通过修行与虔诚，最终以新生的双眼离开尘世的家园，不再需要也不再惧怕她的庇护。在这神圣的时刻，我们已将她永远毁灭，踏入魔君大衮的圣域。
@@ -41483,7 +41484,7 @@ by Mankar Camoran
  """
 """
 
-<font face=3><FONT color="753B21"><DIV align="center">
+<font face=3><DIV align="center">
 《扎克西斯秘典》注解
 
 <DIV align="center">
@@ -41493,12 +41494,12 @@ by Mankar Camoran
 曼卡·卡莫兰著
 
 <DIV align="center">
-<font face=4>阿尔塔敦
+<font face=4>ALTADOON
 
-<font face=1><FONT color="753B21"><DIV align="left">
+<font face=1><DIV align="left">
 <IMG ID="BOOK/FANCY_FONT/W_69X62.DDS" width="desired" height="desired"/>凡得此文者，我皆视之为兄弟。
 
-<IMG ID="BOOK/FANCY_FONT/A_70X61.DDS" width="desired" height="desired"/>答案是解放。当马尔比欧的奴隶得知了努曼提亚的真相，推翻了他们的狱王玛兹提亚克时，扎克西斯秘典将他称为阿尔卡因。玛兹提亚克的尸体被他的白骨行者拖过街道，血肉在岩石上被撕裂，而那些曾经爱他的天使不再饮他的甜蜜脓血，而是高喊：“让所有人知晓自由意志，并随心所欲地行事！”
+<IMG ID="BOOK/FANCY_FONT/A_70X61.DDS" width="desired" height="desired"/>答案是解放。当玛比奥格的奴隶得知了努曼提亚的真相，推翻了他们的狱王玛兹提亚克时，扎克西斯秘典将他称为阿尔卡因。玛兹提亚克的尸体被他的白骨行者拖过街道，血肉在岩石上被撕裂，而那些曾经爱他的天使不再饮他的甜蜜脓血，而是高喊：“让所有人知晓自由意志，并随心所欲地行事！”
 
 <IMG ID="BOOK/FANCY_FONT/Y_62X62.DDS" width="desired" height="desired"/>你的到来已经在魔君大衮的利刃之书中被预示。偶像将一个个地离你而去。在那些尚未见到你的人眼中，你已被仰慕；你，这个曾经游历四方的人，将成为打破枷锁的先锋。你，我的兄弟，将与我一同坐在乐园中，摆脱一切未知。是的，我会向你展示他的书以及那丑陋而多羽的规则，好让你能够用符号表达出你已经明白的：毁灭的本质不过是未被奴役者的精髓。我不会责怪你的失误，因为那是预料中的事，且已受到恩膏的宽恕。我也不希望你遭遇失败，虽然没有失败，你或许本可以在未来的无限大地上超越我。魔君大衮并不愿你经历痛苦，除非那痛苦对你至关重要。正如祂所愿，你也必须心怀渴望，并从神的典籍中领悟这一点：渴望的仪式。
 
@@ -41569,7 +41570,7 @@ by Mankar Camoran
 曼卡·卡莫兰著
 
 <DIV align="center">
-<font face=4>齐姆
+<font face=4>CHIM
 
 <font face=1><DIV align="left">
 <IMG ID="BOOK/FANCY_FONT/T_52X61.DDS" width="desired" height="desired"/>通天之塔直抵诸天界限，新晋兄弟啊，攀登塔顶，人可心想事成。更有甚者，他可保持本真，却为后来者开辟新径。这是努-曼提亚的第三把钥匙，亦是凡人成圣，圣人还俗之奥秘。轮之骨需其血肉，此乃人类遗产。
@@ -41588,7 +41589,7 @@ by Mankar Camoran
 
 <IMG ID="BOOK/FANCY_FONT/U_66X62.DDS" width="desired" height="desired"/>你要知道，那些神秘的法则终将如热寂般消散。在此，“第一塔律令：束缚变异者，使其不再为害。如梦达斯位面之神，他的后代也将如此，将剥离他们的神性。我们是八重主宰，我们镇守着帕多枚的家园。”
 
-<IMG ID="BOOK/FANCY_FONT/C_59X61.DDS" width="desired" height="desired"/>齐姆。那些知晓它的人可以重塑大地。见证那曾经丛林茂密的赤王之家。
+<IMG ID="BOOK/FANCY_FONT/C_59X61.DDS" width="desired" height="desired"/>歧姆。那些知晓它的人可以重塑大地。见证那曾经丛林茂密的赤王之家。
 
 <IMG ID="BOOK/FANCY_FONT/H_62X62.DDS" width="desired" height="desired"/>进入天堂如回到母体。埃·阿尔玛鲁玛！奥比斯已经被彻底终结。
 
@@ -41645,7 +41646,7 @@ by Mankar Camoran
 曼卡·卡莫兰著
 
 <DIV align="center">
-<font face=4>加尔托克
+<font face=4>GHARTOK
 
 <DIV align="left">
 <font face=1><IMG ID="BOOK/FANCY_FONT/M_65X62.DDS" width="desired" height="desired"/>愿第四把钥匙的持有者不要忘记：梦达斯位面曾完全由暴虐的蟹灵之王们统治，他们各自为政，海洋在他们的奴役之下战事不断。他们如时间图腾般古老，却邪恶，充满嘲弄和亵渎的力量。任何生灵都只能在蟹灵的意愿下生存。
@@ -41656,13 +41657,13 @@ by Mankar Camoran
 
 <IMG ID="BOOK/FANCY_FONT/D_80X61.DDS" width="desired" height="desired"/>学徒们！正如梅鲁涅斯推翻了利格，粉碎了他的头颅，宣告十九加九加九片海洋的自由。这样的时刻终将再次来临，他也将粉碎西罗帝尔的蛇冠，建立新权！
 
-<IMG ID="BOOK/FANCY_FONT/A_70X61.DDS" width="desired" height="desired"/>未来的一切都将改变，就如过去一切都曾被改变。伴随着神性的词语“努-曼提亚”，爆发了一场宏大的起义，齐姆-埃尔·加吉格的塔被抹除，狂妄者的圣殿骑士被屠杀，血液如露水般溅落到深坑，深坑里疯狂的奴隶用锁链和牙齿反抗他们的狱卒。那如野火般蔓延的，是希望。
+<IMG ID="BOOK/FANCY_FONT/A_70X61.DDS" width="desired" height="desired"/>未来的一切都将改变，就如过去一切都曾被改变。伴随着神性的词语“努-曼提亚”，爆发了一场宏大的起义，歧姆-埃尔·加吉格的塔被抹除，狂妄者的圣殿骑士被屠杀，血液如露水般溅落到深坑，深坑里疯狂的奴隶用锁链和牙齿反抗他们的狱卒。那如野火般蔓延的，是希望。
 
 <IMG ID="BOOK/FANCY_FONT/Y_62X62.DDS" width="desired" height="desired"/>我的主啊！您的黎明倾听着，整个奥比斯在呐喊着自由！梅鲁涅斯降临了！除自由意志外再无统治！
 
 <IMG ID="BOOK/FANCY_FONT/S_61X62.DDS" width="desired" height="desired"/>您的红色军团从利格的领地移动到寒冷的腹地，面对那股力量即使是太阳也会被撕裂，那是自由人的军团，库里被推翻，贾夫被推翻，霍马-吉尔也被彻底踏平，从此更名为霍尔。圣门时代到来时，这一幕还将多次上演。
 
-<IMG ID="BOOK/FANCY_FONT/U_66X62.DDS" width="desired" height="desired"/>古老的锁链之城马尔比欧在久困下被推翻，新生的自由燃烧了整个城市。加尔格和莫尔-加尔格在同一个夜晚被推翻，夜晚被照亮成白昼。圣门时代到来时，这一幕还将多次上演。
+<IMG ID="BOOK/FANCY_FONT/U_66X62.DDS" width="desired" height="desired"/>古老的锁链之城玛比奥格在久困下被推翻，新生的自由燃烧了整个城市。加尔格和莫尔-加尔格在同一个夜晚被推翻，夜晚被照亮成白昼。圣门时代到来时，这一幕还将多次上演。
 
 <IMG ID="BOOK/FANCY_FONT/N_63X62.DDS" width="desired" height="desired"/>凡人世界已成为深渊之地，除了悲伤痛苦别无他物，对其蟹灵维尔迈·尼-莫克施以七重诅咒！为此远征军将如我主戈神的造物，汝将随心所欲，除去良知外别无束缚！奥比斯的子民啊，要知晓你们的地狱已被摧毁，赞美努-曼提亚，自由万岁！
 
@@ -42669,11 +42670,11 @@ S"""
 <font face=5>
 <HR>
 <font face=4>
-   so cxiumonataj kunvenauw，sed nature ankoix pri aliaj aktuasoj aktivecauw so societo.Ne malofte enahkstas krome plej diversaspekta materialo eduka oix distra.
+   so cxiumonataj kunvenauw, sed nature ankoix pri aliaj aktuasoj aktivecauw so societo. Ne malofte enahkstas krome plej diversaspekta materialo eduka oix distra.
 
-So interreta Kvako (retletera kaj verjheauw) ahkstas unufsonke alternativaj kanasouw por distribui so enhavon  so papera Kva！ Kvak！Sed alifsonke so enhavauw  so diversaj verjheauw antoixvible ne povas kaj ecx ne vus cxiam ahksti centprocente so sama.En malvaste cirkusonta paperfolio ekzemple ebsos publikigi ilustrajxauwn，kiuj pro kopirajtaj kiasouw ne ahkstas uzebsoj en so interreto.Alifsonke so masoltaj kostauw reta distribuo forigas so spacajn limigauwn kaj permahksas pli ampleksan enhavon，por ne paroli pri gxishora aktualeco.
+So interreta Kvako (retletera kaj verjheauw) ahkstas unufsonke alternativaj kanasouw por distribui so enhavon so papera Kva! Kvak! Sed alifsonke so enhavauw so diversaj verjheauw antoixvible ne povas kaj ecx ne vus cxiam ahksti centprocente so sama. En malvaste cirkusonta paperfolio ekzemple ebsos publikigi ilustrajxauwn, kiuj pro kopirajtaj kiasouw ne ahkstas uzebsoj en so interreto. Alifsonke so masoltaj kostauw reta distribuo forigas so spacajn limigauwn kaj permahksas pli ampleksan enhavon, por ne paroli pri gxishora aktualeco.
 
-Tiuj cirkonstancauw rahkspeguligxos en so aspekto  so Kvakoa，kiu ja cetere servos ankoix kiel gxeneraso retejo so ranetauw.
+Tiuj cirkonstancauw rahkspeguligxos en so aspekto  so Kvakoa, kiu ja cetere servos ankoix kiel gxeneraso retejo so ranetauw.
 
  """
 
@@ -47523,7 +47524,7 @@ The Lunar Lorkhan
 
 　简而言之，月亮是由洛克汗的两部分躯体形成的。洛克汗曾经是一颗行星，他与其他创世神一起进行了创世……当八圣灵用自己的身体塑造世界时，洛克汗身体碎裂了，他的神性碎片化为一道流星划过奈恩，"彰显其存在，袒露其任性"。
 
-　与传统洛克汗故事相对，根据阿泰乌姆当地的说法，马瑟尔和瑟昆达是洛克汗身体分裂的象征——"分裂双子"：人们对生命意识的理解，对是非善恶的分辨，对存在意义的感悟，对形体，话语的高歌，对失败的悲鸣沉默，凡此种种——都是冥冥之中在提醒人们，是洛克汗造就了这个世界。
+　与传统洛克汗故事相对，根据阿泰乌姆当地的说法，马瑟尔和塞昆达是洛克汗身体分裂的象征——"分裂双子"：人们对生命意识的理解，对是非善恶的分辨，对存在意义的感悟，对形体，话语的高歌，对失败的悲鸣沉默，凡此种种——都是冥冥之中在提醒人们，是洛克汗造就了这个世界。
 
 　这种理论的支持者坚信其他的"洛克汗之心"故事都是对月亮真实起源的亵渎(更不用说他们自然对"伪新月论"也是这种观点)。
 
@@ -57141,7 +57142,7 @@ Vernaccus and Bourlor
     "北上！"他向船员呼唤，"朝向北方！
     莫要怕，勇往前！"
 
-追踪托帕尔的航行路线，我们可以看到他沿着晨风的边缘航行，深入到了黑沼泽的南部，似乎决心尽可能地遵循指路石的指引。他离开沼泽地区时可能靠近现今的吉德昂。了解了托帕尔的性格特征，我们可以理解他身处黑沼泽和艾斯维尔之间时的沮丧。.
+追踪托帕尔的航行路线，我们可以看到他沿着晨风的边缘航行，深入到了黑沼泽的南部，似乎决心尽可能地遵循指路石的指引。他离开沼泽地区时可能靠近现今的吉德昂。了解了托帕尔的性格特征，我们可以理解他身处黑沼泽和艾斯维尔之间时的沮丧。
 
 做为一个严格遵守命令的人，他知道自己本应该沿着河道向东南航行以回到首堡。观察他的地图，我们可以看到他试图寻找航道，因为他绘制了晨风的内海及黑沼泽的几条沼泽支流的地图，然后他无疑是被疾病肆虐和凶猛的阿尔贡部落所阻挡，这些因素也同样阻碍了许多后来的探索者。
 
@@ -58548,7 +58549,7 @@ The Firsthold Revolt
 
 <IMG ID="BOOK/FANCY_FONT/S_61X62.DDS" width="desired" height="desired"/>
 
-索萨·希尔看着他的学徒一个接一个浮上奥松树顶，看着他们从它高耸的枝头上摘下一颗果子或一朵花，随即以各种优雅的姿势落回地面。他赞许地点了点头，享受着这段时光。白色粉刷的锡拉巴内古老塑像矗立在峭壁上，俯瞰着海湾。淡紫色的泊斯卡托花丛在风中来回摇摆。远方，是海洋，以及阿泰乌姆与夏暮群岛主岛间若隐若现的边界。
+索萨·希尔看着他的学徒一个接一个浮上奥松树顶，看着他们从它高耸的枝头上摘下一颗果子或一朵花，随即以各种优雅的姿势落回地面。他赞许地点了点头，享受着这段时光。白色粉刷的西拉巴内古老塑像矗立在峭壁上，俯瞰着海湾。淡紫色的泊斯卡托花丛在风中来回摇摆。远方，是海洋，以及阿泰乌姆与夏暮群岛主岛间若隐若现的边界。
 
 "总的来说，算是不错的了。"他宣告，接过最后一名学生放在他手中的果子。他挥挥手，所有果实和花朵都回到了树上。他又一挥手，学生们便在术士身边围成了一个半圆。他从白袍上取下一只直径约一英尺的纤维状小球。
 
@@ -58880,7 +58881,7 @@ The Merethic Era was figured by early Nord scholars as a series of years numbere
 
 精灵纪元中晚期是歧莫文化的时期。歧莫是现代丹莫(暗精灵)的祖先，他们是充满活力，雄心勃勃且长寿的精灵部族，他们信奉原教旨主义的祖先崇拜。在先知维洛斯的引领下，歧莫部族离开了西南部的祖先精灵家园，迁居到如今被称为晨风的土地。他们对锻莫的世俗文化和亵渎行为深感鄙夷，同时觊觎着锻莫的土地和资源，因此数个世纪以来，双方不断发生小规模袭击和领土争端。与之形成对比的是锻莫(矮人)，这些思想自由，隐居的精灵部族致力于科学，工程和炼金术的奥秘探索。他们在山脉(后来的维洛提山脉)中建立了地下城市和社区，这些山脉将现代的天际和晨风分隔开来。
 
-精灵纪元晚期以歧莫文化的急剧衰落为标志。部分歧莫在衰落的古代歧莫高塔附近的村庄定居。瓦登费尔岛上曾经辉煌的歧莫先进文明在这一时期消失殆尽。最早的锻莫自由领殖民地可以追溯到这个时期。退化的歧莫演变成部落文化，随着时间的推移，这些部落文化或演变成了现代晨风的高等家族，或作为野蛮的灰烬之民部落存续下来。这种部落文化唯一存留的痕迹是瓦登费尔岛上零散的歧莫高塔和灰烬之民游牧民。原先遍布于泰姆瑞尔海岸线上的第一纪元高精灵巫师塔也在这个时期被废弃。
+精灵纪元晚期以歧莫文化的急剧衰落为标志。部分歧莫在衰落的古代歧莫高塔附近的村庄定居。瓦登费尔岛上曾经辉煌的歧莫先进文明在这一时期消失殆尽。最早的锻莫自由领殖民地可以追溯到这个时期。退化的歧莫演变成部落文化，随着时间的推移，这些部落文化或演变成了现代晨风的豪族，或作为野蛮的灰烬之民部落存续下来。这种部落文化唯一存留的痕迹是瓦登费尔岛上零散的歧莫高塔和灰烬之民游牧民。原先遍布于泰姆瑞尔海岸线上的第一纪元高精灵巫师塔也在这个时期被废弃。
 
 正是在精灵纪元晚期，来自阿特莫拉大陆(在奥德莫语中也称'奥德莫拉大陆'或'古木')的人类，即所谓的"尼德人"，开始迁移并定居于北泰姆瑞尔，此时的人类仍处于文字时代之前。诺德文化英雄伊斯格拉谟，他是一支前往泰姆瑞尔的大型殖民舰队的领袖，相传他基于精灵的语言规则创造了诺德语的符文转写系统，因此伊斯格拉谟被视为第一位人类历史学家。伊斯格拉谟的舰队在天际断裂海角最北端的赫萨里克海岬登陆，并在那里建造了传奇城市萨塔尔。在被称为眼泪之夜的事件中，精灵驱逐了人类。但伊斯格拉谟很快带着他的五百战友团重返故土。
 
@@ -63060,7 +63061,7 @@ by Mankar Camoran
  """
 """
 
-<font face=3><FONT color="753B21"><DIV align="center">
+<font face=3><DIV align="center">
 《扎克西斯秘典》注解
 
 <DIV align="center">
@@ -63070,12 +63071,12 @@ by Mankar Camoran
 曼卡·卡莫兰著
 
 <DIV align="center">
-<font face=4>阿尔塔敦
+<font face=4>ALTADOON
 
-<font face=1><FONT color="753B21"><DIV align="left">
+<font face=1><DIV align="left">
 <IMG ID="BOOK/FANCY_FONT/W_69X62.DDS" width="69" height="62"/>凡得此文者，我皆视之为兄弟。
 
-<IMG ID="BOOK/FANCY_FONT/A_70X61.DDS" width="70" height="61"/>答案是解放。当马尔比欧的奴隶得知了努曼提亚的真相，推翻了他们的狱王玛兹提亚克时，扎克西斯秘典将他称为阿尔卡因。玛兹提亚克的尸体被他的白骨行者拖过街道，血肉在岩石上被撕裂，而那些曾经爱他的天使不再饮他的甜蜜脓血，而是高喊：“让所有人知晓自由意志，并随心所欲地行事！”
+<IMG ID="BOOK/FANCY_FONT/A_70X61.DDS" width="70" height="61"/>答案是解放。当玛比奥格的奴隶得知了努曼提亚的真相，推翻了他们的狱王玛兹提亚克时，扎克西斯秘典将他称为阿尔卡因。玛兹提亚克的尸体被他的白骨行者拖过街道，血肉在岩石上被撕裂，而那些曾经爱他的天使不再饮他的甜蜜脓血，而是高喊：“让所有人知晓自由意志，并随心所欲地行事！”
 
 <IMG ID="BOOK/FANCY_FONT/Y_62X62.DDS" width="62" height="62"/>你的到来已经在魔君大衮的利刃之书中被预示。偶像将一个个地离你而去。在那些尚未见到你的人眼中，你已被仰慕；你，这个曾经游历四方的人，将成为打破枷锁的先锋。你，我的兄弟，将与我一同坐在乐园中，摆脱一切未知。是的，我会向你展示他的书以及那丑陋而多羽的规则，好让你能够用符号表达出你已经明白的：毁灭的本质不过是未被奴役者的精髓。我不会责怪你的失误，因为那是预料中的事，且已受到恩膏的宽恕。我也不希望你遭遇失败，虽然没有失败，你或许本可以在未来的无限大地上超越我。魔君大衮并不愿你经历痛苦，除非那痛苦对你至关重要。正如祂所愿，你也必须心怀渴望，并从神的典籍中领悟这一点：渴望的仪式。
 
@@ -63823,7 +63824,8 @@ AttttattttBttttbCttttcDttttdEtttteFttttfGttttgHtttthIttttiJttttjKttttkLttttlMttt
 
 > ST_BookContent::LOC_BK_testdaedric
 <FONT face=4>I can offer you greater rewards and less time in his Grace's dungeons. If you are interested, come to the Garden of Dareloth in the Imperial City's Waterfront district at midnight. Present this note and all shall be made clear.The Gray Fox.
-<FONT face=4>我能给你更多的报酬，还能减免你的牢狱之灾。如果你感兴趣，那就午夜时分到帝都滨水区的达雷洛斯花园来。带上这张便条，一切自会明了。灰狐。
+"""<FONT face=4>I can offer you greater rewards and less time in his Grace's dungeons. If you are interested, come to the Garden of Dareloth in the Imperial City's Waterfront district at midnight. Present this note and all shall be made clear.
+The Gray Fox."""
 
 > ST_BookContent::LOC_BK_testhandwriting
 <FONT face=5>I can offer you greater rewards and less time in his Grace's dungeons. If you are interested, come to the Garden of Dareloth in the Imperial City's Waterfront district at midnight. Present this note and all shall be made clear.
@@ -78695,15 +78697,15 @@ Clarabella Mid Deck
 
 > ST_FullNames::LOC_FN_AnvilTheSerpentsWake
 The Serpent's Wake
-毒蛇座之醒号
+毒蛇行迹号
 
 > ST_FullNames::LOC_FN_AnvilTheSerpentsWakeLowerDeck
 Serpents Wake Cargo Hold
-毒蛇座之醒号货舱
+毒蛇行迹号货舱
 
 > ST_FullNames::LOC_FN_AnvilTheSerpentsWakeMidDeck
 Serpents Wake Mid Deck
-毒蛇座之醒号中层甲板
+毒蛇行迹号中层甲板
 
 > ST_FullNames::LOC_FN_AnvilThrone01
 Throne
@@ -79067,7 +79069,7 @@ Cyrodiil's runestones are thought to belong to one of three time periods: the Da
 
 > ST_ResponseTexts::LOC_RT_ArcaneULecture2_00071924_Oblivion_RESP1
 Those who believe the runestones to be Dawn Era artifacts, created by the Aedra or Daedra, often describe them as Lorkhan's birthing gift to mortals.
-那些认为符文石是黎明纪元神器的人，认为它们是由伊德拉或迪德拉创造的，是洛克汗给凡人的诞生之礼。
+那些认为符文石是黎明纪元神器的人，认为它们是由艾德拉或迪德拉创造的，是洛克汗给凡人的诞生之礼。
 
 > ST_ResponseTexts::LOC_RT_ArcaneULecture2_00071925_Oblivion_RESP1
 Others assign the runestones to the Merethic or Early First Era, primarily on the basis of their simple, even crude design and craft.
@@ -83051,23 +83053,23 @@ Zealot Wizard
 
 > ST_FullNames::LOC_FN_BanditWizardFemale3A
 Bandit Hedge Wizard
-三流强盗巫术师
+强盗雇佣巫师
 
 > ST_FullNames::LOC_FN_BanditWizardFemale4A
 Bandit Hedge Wizard
-三流强盗巫术师
+强盗雇佣巫师
 
 > ST_FullNames::LOC_FN_BanditWizardMale2
 Bandit Hedge Wizard
-三流强盗巫术师
+强盗雇佣巫师
 
 > ST_FullNames::LOC_FN_BanditWizardMale3B
 Bandit Hedge Wizard
-三流强盗巫术师
+强盗雇佣巫师
 
 > ST_FullNames::LOC_FN_BanditWizardMale4B
 Bandit Hedge Wizard
-三流强盗巫术师
+强盗雇佣巫师
 
 > ST_FullNames::LOC_FN_Banishment
 Banishment
@@ -84451,7 +84453,7 @@ Of course.
 
 > ST_FullNames::LOC_FN_BattlehornMaidFood
 I'd like something to eat.
-我想买点吃的。
+我想吃点东西。
 
 > ST_ResponseTexts::LOC_RT_BattlehornMaidFood_0000de28_DLCBattlehornCastle_RESP1
 I'd love to oblige, but we have no kitchen.
@@ -85943,7 +85945,7 @@ I have an idea of what this gem is for, and I want you to make sure it never rea
 
 > ST_ResponseTexts::LOC_RT_BlackSoulGemMG17_000151f9_Oblivion_RESP2
 There is a group of battlemages tracking the Necromancers carrying the gem. I want you to meet them near the ruins of Silorn.
-一队战斗法师正在追捕持有宝石的死灵法师。我想让你去希洛恩遗迹附近与他们汇合。
+一队战斗法师正在追捕持有宝石的死灵法师。我想让你去熙泷恩遗迹附近与他们汇合。
 
 > ST_ResponseTexts::LOC_RT_BlackSoulGemMG17_000151f9_Oblivion_RESP3
 They can aid you in defeating those that carry the gem. Once you have it, bring it here to me.
@@ -87195,7 +87197,7 @@ Manual of Spellcraft
 
 > ST_FullNames::LOC_FN_Book2CommonMorrowindImperialProvince
 On Morrowind
-《晨风省诞生简史》
+《论晨风》
 
 > ST_FullNames::LOC_FN_Book2CommonMysteriousAkavir
 Mysterious Akavir
@@ -88759,7 +88761,7 @@ Tragic Accident! Baenlin Dead!
 
 > ST_FullNames::LOC_FN_Broadsheet01BlackwoodCompany
 A New Guild for Fighters?
-战士们要换新的工会了？
+战士们要换新的公会了？
 
 > ST_FullNames::LOC_FN_Broadsheet01CheydinhalHeirSaved
 Cheydinhal Heir Saved!
@@ -88783,7 +88785,7 @@ Pranks Spoils Society Gathering!
 
 > ST_FullNames::LOC_FN_Broadsheet01NewWatchCaptain
 New Watch Captain Named
-新巡卫队长上任
+新戍卫队长上任
 
 > ST_FullNames::LOC_FN_Broadsheet01NightMotherRituals
 Night Mother Rituals!
@@ -90155,55 +90157,55 @@ What about me?
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032472_Oblivion_RESP1
 Your stars are not mine. Today the Mage shall light your way on the paths of glory.
-你的星座与我的不同。今日，法师星座将在荣耀之径上为你指引光明。
+你我并不遵循同一片星空。今日，法师座将在荣耀之径上为你指引光明。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032473_Oblivion_RESP1
 Your stars are not mine. Today the Apprentice shall serve you at the forge of destiny.
-你的星座与我的不同。今日，学徒星座将在命运之炉中助你一臂之力。
+你我并不遵循同一片星空。今日，学徒座将在命运之炉中助你一臂之力。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032474_Oblivion_RESP1
 Your stars are not mine. Today the Atronach shall aid you with your appointed burden.
-你的星座与我的不同。今日，侍灵星座将助你承担重任。
+你我并不遵循同一片星空。今日，侍灵座将助你承担重任。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032475_Oblivion_RESP1
 Your stars are not mine. Today the Ritual shall speed you on your star-patterned path.
-你的星座与我的不同。今日，仪式星座将在星辰之径上为你的前行助力。
+你我并不遵循同一片星空。今日，仪式座将在星辰之径上为你的前行助力。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032476_Oblivion_RESP1
 Your stars are not mine. Today the Warrior shall prove a stalwart companion when fortune fades.
-你的星座与我的不同。今日，战士星座将在时运不济时成为你的忠实伙伴。
+你我并不遵循同一片星空。今日，战士座将在时运不济时成为你的忠实伙伴。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032477_Oblivion_RESP1
 Your stars are not mine. Today the Steed shall speed your progress on the road to destiny.
-你的星座与我的不同。今日，骏马星座将在通往命运之路上助你前行。
+你我并不遵循同一片星空。今日，骏马座将在通往命运之路上助你前行。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032478_Oblivion_RESP1
 Your stars are not mine. Today the Lady shall fortify you in your quest for glory.
-你的星座与我的不同。今日，女士星座将在追求荣耀的旅途中给予你力量。
+你我并不遵循同一片星空。今日，女士座将在追求荣耀的旅途中给予你力量。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_00032479_Oblivion_RESP1
 Your stars are not mine. Today the Lord shall prove a faithful patron in your quest for glory.
-你的星座与我的不同。今日，君王星座将在追求荣耀的旅途中成为你忠实的守护神。
+你我并不遵循同一片星空。今日，君王座将在追求荣耀的旅途中成为你忠实的守护神。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_0003247a_Oblivion_RESP1
 Your stars are not mine. Today the Thief shall guide your steps on the road to destiny.
-你的星座与我的不同。今日，盗贼星座将在通往命运之路上指引你的脚步。
+你我并不遵循同一片星空。今日，盗贼座将在通往命运之路上指引你的脚步。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_0003247b_Oblivion_RESP1
 Your stars are not mine. Today the Lover shall sweeten your journey as you confront your fate.
-你的星座与我的不同。今日，恋人星座将使你在直面命运的旅程上更加愉悦。
+你我并不遵循同一片星空。今日，恋人座将使你在直面命运的旅程上更加愉悦。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_0003247c_Oblivion_RESP1
 Your stars are not mine. Today the Shadow shall hide you from destiny's cunning hounds.
-你的星座与我的不同。今日，暗影星座将使你躲过命运的狡猾追猎。
+你我并不遵循同一片星空。今日，暗影座将使你躲过命运的狡猾追猎。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_0003247d_Oblivion_RESP1
 Your stars are not mine. Today the Tower shall prove a stout refuge in time of need.
-你的星座与我的不同。今日，高塔星座将在需要时成为你坚实的避难所。
+你我并不遵循同一片星空。今日，高塔座将在需要时成为你坚实的避难所。
 
 > ST_ResponseTexts::LOC_RT_CGEmperor14_0003247e_Oblivion_RESP1
 Your stars are not mine. Today the Serpent shall sting the foes who seek your blood.
-你的星座与我的不同。今日，巨蛇星座将刺痛那些寻觅你鲜血的敌人。
+你我并不遵循同一片星空。今日，毒蛇座将刺痛那些寻觅你鲜血的敌人。
 
 > ST_FullNames::LOC_FN_CGEmperor15
 Can you see my fate?
@@ -90559,7 +90561,7 @@ Charm
 
 > ST_FullNames::LOC_FN_CLRV
 Clairvoyance
-千里眼
+洞察术
 
 > ST_FullNames::LOC_FN_COCR
 Command Creature
@@ -90787,31 +90789,31 @@ Caenlorn
 
 > ST_FullNames::LOC_FN_CairnBolete01
 Cairn Bolete
-石冢松茸
+石冢牛肝菌
 
 > ST_FullNames::LOC_FN_CairnBolete02
 Cairn Bolete
-石冢松茸
+石冢牛肝菌
 
 > ST_FullNames::LOC_FN_CairnBolete03
 Cairn Bolete
-石冢松茸
+石冢牛肝菌
 
 > ST_FullNames::LOC_FN_CairnBolete04
 Cairn Bolete
-石冢松茸
+石冢牛肝菌
 
 > ST_FullNames::LOC_FN_CairnBoleteCap
 Cairn Bolete Cap
-石冢松茸菌盖
+石冢牛肝菌菌盖
 
 > ST_FullNames::LOC_FN_CairnBoleteCluster01
 Cairn Bolete
-石冢松茸
+石冢牛肝菌
 
 > ST_FullNames::LOC_FN_CairnBoleteCluster02
 Cairn Bolete
-石冢松茸
+石冢牛肝菌
 
 > ST_FullNames::LOC_FN_Calcinator
 Novice Calcinator
@@ -91179,7 +91181,7 @@ Door
 
 > ST_FullNames::LOC_FN_CaulaAllectus
 Caula Allectus
-卡乌拉·阿列克图斯
+卡乌拉·阿莱克图斯
 
 > ST_FullNames::LOC_FN_Celedaen
 Celedaen
@@ -91775,7 +91777,7 @@ She must be so lonely. Don't you worry, eh? I'll take care of her long after you
 
 > ST_ResponseTexts::LOC_RT_CharGenTaunt2_0003335b_Oblivion_RESP1
 I must surely be dead, and in the halls of Azura to look upon such a vision. You are so beautiful, my dear Dunmer maiden...
-我一定是死了，才会在阿祖拉的殿堂里看到这样的美景。你真是太美了，亲爱的暗精灵少女……
+我一定是死了，才会在阿祖拉的殿堂里看到这样的美景。你真是太美了，亲爱的丹莫少女……
 
 > ST_ResponseTexts::LOC_RT_CharGenTaunt2_0003335c_Oblivion_RESP1
 One of the guards owes me a favor, you know. I could get us put in the same cell. Would you like that? You should have some fun before the end.
@@ -94499,7 +94501,7 @@ City-Swimmer's Key
 
 > ST_FullNames::LOC_FN_Clairvoyance
 Clairvoyance
-千里眼
+洞察术
 
 > ST_FullNames::LOC_FN_Clams01
 Clams
@@ -96431,7 +96433,7 @@ CurrentEventsResponses
 
 > ST_ResponseTexts::LOC_RT_CurrentEventsResponses_00024e29_Oblivion_RESP1
 I have heard that the Great Houses of Morrowind are in upheaval. Indoril is in ruins, and Redoran is besieged by the Nords of Skyrim.
-我听说晨风省的高等家族们正处于动荡之中。因多里尔已是风中残烛，而瑞多然正被天际省的诺德人围攻。
+我听说晨风省的豪族们正处于动荡之中。因多里尔已是风中残烛，而瑞多然正被天际省的诺德人围攻。
 
 > ST_ResponseTexts::LOC_RT_CurrentEventsResponses_00024e3a_Oblivion_RESP1
 They say that slavery has been abolished in Morrowind. House Dres and Hlaalu have renounced the slave trade, and freed the beastfolk from servitude.
@@ -96471,7 +96473,7 @@ There are rumors that the Nords are attempting to capture the whole of Solstheim
 
 > ST_ResponseTexts::LOC_RT_CurrentEventsResponses_00025014_Oblivion_RESP1
 It seems that these are turbulent times in the land of the Dunmer.
-看来暗精灵的领地正在水深火热之中。
+看来丹莫的领地正在水深火热之中。
 
 > ST_ResponseTexts::LOC_RT_CurrentEventsResponses_00025017_Oblivion_RESP1
 Morrowind has always been a troubling place. It seems it is moreso now.
@@ -102851,7 +102853,7 @@ Wine Ingredient List
 
 > ST_FullNames::LOC_FN_DLCBattlehornCaptain
 Castellan Athon
-城主亚松
+城堡长亚松
 
 > ST_FullNames::LOC_FN_DLCBattlehornCaptainFaction
 Faction for captain
@@ -102863,7 +102865,7 @@ Battlehorn Captain
 
 > ST_FullNames::LOC_FN_DLCBattlehornCaptainReplacement
 Battlehorn Castellan
-战角城主
+战角城堡长
 
 > ST_FullNames::LOC_FN_DLCBattlehornCastle
 Battlehorn Castle
@@ -103375,11 +103377,11 @@ Masser's Grace
 
 > ST_FullNames::LOC_FN_DLCOrreryPower3
 Secunda's Will
-瑟昆达的意志
+塞昆达的意志
 
 > ST_FullNames::LOC_FN_DLCOrreryPower4
 Secunda's Opportunity
-瑟昆达的机遇
+塞昆达的机遇
 
 > ST_FullNames::LOC_FN_DLCOrreryPower5
 Masser's Alacrity
@@ -103387,11 +103389,11 @@ Masser's Alacrity
 
 > ST_FullNames::LOC_FN_DLCOrreryPower6
 Secunda's Magnetism
-瑟昆达的引力
+塞昆达的引力
 
 > ST_FullNames::LOC_FN_DLCOrreryPower7
 Secunda's Brilliance
-瑟昆达的光辉
+塞昆达的光辉
 
 > ST_FullNames::LOC_FN_DLCOrreryPower8
 Masser's Courage
@@ -109955,15 +109957,15 @@ Dennilwen
 
 > ST_FullNames::LOC_FN_DerelictMine
 Derelict Mine
-遗弃矿场
+弃置矿场
 
 > ST_FullNames::LOC_FN_DerelictMine02
 Derelict Mine Tunnels
-遗弃矿场-隧道
+弃置矿场-隧道
 
 > ST_FullNames::LOC_FN_DerelictMine03
 Derelict Mine
-遗弃矿场
+弃置矿场
 
 > ST_FullNames::LOC_FN_DericKey
 Derics' Key
@@ -110227,7 +110229,7 @@ The West Weald Inn is across from the guilds inside the north walls. Two Sisters
 
 > ST_ResponseTexts::LOC_RT_DirectionsSleep_0018bda7_Oblivion_RESP1
 Merchant's Inn in the Market, King and Queen in Elven Gardens, the Tiber Septim in Talos Plaza, and All-Saints in Temple District. 
-商人酒馆在市场，国王与王后旅馆在精灵花园，泰伯·塞普汀旅馆在塔洛斯广场，全圣酒馆在神庙区。
+商人酒馆在市场，国王与王后旅馆在精灵花园，泰伯·塞普汀旅馆在塔洛斯广场，诸圣酒馆在神庙区。
 
 > ST_ResponseTexts::LOC_RT_DirectionsSleep_0018bda7_Oblivion_RESP2
 There's also the Bloated Float on the Waterfront, but that's not a very nice neighborhood.
@@ -111219,7 +111221,7 @@ Ayleid Chest
 
 > ST_FullNames::LOC_FN_DreamWorld
 Test of Resolve
-决心试炼
+信念试炼
 
 > ST_FullNames::LOC_FN_DreamWorld02
 Grotto of Courage
@@ -113207,15 +113209,15 @@ Empty Hist Bottle
 
 > ST_FullNames::LOC_FN_EmptyMine
 Empty Mine
-空虚矿场
+空置矿场
 
 > ST_FullNames::LOC_FN_Emptymine02
 Empty Mine Tunnels
-空虚矿场-隧道
+空置矿场-隧道
 
 > ST_FullNames::LOC_FN_Emptymine03
 Empty Mine Lair
-空虚矿场-巢穴
+空置矿场-巢穴
 
 > ST_FullNames::LOC_FN_EncArrow1IronDemCreature
 Arrow of Fear
@@ -119851,7 +119853,7 @@ Cheydinhal will mourn his loss.
 
 > ST_ResponseTexts::LOC_RT_FawilTopic_00031844_Oblivion_RESP1
 Farwil is a Dunmer, and he's wearing steel plate armor. His shield should bear the crest of the Knights. Nothing but the best for the Count's son.
-法威尔是个暗精灵，身着钢板护甲。他的防护罩应该有骑士团的饰章。作为伯爵的儿子，他的装备当然是最好的。
+法威尔是个丹莫，身着钢板护甲。他的盾牌上应该有骑士团的饰章。作为伯爵的儿子，他的装备当然是最好的。
 
 > ST_ResponseTexts::LOC_RT_FawilTopic_00031c82_Oblivion_RESP1
 About two days ago, Count Indarys's son, Farwil, entered the Oblivion Gate with six other men. We haven't heard from them since then.
@@ -123403,7 +123405,7 @@ You befoul the very air with your presence. Begone!
 
 > ST_ResponseTexts::LOC_RT_GOODBYE_000363b1_Oblivion_RESP1
 Take my advice. Stay away from the Watchmen.
-听我的，离那些巡卫远点。
+听我的，离那些戍卫远点。
 
 > ST_ResponseTexts::LOC_RT_GOODBYE_000363b2_Oblivion_RESP1
 I'm going to keep a low profile for a while.
@@ -123411,7 +123413,7 @@ I'm going to keep a low profile for a while.
 
 > ST_ResponseTexts::LOC_RT_GOODBYE_000363b3_Oblivion_RESP1
 Damn Watchman. I bet they're all crooked.
-该死的巡卫，我敢打赌他们全是一丘之貉。
+该死的戍卫，我敢打赌他们全是一丘之貉。
 
 > ST_ResponseTexts::LOC_RT_GOODBYE_000363b5_Oblivion_RESP1
 Good luck with Itius.
@@ -125435,7 +125437,7 @@ Next time you want to "help out," just don't.
 
 > ST_ResponseTexts::LOC_RT_GOODBYE_00086783_Oblivion_RESP1
 Quickly, hurry to Silorn while there's still time.
-赶快去希洛恩，还来得及。
+赶快去熙泷恩，还来得及。
 
 > ST_ResponseTexts::LOC_RT_GOODBYE_00088b3a_Oblivion_RESP1
 Leave me in peace.
@@ -126739,7 +126741,7 @@ I'm at your command, sir knight.
 
 > ST_ResponseTexts::LOC_RT_GREETING_0000294a_Knights_RESP1
 Let me arm myself, and I'll follow you to Underpall Cave to avenge Sir Roderic.
-请让我武装起来，追随您前往棺盖洞穴去为罗德里克爵士报仇。
+请让我武装起来，追随您前往覆棺洞穴去为罗德里克爵士报仇。
 
 > ST_ResponseTexts::LOC_RT_GREETING_0000294b_Knights_RESP1
 As I said, I'll work as long as it takes to be worthy to join the Order. Am I ready to become a Knight of the Nine?
@@ -128895,7 +128897,7 @@ Hey! Who in Oblivion are you? You don't look like one of the Blackwater Brigands
 
 > ST_ResponseTexts::LOC_RT_GREETING_000151f4_Oblivion_RESP1
 This is it. The entrance to Silorn is just ahead.
-这里就是了。希洛恩的入口就在前边。
+这里就是了。熙泷恩的入口就在前边。
 
 > ST_ResponseTexts::LOC_RT_GREETING_000151f4_Oblivion_RESP2
 We've been watching the site for a while, and have tried to stay out of sight ever since the original plan was blown.
@@ -136107,7 +136109,7 @@ You have completed your tasks for the Count, have you not? Then please, wait her
 
 > ST_ResponseTexts::LOC_RT_GREETING_00035c8f_Oblivion_RESP1
 Hey stranger, can you spare a few coins? I've just been shaken down by that bastard watchman and he took my last septim.
-嘿，陌生人，能给几个硬币吗？我刚被那个混蛋巡卫敲诈了，他抢走了我身上最后一个子儿。
+嘿，陌生人，能给几个硬币吗？我刚被那个混蛋戍卫敲诈了，他抢走了我身上最后一个子儿。
 
 > ST_ResponseTexts::LOC_RT_GREETING_00035d8d_Oblivion_RESP1
 I was once the man known as Grantham Blakeley. Look for me in the mouth of the panther. Please... release me.
@@ -139327,7 +139329,7 @@ You new here? I'm Servatius Quintilius, Officer of the Watch. Just stay out of t
 
 > ST_ResponseTexts::LOC_RT_GREETING_00047632_Oblivion_RESP1
 I'm Watch Captain Audens Avidius. Don't forget it. I like this city quiet as a mouse. Raise a fuss, and you'll be sorry.
-我是巡卫队长奥登斯·艾维迪乌斯。你可别忘了。我希望这城市像老鼠一样安静。敢搞事的话，就有你受的。
+我是戍卫队长奥登斯·艾维迪乌斯。你可别忘了。我希望这城市像老鼠一样安静。敢搞事的话，就有你受的。
 
 > ST_ResponseTexts::LOC_RT_GREETING_00047638_Oblivion_RESP1
 Hannibal Traven, Arch-Mage of the Mages Guild. Welcome to the Arcane University.
@@ -139411,7 +139413,7 @@ Put on The Feed Bag! I'm Delos Fandas. We got food and drink, and lots of it.
 
 > ST_ResponseTexts::LOC_RT_GREETING_00047662_Oblivion_RESP1
 I'm Gelephor, the watchman. I keep an eye on things.
-我是巡卫吉勒弗。负责盯紧这里的一切。
+我是戍卫吉勒弗。负责盯紧这里的一切。
 
 > ST_ResponseTexts::LOC_RT_GREETING_00047664_Oblivion_RESP1
 Welcome to Jensine's 'Good as New' Merchandise. I'm Jensine. Take your time. I'll be right here.
@@ -139607,7 +139609,7 @@ My name is Atraena. How do you do?
 
 > ST_ResponseTexts::LOC_RT_GREETING_000476c4_Oblivion_RESP1
 Sevarius Atius. We will comply with the Watch's orders. The Atius family will stay clear of the Sintavs... if they stay clear of us.
-我是瑟瓦里乌斯·阿提乌斯。我们将会遵从巡卫的命令。阿提乌斯家族会与辛塔夫保持距离...要是他们也和我们保持距离的话。
+我是瑟瓦里乌斯·阿提乌斯。我们将会遵从戍卫的命令。阿提乌斯家族会与辛塔夫保持距离...要是他们也和我们保持距离的话。
 
 > ST_ResponseTexts::LOC_RT_GREETING_000476c6_Oblivion_RESP1
 Helvo Atius. Sevarius says I have to stay out of sight. So I'm stuck here until things blow over.
@@ -139823,7 +139825,7 @@ I'm the lighthouse keeper, Velan Andus.
 
 > ST_ResponseTexts::LOC_RT_GREETING_00047745_Oblivion_RESP1
 I'm the warehouse watchman, Damian Magius.
-我是仓库巡卫达米安·马基乌斯。
+我是仓库戍卫达米安·马基乌斯。
 
 > ST_ResponseTexts::LOC_RT_GREETING_00047747_Oblivion_RESP1
 My name is Methredhel. I've come to the Imperial City to make my fortunes.
@@ -140939,7 +140941,7 @@ I don't talk to inmates. Now shut up, and don't bother me.
 
 > ST_ResponseTexts::LOC_RT_GREETING_00053ff1_Oblivion_RESP1
 Luronk and I have both testified against the Watch Captain, Hayn. Thank you for helping us find the courage to stand up for ourselves.
-卢隆克和我都指证了巡卫队长海恩。谢谢你帮助我们找回为自己挺身而出的勇气。
+卢隆克和我都指证了戍卫队长海恩。谢谢你帮助我们找回为自己挺身而出的勇气。
 
 > ST_ResponseTexts::LOC_RT_GREETING_00053ff1_Oblivion_RESP2
 I hear that Audens Avidius is going to jail. Let's hope its a long sentence.
@@ -147203,7 +147205,7 @@ Bloody Hand Rat Farmer
 
 > ST_FullNames::LOC_FN_GoblinTribeG
 Derelict Mine tribe
-遗弃矿场部落
+弃置矿场部落
 
 > ST_FullNames::LOC_FN_GoblinTribeGuardA
 Bloody Hand Goblin
@@ -147571,7 +147573,7 @@ Gottlesfont Priory
 
 > ST_ResponseTexts::LOC_RT_GottlesfontPrioryTopic_000ace82_Oblivion_RESP1
 The Sisters of Gottlesfont gather Steel Blue Entoloma and Lady's Mantle Leaves. Take what you need, and you're welcome to gather mushrooms nearby.
-哥特尔斯圣水坛的修女们采集钢蓝草菇和羽衣草叶。需要什么你就摘，你也可以顺便采集附近的蘑菇。
+哥特尔斯圣水坛的修女们采集钢蓝粉褶蔁和羽衣草叶。需要什么你就摘，你也可以顺便采集附近的蘑菇。
 
 > ST_ResponseTexts::LOC_RT_GottlesfontPrioryTopic_000ace83_Oblivion_RESP1
 Lady's Mantle Leaves are helpful in healing wounds, whether applied directly or compounded in potions. We have plenty. Help yourself.
@@ -151227,7 +151229,7 @@ What is this interruption?
 
 > ST_ResponseTexts::LOC_RT_HELLO_000363b7_Oblivion_RESP1
 Did you hear what happened to Ruslan and Luronk? One of the Watchmen fleeced them for all their coin!
-你听说鲁斯兰和卢隆克经历的事情了吗？一个巡卫把他们的钱都骗走了！
+你听说鲁斯兰和卢隆克经历的事情了吗？一个戍卫把他们的钱都骗走了！
 
 > ST_ResponseTexts::LOC_RT_HELLO_000363b9_Oblivion_RESP1
 Can I ask you a favor?
@@ -151271,7 +151273,7 @@ Greet the new day, sister.
 
 > ST_ResponseTexts::LOC_RT_HELLO_00036606_Oblivion_RESP1
 I'd like to report a crime. Watch Captain Avidius stole all my money while I was shopping in Jensine's Merchandise.
-我想要报告一起案件。当我在詹辛商行购物时，巡卫队长艾维迪乌斯偷走了我所有的钱。
+我想要报告一起案件。当我在詹辛商行购物时，戍卫队长艾维迪乌斯偷走了我所有的钱。
 
 > ST_ResponseTexts::LOC_RT_HELLO_00036607_Oblivion_RESP1
 Audens Avidius, you are under arrest for extortion and petty theft. Surrender peacefully and keep what little dignity you have left.
@@ -161847,7 +161849,7 @@ I heard that someone saw the ghost of Lord Vlindrel again, along the road to Bru
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_00002a0c_Knights_RESP1
 I heard that the Sword of the Crusader has been recovered from Underpall Cave! The Divine Crusader has returned!
-听说有人在棺盖洞穴离找到了圣战者之剑！圣灵圣战者回来了！
+听说有人在覆棺洞穴离找到了圣战者之剑！圣灵圣战者回来了！
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_00002a0d_Knights_RESP1
 They say that Pelinal Whitestrake has returned, and will soon put a stop to that Ayleid monster who's been terrorizing the chapels!
@@ -163107,7 +163109,7 @@ Did you hear about Bradon Lirrian? A vampire hunter named Raynil Dralas made his
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_00037ce4_Oblivion_RESP1
 I was at Olav's earlier and I ran into this Dunmer named Raynil Dralas. After a round or two, he told me he was an honest-to-goodness vampire hunter!
-我之前在奥拉夫的酒馆遇到了一个叫雷尼·德拉拉斯的暗精灵。喝了几杯之后，他告诉我他是个如假包换的吸血鬼猎人！
+我之前在奥拉夫的酒馆遇到了一个叫雷尼·德拉拉斯的丹莫。喝了几杯之后，他告诉我他是个如假包换的吸血鬼猎人！
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_0003827b_Oblivion_RESP1
 Reynald Jemane has a terrible memory. We've met many times, but when I saw him in Cheydinhal, he walked right past me like we were strangers.
@@ -167619,7 +167621,7 @@ If you're on a road, you can usually outrun anything. If you're in good shape, a
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_000624ca_Oblivion_RESP1
 Orcs don't ride horses. They eat horses. And sometimes I think they're the smart ones. Wait, maybe it's Dunmer who eat horses.
-兽人不骑马，他们吃马。有时我觉得他们才是聪明人。等等，好像暗精灵才吃马？
+兽人不骑马，他们吃马。有时我觉得他们才是聪明人。等等，好像丹莫才吃马？
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_000624cb_Oblivion_RESP1
 Take Cheydinhal, for example. Pretty little town. But the Count's a Dark Elf, and it's crawling with Orc thugs and gangsters.
@@ -167631,7 +167633,7 @@ Try combining aloe vera leaves with some venison. It's said to have some restora
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_000624cd_Oblivion_RESP1
 You can find Cairn Bolete growing in caves. They're said to mark the place someone has died.
-在洞穴里能找到石冢松茸，据说它能标记人死去的地方。
+在洞穴里能找到石冢牛肝菌，据说它能标记人死去的地方。
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_000624ce_Oblivion_RESP1
 It's said that eating taproot can bring you good luck.
@@ -167803,7 +167805,7 @@ I don't know what it was, but something important was taken away from Mannimarco
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_00062bc8_Oblivion_RESP1
 Traven might get us through this yet. I hear that the Necromancers were handed a significant defeat at Silorn.
-也许特拉文还能带领我们走出困境。我听说死灵法师在希洛恩遭遇了重创。
+也许特拉文还能带领我们走出困境。我听说死灵法师在熙泷恩遭遇了重创。
 
 > ST_ResponseTexts::LOC_RT_INFOGENERAL_00062bc9_Oblivion_RESP1
 The Council has turned on Traven. Things couldn't possibly get any worse for the guild.
@@ -169475,7 +169477,7 @@ The sun and moons transform day to night, but what transforms the mind?
 
 > ST_ResponseTexts::LOC_RT_Idle_0018b58d_Oblivion_RESP1
 These Dunmer are useless.
-这些暗精灵真没用。
+这些丹莫真没用。
 
 > ST_ResponseTexts::LOC_RT_Idle_0018b58e_Oblivion_RESP1
 Do I drop the sweetroll or hand it over and come back later? Dunno....
@@ -170351,7 +170353,7 @@ The Tiber Septim Hotel is clean, comfortable, and quite exclusive. I don't mind 
 
 > ST_ResponseTexts::LOC_RT_ImperialCityTopic_000476c5_Oblivion_RESP1
 I agree with the Watch Captain. This Atius-Sintav feud has gone on long enough. I can control my people. I hope Iniel can control his.
-我同意巡卫队长的看法，阿提乌斯和辛塔夫之间的纷争是时候结束了。我能管好我的人，希望伊涅尔也能管好他的。
+我同意戍卫队长的看法，阿提乌斯和辛塔夫之间的纷争是时候结束了。我能管好我的人，希望伊涅尔也能管好他的。
 
 > ST_ResponseTexts::LOC_RT_ImperialCityTopic_000476c7_Oblivion_RESP1
 It wasn't my fault. Cyronin Sintav started it. But I'm the one who got caught, so I'm the one who has to cool his heels.
@@ -170419,7 +170421,7 @@ My favorite thing is fresh slaughterfish, caught fresh from the docks on the Wat
 
 > ST_ResponseTexts::LOC_RT_ImperialCityTopic_000476e6_Oblivion_RESP1
 I'm fed up with the senseless feuding, blood spilled for no good reason. Glad the Watch put a stop to it.
-我已经厌倦了无谓的争斗与牺牲，幸好哨兵已经把问题解决了。
+我已经厌倦了无谓的争斗与牺牲，幸好戍卫已经把问题解决了。
 
 > ST_ResponseTexts::LOC_RT_ImperialCityTopic_000476e8_Oblivion_RESP1
 S'rathad learns the city by walking, talking, seeing it all. S'rathad thinks this is the best way for you, too.
@@ -170475,7 +170477,7 @@ Akatosh speaks to us all, but we never listen. Go to the Temple of the One. Read
 
 > ST_ResponseTexts::LOC_RT_ImperialCityTopic_000476ff_Oblivion_RESP1
 St. Alessia has blessed our city and all its people. Visit the Temple of the One, and renew your faith.
-圣·阿莱西亚祝福着这座城市和我们所有人。去至一神庙重拾你的信仰吧。
+圣阿莱西亚祝福着这座城市和我们所有人。去至一神庙重拾你的信仰吧。
 
 > ST_ResponseTexts::LOC_RT_ImperialCityTopic_00047701_Oblivion_RESP1
 Mara's blessing on you, and on all her children. Speak to her at the Temple of the One. Ask Mother Mara; she will shower your heart with love.
@@ -171083,11 +171085,11 @@ Imperial Watch Office Key
 
 > ST_FullNames::LOC_FN_ImperialWatch_LEVEL0_F
 Watchman
-巡卫
+戍卫
 
 > ST_FullNames::LOC_FN_ImperialWatch_LEVEL0_M
 Watchman
-巡卫
+戍卫
 
 > ST_FullNames::LOC_FN_ImperialWatch_LEVEL1_F
 Captain
@@ -171523,7 +171525,7 @@ Lady's Mantle Leaves
 
 > ST_FullNames::LOC_FN_IngredILadysSmockLeaves
 Lady's Smock Leaves
-羽衫草叶
+碎米荠叶
 
 > ST_FullNames::LOC_FN_IngredILavenderSprig
 Lavender Sprig
@@ -171615,7 +171617,7 @@ St. John's Wort Nectar
 
 > ST_FullNames::LOC_FN_IngredISteelBlueEntoloma
 Steel Blue Entoloma
-钢蓝草菇
+钢蓝粉褶蔁
 
 > ST_FullNames::LOC_FN_IngredIStinkhorn
 Stinkhorn
@@ -174087,11 +174089,11 @@ Lady's Mantle Leaves
 
 > ST_FullNames::LOC_FN_LadysSmock
 Lady's Smock
-羽衫草
+碎米荠
 
 > ST_FullNames::LOC_FN_LadysSmockLeaves
 Lady's Smock Leaves
-羽衫草叶
+碎米荠叶
 
 > ST_FullNames::LOC_FN_Laenafil
 Laenafil
@@ -180055,19 +180057,19 @@ The Black Soul Gem has been delivered to Hannibal Traven.
 
 > ST_LogEntries::LOC_LE_MG17Ambush_STAGE10_LOG0
 I need to travel to the south of Cyrodiil and meet a group of Battlemages preparing to storm the ruins of Silorn.
-我需要前往西罗帝尔南边，和一队准备突击希洛恩遗迹的战斗法师会面。
+我需要前往西罗帝尔南边，和一队准备突击熙泷恩遗迹的战斗法师会面。
 
 > ST_LogEntries::LOC_LE_MG17Ambush_STAGE20_LOG0
 I have arrived at Silorn, and spoken with Thalfin. We cannot enter the ruins, so I must help prepare an ambush for the Necromancers when they attempt to leave.
-我已抵达希洛恩，和萨尔芬谈过了。我们没法进入遗迹，只能在死灵法师试图离开时伏击他们，我必须帮忙准备。
+我已抵达熙泷恩，和萨尔芬谈过了。我们没法进入遗迹，只能在死灵法师试图离开时伏击他们，我必须帮忙准备。
 
 > ST_LogEntries::LOC_LE_MG17Ambush_STAGE30_LOG0
 I have been discovered by the Necromancers at Silorn. They will surely have alerted Falcar; I'll need to enter the ruins and find him.
-我被希洛恩的死灵法师发现了。他们肯定已经警告法尔卡了，我需要进入遗迹并找到他。
+我被熙泷恩的死灵法师发现了。他们肯定已经警告法尔卡了，我需要进入遗迹并找到他。
 
 > ST_LogEntries::LOC_LE_MG17Ambush_STAGE30_LOG1
 Falcar has fled back into the ruins of Silorn. I must find him.
-法尔卡逃回了希洛恩遗迹中。必须找到他。
+法尔卡逃回了熙泷恩遗迹中。必须找到他。
 
 > ST_LogEntries::LOC_LE_MG17Ambush_STAGE90_LOG0
 I've recovered the Black Soul Gem. It needs to be taken back to Hannibal Traven at the Arcane University.
@@ -181093,7 +181095,7 @@ Hold <IA id="IA_Game_Combat_Attack"/> to perform a <RT_BlueMed>stronger attack</
 """Now practice casting spells. Open your journal, navigate to the Magic tab and equip the Clairvoyance spell.
 
 Cast it by pressing <IA id=\"IA_Game_Combat_Cast\"/>. Clairvoyance can guide you towards the next step of your journey."""
-现在来练习施放法术吧。打开日志，切换到魔法栏并装备洞察术。<cf><cf>按<IA id="IA_Game_Combat_Cast"/>施放法术。千里眼能引导你前往旅程的下一步。
+现在来练习施放法术吧。打开日志，切换到魔法栏并装备洞察术。<cf><cf>按<IA id="IA_Game_Combat_Cast"/>施放法术。洞察术能引导你前往旅程的下一步。
 
 > ST_LogEntries::LOC_LE_MQ01_STAGE34_LOG1_0
 Now practice casting spells. Open your journal, navigate to the Magic tab and equip the Clairvoyance spell.
@@ -181101,7 +181103,7 @@ Now practice casting spells. Open your journal, navigate to the Magic tab and eq
 
 > ST_LogEntries::LOC_LE_MQ01_STAGE34_LOG1_1
 Cast it by pressing <IA id="IA_Game_Combat_Cast"/>. Clairvoyance can guide you towards the next step of your journey.
-按<IA id="IA_Game_Combat_Cast"/>施放法术。千里眼能引导你前往旅程的下一步。
+按<IA id="IA_Game_Combat_Cast"/>施放法术。洞察术能引导你前往旅程的下一步。
 
 > ST_LogEntries::LOC_LE_MQ01_STAGE36_LOG1
 Select the spell icon at the bottom of the journal to bring up the magic tab.
@@ -181569,7 +181571,7 @@ I witnessed Emperor Uriel Septim's assassination. Before he died, the emperor ga
 
 > ST_LogEntries::LOC_LE_MQ02_STAGE20_LOG0
 Baurus, one of the Emperor's bodyguards, told me that Jauffre was the head of the Blades, an order of knights sworn to protect the Emperors.
-皇帝的护卫之一，包鲁斯告诉我，乔弗瑞是刀锋的首领，刀锋骑士团誓死效忠历代帝王。。
+作为皇帝护卫之一的包鲁斯告诉我，刀锋是一个誓死效忠历代帝王的骑士团，乔弗瑞正是刀锋的首领。
 
 > ST_LogEntries::LOC_LE_MQ02_STAGE20_LOG1
 I should take the Amulet of Kings to Jauffre, at Weynon Priory near the city of Chorrol.
@@ -189557,7 +189559,7 @@ Tell me what happened.
 
 > ST_ResponseTexts::LOC_RT_MS11TellMe_00038443_Oblivion_RESP1
 I came home only just a few hours ago. I found the door open, and my Bradon dead. Standing over him was a Dunmer.
-我几个小时前才到家。我发现门开着，布莱登已经遇害，旁边站着一个暗精灵。
+我几个小时前才到家。我发现门开着，布莱登已经遇害，旁边站着一个丹莫。
 
 > ST_ResponseTexts::LOC_RT_MS11TellMe_00038443_Oblivion_RESP2
 I screamed and ran out into the street. Some city watch were nearby and heard me I suppose, as they arrived quickly.
@@ -189565,7 +189567,7 @@ I screamed and ran out into the street. Some city watch were nearby and heard me
 
 > ST_ResponseTexts::LOC_RT_MS11TellMe_00038443_Oblivion_RESP3
 I heard the Dunmer identify himself as Raynil Dralas. He said he was a vampire hunter and that Bradon was his mark.
-我听到那个暗精灵自称雷尼·德拉拉斯，说他是个吸血鬼猎人，布拉顿是他的目标。
+我听到那个丹莫自称雷尼·德拉拉斯，说他是个吸血鬼猎人，布拉顿是他的目标。
 
 > ST_ResponseTexts::LOC_RT_MS11TellMe_00038443_Oblivion_RESP4
 The guards seemed to know about Raynil, and after a search of the house, the body of some beggar was found stashed in our basement.
@@ -190205,7 +190207,7 @@ Oblivion Gate
 
 > ST_FullNames::LOC_FN_MS13GateHeard
 Yes, I have.
-是的，我找到了。
+是的，我听说了。
 
 > ST_FullNames::LOC_FN_MS13GateHeardNot
 No, please tell me about them.
@@ -190645,7 +190647,7 @@ Amminus told me that the only way to close the Oblivion Gate is to locate the Si
 
 > ST_LogEntries::LOC_LE_MS13_STAGE45_LOG0
 I've stepped through the Oblivion Gate outside of Cheydinhal and now find myself in the dreaded plane of Oblivion itself. My only chance to destroy the gate and return home would be obtaining the Sigil Stone in this plane's citadel. I should make my way there now.
-我穿过了夏丁赫尔城外的湮灭之门，发现自己来到了可怕的遗忘位面。在这个位面的堡垒中拿到印记石是我摧毁湮灭之门并回家的唯一机会是。我现在就应该前去。
+我穿过了夏丁赫尔城外的湮灭之门，发现自己来到了可怕的湮灭位面。在这个位面的堡垒中拿到印记石是我摧毁湮灭之门并回家的唯一机会是。我现在就应该前去。
 
 > ST_LogEntries::LOC_LE_MS13_STAGE50_LOG0
 I've located Farwil and one other survivor of his group. They look wounded and shaken. I should speak to them to learn what's happened here.
@@ -190653,7 +190655,7 @@ I've located Farwil and one other survivor of his group. They look wounded and s
 
 > ST_LogEntries::LOC_LE_MS13_STAGE50_LOG1
 I've located a Dunmer and a Breton in the Oblivion plane. They look wounded and shaken. I should speak to them to learn what's happened here.
-我在湮灭位面找到了一名暗精灵和一名布莱顿人。他们看起来受了伤，惊慌失措。我应该问问他们发生了什么。
+我在湮灭位面找到了一名丹莫和一名布莱顿人。他们看起来受了伤，惊慌失措。我应该问问他们发生了什么。
 
 > ST_LogEntries::LOC_LE_MS13_STAGE60_LOG0
 Farwil told me that all of the Knights of the Thorn have been killed except himself and Bremman Senyan. They died trying to get inside the citadel to obtain the Sigil Stone. He's now ordered me to go into the Citadel and recover the Sigil Stone, and says he'll not leave this place until that task is done.
@@ -190661,7 +190663,7 @@ Farwil told me that all of the Knights of the Thorn have been killed except hims
 
 > ST_LogEntries::LOC_LE_MS13_STAGE60_LOG1
 The Dumner has identified himself as Farwil Indarys, son of the Count of Cheydinhal and a "Knight of the Thorn". He told me that all his companions have been killed except himself and Bremman Senyan. They died trying to get inside the citadel to obtain the Sigil Stone. He's now ordered me to go into the Citadel and recover the Sigil Stone, and says he'll not leave this place until that task is done.
-这位暗精灵自称是夏丁赫尔伯爵的儿子法威尔·因达瑞斯，“荆棘骑士团”的一员。他告诉我几乎所有的同伴都被杀了，只有他和布瑞曼·森雅活了下来。其他人是在试图进入主堡获得印记石的时候牺牲的。他命令我前往主堡取回印记石，说在任务完成之前自己不会离开这里。
+这位丹莫自称是夏丁赫尔伯爵的儿子法威尔·因达瑞斯，“荆棘骑士团”的一员。他告诉我几乎所有的同伴都被杀了，只有他和布瑞曼·森雅活了下来。其他人是在试图进入主堡获得印记石的时候牺牲的。他命令我前往主堡取回印记石，说在任务完成之前自己不会离开这里。
 
 > ST_LogEntries::LOC_LE_MS13_STAGE70_LOG0
 Farwil has been slain. I should take his signet ring from his body to the Count of Cheydinhal as proof of his son's demise.
@@ -191021,7 +191023,7 @@ One of the characters needed to complete this quest has died.
 
 > ST_LogEntries::LOC_LE_MS14_STAGE20_LOG0
 I've met a kindly Dunmer named Tivela Lythandas. It seems that her husband, Rythe, has gone missing. She seems extremely distraught, so perhaps I should talk to her to find out more information.
-我遇到了一名友善的暗精灵，叫提威纳·莱森达斯，她的丈夫瑞瑟好像失踪了。她看起来心烦意乱，也许我该和她谈谈，了解更多情况。
+我遇到了一名友善的丹莫，叫提威纳·莱森达斯，她的丈夫瑞瑟好像失踪了。她看起来心烦意乱，也许我该和她谈谈，了解更多情况。
 
 > ST_LogEntries::LOC_LE_MS14_STAGE30_LOG0
 Tivela told me that Rythe had been locked in his studio to work on his latest painting. He usually comes out to eat and sleep, but hadn't done so for more than a day. When she went in to investigate, he was gone. The odd thing was that the study door was still locked. Tivela gave me the key to Rythe's study. If I intend to find him, that's where I should start.
@@ -191173,7 +191175,7 @@ I've shown the reward given to me by Laythe Wavrick to Guilbert Jemane. He was s
 
 > ST_LogEntries::LOC_LE_MS16B_STAGE10_LOG0
 A Dunmer named Fathis Ules has told me that Albert Jemane, Reynald and Guilbert's father, stole a valuable item from the Thieves Guild many years ago. He's offered to pay me well to return this item to him in Chorrol. Fathis believes it's now hidden inside of Redguard Valley Cave, which he's marked on my map.
-一位名叫法蒂斯·乌勒斯的暗精灵告诉我，许多年前，雷纳德和吉尔伯特的父亲，阿尔伯特·杰曼从盗贼公会偷了一件价值连城的物品。如果我能把这物品还给在科洛尔的他，他就给我丰厚的报酬。法蒂斯认为物品藏在红卫谷洞穴里，并在我的地图上做了标记。
+一位名叫法蒂斯·乌勒斯的丹莫告诉我，许多年前，雷纳德和吉尔伯特的父亲，阿尔伯特·杰曼从盗贼公会偷了一件价值连城的物品。如果我能把这物品还给在科洛尔的他，他就给我丰厚的报酬。法蒂斯认为物品藏在红卫谷洞穴里，并在我的地图上做了标记。
 
 > ST_LogEntries::LOC_LE_MS16B_STAGE20_LOG0
 I've arrived at the entrance to Redguard Valley Cave. I should proceed inside.
@@ -192725,7 +192727,7 @@ I've slain Seridur. I should return immediately to Roland's cabin and give him t
 
 > ST_LogEntries::LOC_LE_MS23_STAGE10_LOG0
 A Dunmer named Ralsa Norvalo has approached me, and said that her husband needs assistance in a matter of what she calls "the utmost importance to the safety of the citizens of the Imperial City". She told me to meet Gilen at the house of someone named Seridur. Apparently, all will be explained when I get there.
-一位名叫拉尔萨·诺瓦洛的暗精灵找到我，说她的丈夫需要帮助，因为事情“关系到帝都市民的安危”。她让我去一个叫塞瑞杜尔的人家里找吉伦。显然，我得先过去才能知道是怎么回事。
+一位名叫拉尔萨·诺瓦洛的丹莫找到我，说她的丈夫需要帮助，因为事情“关系到帝都市民的安危”。她让我去一个叫塞瑞杜尔的人家里找吉伦。显然，我得先过去才能知道是怎么回事。
 
 > ST_LogEntries::LOC_LE_MS23_STAGE110_LOG0
 I've returned to Roland's cabin and told him what had transpired. He thanked me for clearing his name, and vowed to take Seridur's place to continue the Order of the Virtuous Blood. He said I should meet him there for a reward.
@@ -192769,7 +192771,7 @@ After searching Roland's home, I've found a letter written to Roland from his gi
 
 > ST_LogEntries::LOC_LE_MS23_STAGE5_LOG0
 A Dunmer named Ralsa Norvalo has approached me in the Imperial City Temple District and asked me to meet her husband Gilen. I refused for now, and she told me if I change my mind, to come to her house where she'll fill me in on all of the details.
-一位名叫拉尔萨·诺瓦洛的暗精灵在帝都神庙区找到我，让我去见她的丈夫吉伦。我这次拒绝了，她告诉我如果我改变主意，就去她家见她，她会告诉我详情。
+一位名叫拉尔萨·诺瓦洛的丹莫在帝都神庙区找到我，让我去见她的丈夫吉伦。我这次拒绝了，她告诉我如果我改变主意，就去她家见她，她会告诉我详情。
 
 > ST_LogEntries::LOC_LE_MS23_STAGE60_LOG0
 I've arrived at Roland's cabin. I should proceed inside to see if he's here. I should be cautious, as Seridur warned me that vampires could be very dangerous. 
@@ -192825,7 +192827,7 @@ I'll take my chances in prison rather than fight you. Someday I'll get out and t
 
 > ST_FullNames::LOC_FN_MS26CorruptGuard
 Corrupt Imperial Watchman
-腐败的帝国巡卫
+腐败的帝国戍卫
 
 > ST_ResponseTexts::LOC_RT_MS26CorruptGuard_00035c98_Oblivion_RESP1
 I don't know his name, but I'd recognize him if I saw him again.
@@ -192901,7 +192903,7 @@ If you've got a complaint, tell it to the Watch Captain. I've got better things 
 
 > ST_FullNames::LOC_FN_MS26DirectionsLex
 Where can I find a Watch Captain?
-我在哪里可以找到巡卫队长？
+我在哪里可以找到戍卫队长？
 
 > ST_ResponseTexts::LOC_RT_MS26DirectionsLex_000363c4_Oblivion_RESP1
 Go see Hieronymus Lex. He's a pompous fool, just like you. He might listen to your complaint.
@@ -192909,7 +192911,7 @@ Go see Hieronymus Lex. He's a pompous fool, just like you. He might listen to yo
 
 > ST_FullNames::LOC_FN_MS26DirectionsServatius
 Where can I find a Watch Captain?
-我在哪里可以找到巡卫队长？
+我在哪里可以找到戍卫队长？
 
 > ST_ResponseTexts::LOC_RT_MS26DirectionsServatius_000363c6_Oblivion_RESP1
 Go see Servatius Quintilius. He's new and might be stupid enough to try and do something about it.
@@ -193049,7 +193051,7 @@ Hmmph.
 
 > ST_LogEntries::LOC_LE_MS26_STAGE10_LOG0
 Apparently there is a corrupt Imperial Watchman in the city. Luronk gro-Glurzog in the Temple district was complaining about him. Luronk ran afoul of him at Jensine's Merchandise in the market district. Luronk didn't have a name, but maybe Jensine does.
-显然帝都城里有一名腐败的帝国巡卫。神庙区的卢隆克·格罗-格卢佐格一直在抱怨他。卢隆克在市场区的詹辛商行和他发生了冲突。卢隆克不知道他的名字，但詹辛也许知道。
+显然帝都城里有一名腐败的帝国戍卫。神庙区的卢隆克·格罗-格卢佐格一直在抱怨他。卢隆克在市场区的詹辛商行和他发生了冲突。卢隆克不知道他的名字，但詹辛也许知道。
 
 > ST_LogEntries::LOC_LE_MS26_STAGE119_LOG0
 Audens Avidius is dead. He was that crooked guard in the Imperial City that had threatened Luronk and Ruslan. He must have escaped from prison. He kept raving about how he would get me for putting him in jail.
@@ -193057,7 +193059,7 @@ Audens Avidius is dead. He was that crooked guard in the Imperial City that had 
 
 > ST_LogEntries::LOC_LE_MS26_STAGE11_LOG0
 Apparently there is a corrupt Imperial Watchman in the city. Ruslan in the Temple district was complaining about him. Ruslan ran afoul of him at Jensine's Merchandise in the market district. Ruslan didn't have a name, but maybe Jensine does.
-显然帝都城里有一名腐败的帝国巡卫。神庙区的鲁斯兰一直在抱怨他。鲁斯兰在市场区的詹辛商行和他发生了冲突。鲁斯兰不知道他的名字，但詹辛也许知道。
+显然帝都城里有一名腐败的帝国戍卫。神庙区的鲁斯兰一直在抱怨他。鲁斯兰在市场区的詹辛商行和他发生了冲突。鲁斯兰不知道他的名字，但詹辛也许知道。
 
 > ST_LogEntries::LOC_LE_MS26_STAGE120_LOG0
 Audens Avidius attacked me. He was that crooked guard in the Imperial City that had threatened Luronk and Ruslan. He must have escaped from prison. Sadly, I was forced to kill him. He kept raving about how he would get me for putting him in jail.
@@ -193065,7 +193067,7 @@ Audens Avidius attacked me. He was that crooked guard in the Imperial City that 
 
 > ST_LogEntries::LOC_LE_MS26_STAGE20_LOG0
 I spoke to Jensine in the Imperial market district about the corrupt watchman. She told me the same story as Ruslan and Luronk. The Imperial Watch Captain Audens Avidius is extorting money from the shopkeepers. They are all too afraid of him to do anything about it. I need to find someone with the authority to stop him. She says only another watch captain would be able to arrest him.
-我向帝都市场区的詹辛问起腐败巡卫一事。她告诉我的情况和鲁斯兰及卢隆克一样。帝国戍卫队长奥登斯·艾维迪乌斯一直从店主那里敲诈勒索。他们都害怕他，不敢轻举妄动。我得找高官阻止他。她告诉我，只有另一名戍卫队长能逮捕他。
+我向帝都市场区的詹辛问起腐败戍卫一事。她告诉我的情况和鲁斯兰及卢隆克一样。帝国戍卫队长奥登斯·艾维迪乌斯一直从店主那里敲诈勒索。他们都害怕他，不敢轻举妄动。我得找高官阻止他。她告诉我，只有另一名戍卫队长能逮捕他。
 
 > ST_LogEntries::LOC_LE_MS26_STAGE30_LOG0
 The guards are no help. Any complaints about guard activities are to be taken to the guard captain. Of course Audens Avidius is one of the guard captains, so that won't work. I could try talking to one of the other Watch Captains.
@@ -195949,7 +195951,7 @@ I could get kicked out of the guild!
 
 > ST_FullNames::LOC_FN_MS43RingofEidolonsEdge01
 Ring of Eidolon's Edge
-埃多隆锋刃之戒
+埃多隆锋刃戒指
 
 > ST_FullNames::LOC_FN_MS43RingofEidolonsEdge05
 Ring of Eidolon's Edge
@@ -199825,7 +199827,7 @@ Is that possible? This is grave news indeed.
 
 > ST_ResponseTexts::LOC_RT_MannimarcoTopic_00009222_Oblivion_RESP3
 I had, perhaps foolishly, believed that Necromancy was all but stamped out in Cyrodiil. It seems I couldn't have been more mistaken.
-或许是我太愚蠢，竟然以为亡灵法术在西罗帝尔已经基本绝迹了。我真是大错特错了。
+或许是我太愚蠢，竟然以为死灵法术在西罗帝尔已经基本绝迹了。我真是大错特错了。
 
 > ST_ResponseTexts::LOC_RT_MannimarcoTopic_00009222_Oblivion_RESP4
 I shall need to consult the Council as to how to proceed with this situation. Thank you for the information. It may save many lives.
@@ -201933,7 +201935,7 @@ Green Stain Shelf
 
 > ST_FullNames::LOC_FN_MshrmSteelBlueEntoloma
 Steel-Blue Entoloma
-钢蓝草菇
+钢蓝粉褶蔁
 
 > ST_FullNames::LOC_FN_MshrmStinkhorn
 Stinkhorn
@@ -203721,7 +203723,7 @@ We travelled back and forth across Colovia. He was always asking about an old no
 
 > ST_ResponseTexts::LOC_RT_ND07LathonGreetA2_00002b86_Knights_RESP4
 Finally, he found what he was looking for. We went to Underpall Cave, and there... he fell.
-最后，他找到了他要找的东西。我们去了棺盖洞穴，然后……他就倒下了。
+最后，他找到了他要找的东西。我们去了覆棺洞穴，然后……他就倒下了。
 
 > ST_FullNames::LOC_FN_ND07LathonGreetB1
 Underpall Cave? I've been there.
@@ -203753,7 +203755,7 @@ What was Sir Roderic looking for?
 
 > ST_ResponseTexts::LOC_RT_ND07LathonGreetB3_00002b82_Knights_RESP1
 He said that Sir Berich's tomb was in Underpall Cave -- which is no cave, but some kind of buried keep.
-他说贝里奇爵士的坟墓在棺盖洞穴里——那根本不是什么洞穴，而是某种被掩埋的要塞。
+他说贝里奇爵士的坟墓在覆棺洞穴里——那根本不是什么洞穴，而是某种被掩埋的要塞。
 
 > ST_ResponseTexts::LOC_RT_ND07LathonGreetB3_00002b82_Knights_RESP2
 He had learned that Sir Berich had once been a questing knight, like us. He had found the Greaves and Sword of the Crusader, but then turned to evil.
@@ -203793,7 +203795,7 @@ Take it easy. You're safe now.
 
 > ST_ResponseTexts::LOC_RT_ND07LathonGreetD2A_00002c0b_Knights_RESP1
 I'm sorry. I remember Sir Roderic saying something about the Sword, before we went to Underpall... it may be important.
-很抱歉，我记得在去棺盖洞穴之前，罗德里克爵士说过一些关于剑的事情……这可能很重要。
+很抱歉，我记得在去覆棺洞穴之前，罗德里克爵士说过一些关于剑的事情……这可能很重要。
 
 > ST_ResponseTexts::LOC_RT_ND07LathonGreetD2A_00002c0b_Knights_RESP2
 He was worried that the Sword may have been turned to evil. That it may have to be reconsecrated on the altar of its creator, the divine Arkay.
@@ -203849,7 +203851,7 @@ Thank you! I mean, thank you, Sir Knight. I will not fail you.
 
 > ST_ResponseTexts::LOC_RT_ND07LathonGreetF1_00002b75_Knights_RESP2
 Give me a moment to arm myself and I will accompany you to Underpall Cave to destroy the foul wraith.
-给我一点时间准备武装，我会陪你去棺盖洞穴消灭那只邪恶的怨灵。
+给我一点时间准备武装，我会陪你去覆棺洞穴消灭那只邪恶的怨灵。
 
 > ST_FullNames::LOC_FN_ND07LathonGreetF2
 Not yet. You're not ready.
@@ -203861,11 +203863,11 @@ I... I understand. I'll be patient. I'll stay here and train every day until you
 
 > ST_LogEntries::LOC_LE_ND07_STAGE20_LOG1
 Lathon, the young squire of Sir Roderic, arrived at the Priory with a tragic tale. It seems that his master perished while attempting to defeat the dreadful undead guardian of the Sword of the Crusader. Lathon was able to escape with the Greaves of the Crusader, which he surrendered to me. I need to go to Underpall Cave where Sir Roderic fell, and reclaim the Sword of the Crusader for the Nine.
-年轻的侍从拉松——罗德里克爵士的侍从，带着一个悲惨的消息来到了修道院。他的主人在试图击败守护圣战者之剑的可怕亡灵时不幸身亡。拉松侥幸逃脱，并带回了圣教军的胫甲，并将其交给了我。我必须前往罗德里克爵士陨落的地方——棺盖洞穴，为九圣灵夺回圣战者之剑。
+年轻的侍从拉松——罗德里克爵士的侍从，带着一个悲惨的消息来到了修道院。他的主人在试图击败守护圣战者之剑的可怕亡灵时不幸身亡。拉松侥幸逃脱，并带回了圣教军的胫甲，并将其交给了我。我必须前往罗德里克爵士陨落的地方——覆棺洞穴，为九圣灵夺回圣战者之剑。
 
 > ST_LogEntries::LOC_LE_ND07_STAGE20_LOG2
 Lathon, the young squire of Sir Roderic, arrived at the Priory with a tragic tale. It seems that his master perished while attempting to defeat the dreadful undead guardian of the Sword of the Crusader. Lathon was able to escape with the Greaves of the Crusader, which he surrendered to me. I have made him a Knight, and asked him to accompany me to Underpall Cave where Sir Roderic fell. We will avenge his former master and reclaim the Sword of the Crusader for the Nine.
-年轻的侍从拉松——罗德里克爵士的随从，带着一个悲痛的消息抵达了修道院。他的主人在试图击败守护圣战者之剑的可怖亡灵时不幸阵亡。拉松侥幸逃脱，并带回了圣战者胫甲，将其交予我手中。我已封他为骑士，并请求他与我一同前往罗德里克爵士陨落之地——棺盖洞穴。我们将为他昔日的主人复仇，并为九圣灵夺回圣战者之剑。
+年轻的侍从拉松——罗德里克爵士的随从，带着一个悲痛的消息抵达了修道院。他的主人在试图击败守护圣战者之剑的可怖亡灵时不幸阵亡。拉松侥幸逃脱，并带回了圣战者胫甲，将其交予我手中。我已封他为骑士，并请求他与我一同前往罗德里克爵士陨落之地——覆棺洞穴。我们将为他昔日的主人复仇，并为九圣灵夺回圣战者之剑。
 
 > ST_FullNames::LOC_FN_ND08
 The Sword of the Crusader
@@ -203969,7 +203971,7 @@ Lord Berich Vlindrel
 
 > ST_LogEntries::LOC_LE_ND08_STAGE20_LOG0
 I have arrived at Underpall Cave, the location of Lord Vlindrel's grave. Sir Roderic died somewhere inside, battling the foul wraith that now wields the Sword of the Crusader.
-我已经到达棺盖洞穴，那里是弗林德瑞尔领主的墓地所在。罗德里克爵士就葬身在洞穴内的某处，他是在与持有圣战者之剑的邪恶怨灵战斗时丧生的。
+我已经到达覆棺洞穴，那里是弗林德瑞尔领主的墓地所在。罗德里克爵士就葬身在洞穴内的某处，他是在与持有圣战者之剑的邪恶怨灵战斗时丧生的。
 
 > ST_LogEntries::LOC_LE_ND08_STAGE50_LOG0
 The wraith of Lord Vlindrel is destroyed. I need to reclaim the Sword of the Crusader that he somehow twisted to his evil purpose.
@@ -205325,7 +205327,7 @@ Don't worry, I'll stick close.
 
 > ST_ResponseTexts::LOC_RT_NDFollow_00002b65_Knights_RESP1
 Let's keep going to Underpall Cave.
-我们继续去棺盖洞穴吧。
+我们继续去覆棺洞穴吧。
 
 > ST_ResponseTexts::LOC_RT_NDFollow_00002b66_Knights_RESP1
 Of course.
@@ -208005,7 +208007,7 @@ Don't be long. I'd rather we stick together.
 
 > ST_ResponseTexts::LOC_RT_NDWait_00002b55_Knights_RESP1
 As you command. But you won't go into Underpall Cave without me, will you?
-遵命，但你不会在没有我陪同的情况下就进入棺盖洞穴吧？
+遵命，但你不会在没有我陪同的情况下就进入覆棺洞穴吧？
 
 > ST_ResponseTexts::LOC_RT_NDWait_00002b56_Knights_RESP1
 I'll stay on guard until you return.
@@ -215497,7 +215499,7 @@ However, I'm afraid he's slipped through our fingers. If he's as crafty as he's 
 
 > ST_ResponseTexts::LOC_RT_RaynilDralasTopic_00038b00_Oblivion_RESP1
 You did what had to be done. There should be no regrets or doubts in your mind about it. Raynil was an evil Dunmer, and he deserved that fate.
-你做了应该做的事。不必有负罪感。雷尼是个邪恶的暗精灵，落到如此下场完全是罪有应得。
+你做了应该做的事。不必有负罪感。雷尼是个邪恶的丹莫，落到如此下场完全是罪有应得。
 
 > ST_ResponseTexts::LOC_RT_RaynilDralasTopic_00038f0f_Oblivion_RESP1
 Sad that Raynil slipped away like that.
@@ -216213,7 +216215,7 @@ RedLightBeam
 
 > ST_FullNames::LOC_FN_RedRubyCave
 Red Ruby Cave
-红钻洞穴
+红宝石洞穴
 
 > ST_FullNames::LOC_FN_RedasDalvilu
 Redas Dalvilu
@@ -216249,7 +216251,7 @@ Redguard Valley Cave
 
 > ST_FullNames::LOC_FN_RedrubyCave02
 Red Ruby Hollows
-红钻洞穴-凹地
+红宝石洞穴-凹地
 
 > ST_FullNames::LOC_FN_RedwaterSlough
 Redwater Slough
@@ -247421,7 +247423,7 @@ The Wolf Queen, v4
 
 > ST_FullNames::LOC_FN_SKLxMercantile3
 2920, Sun's Height (v7)
-《2920年，日高月，卷七》
+《2920年日高月·卷七》
 
 > ST_FullNames::LOC_FN_SKLxMercantile4
 A Dance in Fire, v6
@@ -252101,15 +252103,15 @@ My previous Silencer perished while fulfilling a contract. That emptiness has no
 
 > ST_FullNames::LOC_FN_Silorn
 Silorn
-希洛恩
+熙泷恩
 
 > ST_FullNames::LOC_FN_Silorn02
 Silorn Sedorseli
-希洛恩-瑟多塞利
+熙泷恩-瑟多塞利
 
 > ST_FullNames::LOC_FN_Silorn03
 Silorn Buroseli
-希洛恩·布罗塞利
+熙泷恩·布罗塞利
 
 > ST_FullNames::LOC_FN_SilornExDoor01
 Stone Door
@@ -255405,7 +255407,7 @@ Stealth Test Guards
 
 > ST_FullNames::LOC_FN_SteelBlueEntolomaCap
 Steel-Blue Entoloma Cap
-钢蓝草菇菌盖
+钢蓝粉褶蔁菌盖
 
 > ST_FullNames::LOC_FN_SteelBoots
 Steel Boots
@@ -256601,7 +256603,7 @@ Now you must pay his blood price to enter the guild. However, because you are no
 
 > ST_ResponseTexts::LOC_RT_TG01ThievesTest_0001811e_Oblivion_RESP1
 Congratulations! You have returned with the diary. You have earned the right to join the Thieves Guild.
-恭喜！你成功带回了日记，赢得了加入盗贼工会的资格。
+恭喜！你成功带回了日记，赢得了加入盗贼公会的资格。
 
 > ST_ResponseTexts::LOC_RT_TG01ThievesTest_0001811e_Oblivion_RESP2
 You now owe your loyalty to our guildmaster, the Gray Fox. He has three rules you must follow.
@@ -257257,7 +257259,7 @@ The Thieves Guild refused to take me, so I came here. Leyawiin is my home. It is
 
 > ST_ResponseTexts::LOC_RT_TG04AmuseiStory_0000c05a_Oblivion_RESP2
 I went to the Imperial City in hopes of joining the Thieves Guild. Now I am forced to live as a freelance thief.
-我本想去帝都加入盗贼工会，如今却只能做个散盗，勉强糊口。
+我本想去帝都加入盗贼公会，如今却只能做个散盗，勉强糊口。
 
 > ST_FullNames::LOC_FN_TG04AmuseisPlot
 Amusei tried to sell it back.
@@ -259129,7 +259131,7 @@ I can't reveal that! It would be far to dangerous. I don't know you that well.
 
 > ST_FullNames::LOC_FN_TG08TempleAncestorMothKey
 Ancestor Moth Temple
-先祖蛾神庙
+先祖蛾神庙钥匙
 
 > ST_FullNames::LOC_FN_TG08accept
 I would be honored to help.
@@ -266801,7 +266803,7 @@ Underpall Keep - South Wing
 
 > ST_FullNames::LOC_FN_UnderpallCave05
 Underpall Reflecting Chamber
-棺盖洞穴-倒映之厅
+覆棺洞穴-倒映之厅
 
 > ST_FullNames::LOC_FN_UndertowCavern
 Undertow Cavern
@@ -270125,27 +270127,27 @@ Winson
 
 > ST_FullNames::LOC_FN_WispStalkCaps
 Wisp Stalk Caps
-幽茎菌盖
+幽魂茎菇盖
 
 > ST_FullNames::LOC_FN_WispStalkCluster01
 Wisp Stalks
-幽茎菌
+幽魂茎菇
 
 > ST_FullNames::LOC_FN_WispStalkCluster02
 Wisp Stalks
-幽茎菌
+幽魂茎菇
 
 > ST_FullNames::LOC_FN_WispStalkCluster03
 Wisp Stalks
-幽茎菌
+幽魂茎菇
 
 > ST_FullNames::LOC_FN_WispStalkCluster04
 Wisp Stalks
-幽茎菌
+幽魂茎菇
 
 > ST_FullNames::LOC_FN_WispStalkCluster05
 Wisp Stalks
-幽茎菌
+幽魂茎菇
 
 > ST_FullNames::LOC_FN_Witch
 Witch
@@ -270953,7 +270955,7 @@ Arbiter's Log
 
 > ST_FullNames::LOC_FN_XPXirethard01
 Xirethard
-西雷萨德
+谢尔夏德
 
 > ST_FullNames::LOC_FN_XPXirethard01TrapButton01
 Push Button
@@ -270961,19 +270963,19 @@ Push Button
 
 > ST_FullNames::LOC_FN_XPXirethard02
 Xirethard, Depths
-西雷萨德，深处
+谢尔夏德，深处
 
 > ST_FullNames::LOC_FN_XPXirethard03
 Xirethard, Subterrane
-西雷萨德，地下
+谢尔夏德，地下
 
 > ST_FullNames::LOC_FN_XPXirethard04
 Xirethard
-西雷萨德
+谢尔夏德
 
 > ST_FullNames::LOC_FN_XPXirethard05
 Xirethard
-西雷萨德
+谢尔夏德
 
 > ST_FullNames::LOC_FN_XPXirethardExteriorDoor01
 Wooden Door
@@ -271021,7 +271023,7 @@ Xiditte
 
 > ST_FullNames::LOC_FN_Xirethard
 Xirethard
-西雷萨德
+谢尔夏德
 
 > ST_FullNames::LOC_FN_Yarn01
 Yarn
@@ -273157,11 +273159,11 @@ Only the true heir can light the dragonfires, and if he has the Amulet of Kings.
 
 > ST_ResponseTexts::LOC_RT_lightthedragonfires_000223e4_Oblivion_RESP3
 Akatosh, the Supreme God of Time, gave the Amulet of Kings to St. Alessia, the first emperor, as a god-certain test of the true heir.
-至高时间之神阿卡托什将众王护符赐给了首任皇帝圣·阿莱西亚，来作为真正继承人的神圣考验。
+至高时间之神阿卡托什将众王护符赐给了首任皇帝圣阿莱西亚，来作为真正继承人的神圣考验。
 
 > ST_ResponseTexts::LOC_RT_lightthedragonfires_000223e4_Oblivion_RESP4
 The Great God of All made a covenant with St. Alessia. So long as a true heir ruled the Empire, the Great God swore to protect the Empire.
-伟大的至高神与圣·阿莱西亚缔结了圣盟，只要是真正的继承人在统治帝国，伟大之神就会守护庇佑帝国。
+伟大的至高神与圣阿莱西亚缔结了圣盟，只要是真正的继承人在统治帝国，伟大之神就会守护庇佑帝国。
 
 > ST_ResponseTexts::LOC_RT_lightthedragonfires_000223e4_Oblivion_RESP5
 The very foundation of the Empire is the bond between god and emperor.
@@ -273449,7 +273451,7 @@ This character cannot help you train any higher.
 
 > ST_FullNames::LOC_FN_sCombatDescription_LEVEL0_F
 Allows you to progress more quickly in these skills as you use them: Armorer, Athletics, Blade, Block, Blunt, Hand to Hand, Heavy Armor.
-允许你在使用这些技能时获得更快地提升：修理，运动，剑术，格挡，钝器，徒手格斗，重甲。
+允许你在使用这些技能时使这些技能更快成长：修理，运动，剑术，格挡，钝器，徒手格斗，重甲。
 
 > ST_FullNames::LOC_FN_sContinueText_LEVEL0_F
 Continue Playing?
@@ -273643,7 +273645,7 @@ YOU ARE USING WRONG GAMESETTING
 
 > ST_FullNames::LOC_FN_sMagicDescription_LEVEL0_F
 Allows you to progress more quickly in these skills as you use them: Alchemy, Alteration, Conjuration, Destruction, Illusion, Mysticism, Restoration.
-允许你在使用这些技能时获得更快地提升：炼金术，变化系，召唤系，毁灭系，幻术系，神秘系，恢复系。
+允许你在使用这些技能时使这些技能更快成长：炼金术，变化系，召唤系，毁灭系，幻术系，神秘系，恢复系。
 
 > ST_FullNames::LOC_FN_sMajorSkills_LEVEL0_F
 """Choose your <RT_BlueMed>major skills</>.
@@ -273773,7 +273775,7 @@ All 7 skills of your specialization receive an initial <RT_BlueMed>+5 level bonu
 
 > ST_FullNames::LOC_FN_sStealthDescription_LEVEL0_F
 Allows you to progress more quickly in these skills as you use them: Acrobatics, Light Armor, Marksman, Mercantile, Security, Sneak, Speechcraft.
-允许你在使用这些技能时获得更快地提升：杂技，轻甲，射术，商贸，开锁，潜行，口才。
+允许你在使用这些技能时使这些技能更快成长：杂技，轻甲，射术，商贸，开锁，潜行，口才。
 
 > ST_FullNames::LOC_FN_sStrengthDescription_LEVEL0_F
 YOU ARE USING WRONG GAMESETTING
@@ -273973,7 +273975,7 @@ Word has been sent that the Necromancers have been quite busy, creating black so
 
 > ST_ResponseTexts::LOC_RT_tasks_000151f8_Oblivion_RESP2
 In particular, a unique Black Soul Gem has been crafted in the south of Cyrodiil, in the ruins of Silorn.
-准确的说，在西罗帝尔南部的希洛恩遗迹中，有人在制作一种特殊的黑暗灵魂石。
+准确的说，在西罗帝尔南部的熙泷恩遗迹中，有人在制作一种特殊的黑暗灵魂石。
 
 > ST_ResponseTexts::LOC_RT_tasks_000151f8_Oblivion_RESP3
 This gem needs to be confiscated and brought here, before it can be delivered to the King of Worms and used against us.
