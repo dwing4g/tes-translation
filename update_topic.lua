@@ -20,9 +20,9 @@ io.stderr:write("loading ", arg[2], " ... ")
 local lines = {}
 local n = 0
 for line in io.lines(arg[2]) do
-	local topic, checkTopic = line:match "%[(.-)%]%s*=>%s*%[(.-)%]"
+	local prefix, topic, checkTopic, suffix = line:match "^(%s*%[(.-)%]%s*=>%s*%[)(.-)(%].*)$"
 	if topic and topics[topic] and topics[topic] ~= checkTopic then
-		lines[#lines + 1] = "[" .. topic .. "] => [" .. topics[topic] .. "]\n"
+		lines[#lines + 1] = prefix .. topics[topic] .. suffix .. "\n"
 		n = n + 1
 	else
 		lines[#lines + 1] = line .. "\n"

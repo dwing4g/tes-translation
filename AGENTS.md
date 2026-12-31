@@ -1,274 +1,124 @@
-# AGENTS.md — tes-translation 项目分析与操作指南
+# tes-translation 协作指南
 
-> 面向后续接手分析/修改本仓库的 AI 与人类协作者。
-> 生成日期：2026-12-30。
+本仓库以《上古卷轴 3：晨风》、及其官方资料片《Tribunal》和《Bloodmoon》、各种流行 Mod 的简体中文汉化为主。LuaJIT 工具把插件拆成带记录结构的文本，按键对齐原文和译文，再把译文写回原版结构。**日常翻译改 `tes3cn_*.ext.txt`，对话关键词另由 `topics*.txt` 控制。** 两者一起决定对话内容和话题能否正常解锁。
 
----
+先读 [根目录 README](README.md) 了解原始转换、转义和资源出处。新 Mod 参考 [Tamriel Rebuilt 的初始化示例](TamrielRebuilt/README.md)，Nexus Mods 发布版的来源和整理步骤见 [nexus 的说明](nexus/README.md)。实际输入、输出和词表以目标目录批处理里**未被 `rem` 注释**的命令为准。
 
-## 1. 项目概览
+## 1. 先确定要改哪一份
 
-- **是什么**：**《上古卷轴3：晨风》(TES3 / Morrowind) 及大型 Mod 的简体中文本地化工程**，核心是一套基于 LuaJIT 的自研文本化工具链（二进制 `.esm/.esp` ↔ 纯文本）；另含《上古卷轴4：湮灭重制版》(UE `.locres`)、Fallout 4、Starfield、Skyrim 的字符串抽取/合并/翻译辅助脚本，以及一批 OpenMW Mod 的 `l10n` YAML 汉化。
-- **核心方法**：二进制/本地化文件 → 纯文本 → 与原文件做键值对照（`*.ext.txt`）→ 翻译对照文件 → 合成回文本/二进制。
-- **运行方式**：无构建系统、无测试套件；全部靠手工或 `.bat` 调用 `luajit xxx.lua ...`。整体面向 Windows（`luajit.exe`、`zlib1.dll`、`.bat`、FFI `__stdcall`、`curl`）。
-- **版本控制**：远端 `gitee` 与 `github`（`dwing/tes-translation`、`dwing4g/tes-translation`），主分支 `main`，另有 `QuickLoot` 分支。`.gitattributes` 为 `* -text`（禁用 EOL 转换），因为大量文件是 **GBK + CRLF**，必须原样保留。
+根目录和 `nexus/` 是同源、并列发布的两个汉化版本，少量名词和对话关键词的译法有差异。**日常开发以根目录为主，`nexus/` 下的所有 `.txt` 文件仅供只读参考**，包括 `*.ext.txt` 和 `topics.txt`。不要自动同步两个版本的译名，也不要在 `nexus/` 中运行会覆盖文本的批处理。
 
----
-
-## 2. 工作流
-
-### 2.1 基础游戏（Morrowind / Tribunal / Bloodmoon，详见 `README.md`）
-
-1. **解包**：把 3 个原版 `esm` 和汉化 `tes3cn_*.esp` 放一起，`tes3dec.lua`（原版 `1252 raw`，汉化 `gbk raw`）导出 6 个 txt；对原版 3 个 txt 跑 `tes3trim.lua` 后覆盖。
-2. **修正已知错误**：`Morrowind.txt` 中 `INFO.BNAM "Choice ""Give her the land deed' 1 ""Keep the land deed"" 2"` 的单引号应改为双引号（见 README）。
-3. **校验关键词**：`luajit check_topic.lua topics.txt > errors.txt`；有 `ERROR:` 先修 `topics.txt`；成功产出 `tes3cn_*.fix.txt`。
-4. **应用 topic 修正**：`tes3cn_topic.bat`（仅当 `check_topic` 退出码为 0 时才 `move /y *.fix.txt *.txt`）。
-5. **翻译**：编辑 `tes3cn_*.ext.txt`，把 `###` 替换为中文（可先/后跑 `tes3fix.bat` 规范标点）。
-6. **合成**：`tes3ext.bat` 重建对照 → `tes3mod.bat` 生成 `tes3cn_*.txt` → `tes3enc.bat` 生成 `tes3cn_*.enc.esp`。
-7. **回读/精简**：`tes3cn_dec.bat`（esp→txt）、`tes3cn_trim.bat`（txt 精简后覆盖）。
-
-### 2.2 大型 Mod 子目录
-
-`TamrielData/`、`TamrielRebuilt/`、`Sky_Main/`、`Cyr_Main/`、`OAABData/`、`TamrielRebuiltFactions/` 是同一套流程的独立副本，bat 用 `..\luajit ..\*.lua` 调用根目录脚本（bat 内含 `pushd %~dp0`，**必须在子目录内运行**）。
-
-| 文件/目录 | 作用 |
+| 位置 | 用途 |
 |---|---|
-| `<Name>.txt` | Mod 原文抽取并 trim 后的英文文本（如 `Tamriel_Data.txt`、`TR_Mainland.txt`） |
-| `tes3cn_<Name>.txt` | 汉化工作 txt（`tes3mod` 或 `check_topic` fix 产物） |
-| `tes3cn_<Name>.ext.txt` | **主要手工翻译对象**（双语对照） |
-| `topics.txt` | 本 Mod 本地话题映射 |
-| `topics_TD*.txt` / `topics_OD.txt` | 与 Tamriel Data 等合并后的实际使用表（映射关系见 §5.4） |
-| `*.cel` / `*.2609.cel` | 地名术语表（不同版本快照） |
-| `l10n/<Mod>/en.yaml`、`zh_CN.yaml` | OpenMW 官方多语言 YAML 的汉化版本（部分带 `.2608.yaml` 等快照） |
-| `tes3cn_*.bat` | dec/trim/ext/fix/mod/topic/enc 封装；子目录的 `enc` 直接输出 `.esp`，根目录 `tes3cn_enc.bat` 输出 `.enc.esp` |
+| 根目录 | 基础三部曲的英文原文、中文工作文本、双语对照、词表和共用 Lua 脚本 |
+| `nexus/` | Nexus Mods 网站发布的汉化版本，使用根目录的英文原文，可查阅其译文、双语对照和词表 |
+| `TamrielData/`、`TamrielRebuilt/`、`TamrielRebuiltFactions/`、`Sky_Main/`、`Cyr_Main/`、`OAABData/` | 各自维护原文、对照和话题表，调用上级脚本。具体文件名见第 3 节 |
+| `mods/`、`Textures/` | OpenMW Mod 本地化、补丁差异和菜单贴图。翻译时只动目标文本，保留原 Mod 脚本及资源 |
+| `OblivionRemastered/`、`Fallout4/`、`Starfield/` | 其他游戏的本地化资料，格式和入口见第 5 节 |
 
-**新增一个 Mod**（完整示例见 `TamrielRebuilt/README.md`）：`tes3dec` 导出 → `tes3ext_cel` 生成 cel → `tes3trim` 精简覆盖 → 删除旧 `topics.txt` 并运行 `check_topic.lua topics.txt <原.txt> <原.txt> <原.fix.txt>` 自动生成初版 topics → 翻译 topics 与 `tes3ext` 生成的 ext → `tes3mod` → `tes3enc`。
+用 `git ls-files` 确认版本库范围，跳过路径中以 `~$` 开头的项目。动手前检查目标文件已有的改动。许多**生成的文本也受版本控制**，不要为改一条译文顺带重建整套数据、清理工作区或手改二进制。
 
-### 2.3 批量/AI 翻译辅助
+## 2. TES3 常用流程
 
-- **拆分批次**：`tes3ext2.lua` 把 ext 拆成按 tag 的纯文本/按话题的 INFO 文件，便于表格或 AI 逐条翻译；`tes3mod2.lua` 按行一一对应把译文合并回 ext（行数不一致会报错）。
-- **AI 翻译**：`openai.lua`（通用 OpenAI 兼容客户端）+ `openai.trans.lua`（翻译预设，加载术语表并校验代码块行数）处理 `.cel` 或拆分后的文本。
-- **术语库**：`terms_ext.lua` → `terms_split.lua` → `terms_merge.lua` 产出 `terms_td_tr_f.csv` 等供 AI/人工复用。
+### 继续翻译或校对
 
----
+1. 找到目标 `tes3cn_<名称>.ext.txt`。保留 `> 键` 和原文，编辑译文。`###` 表示未翻译，合成时沿用原文。需要统一标点时才用 `tes3fix.lua`，它会原地改写对照，主要处理单行译文。
+2. 用 `tes3mod.lua` 从英文原文、对照和当前话题表合成中文工作文本。**不要在这之前运行 `tes3cn_ext.bat`**，它会从旧工作文本重建并覆盖对照。反过来，若最新修改只在工作文本中，先用 `tes3ext.lua` 另存对照并比较，再做合成。
+3. 对合成结果运行 `check_topic.lua`，按第 3 节检查报告和本轮修正。需要调整正文时回到对照，并重新合成。确认实际要打包的文本后，再用 `tes3enc.lua` 输出插件。
 
-## 3. 目录与文件职责
-
-| 路径 | 职责 |
-|---|---|
-| `README.md` | 基础游戏流程、字符串转义、编码约定、Nexus 链接（必读） |
-| `luajit.exe` / `luajit` / `zlib1.dll` | Windows LuaJIT 与 zlib；`tes3dec.lua` 用 FFI 加载 `zlib1` 解压记录 |
-| `tes3*.lua`、`check_topic*.lua`、`str_*.lua`、`terms_*.lua`、`openai*.lua` 等 | 工具脚本，见 §4 |
-| `Morrowind.txt` / `Tribunal.txt` / `Bloodmoon.txt` | 原版 esm 解出的英文文本（Windows-1252，已 trim） |
-| `tes3cn_*.txt` / `tes3cn_*.ext.txt` | 汉化工作 txt / 双语对照（GBK；ext 是主要编辑对象） |
-| `tes3cn_*.esp` / `tes3cn_*.enc.esp` / `*.fix.txt` / `*.fix.ext.txt` | 生成物；`.esp` 默认被 `.gitignore` 忽略（`mods/` 下两个 `.esm` 是强制跟踪的例外） |
-| `topics.txt` | 基础游戏话题映射（`[英文] => [中文]`，GBK/CRLF） |
-| `Morrowind.cel` 等 `*.cel` | 地名词表 `英文\t中文`；术语/校对参考，不参与 `tes3ext/mod` 注入 |
-| `terms.json` / `terms.csv` / `terms_td_tr_f.csv` | Paratranz 原始术语 JSON、转换后 CSV、AI 用合并术语表 |
-| `items.lua`、`count.xlsx` | 物品描述参考数据（Nexus 46842）、人工统计表；不参与主流程 |
-| `errors.txt`、`name.txt` | 校验日志/`tes3name.lua` 重定向输出（均不作为正式产物） |
-| `work.eeWorkspace`、`Quicksave - 4.omwsave*`、`test*.omwsave*` | EmEditor 工作区、OpenMW 存档测试样本及解出文本（本地未跟踪文件） |
-| `Cyr_Main/` `Sky_Main/` `TamrielData/` `TamrielRebuilt/` `TamrielRebuiltFactions/` `OAABData/` | 大型 Mod 汉化工作目录（§2.2） |
-| `nexus/` | NexusMods 发布快照：独立 `tes3cn_*.txt/.ext.txt/.esp`、`topics.txt`、`Morrowind.cel`、bat（见 `nexus/README.md`） |
-| `mods/` | 22 个 OpenMW Mod 汉化（多改 `l10n/<ModId>/zh_CN.yaml`）；`PatchForPurists`、`UnofficialMorrowindPatch` 为插件 diff 流程（§6.1） |
-| `OblivionRemastered/` | 湮灭重制版 UE `.locres` 子工程（§6.2） |
-| `Fallout4/`、`Starfield/` | 仅存 `*.ext.txt` 对照（§6.3） |
-| `Textures/` | 中文菜单/按钮 dds 贴图资源 |
-
-根目录 bat 一览（均 `pushd %~dp0` + `pause`）：`dec`（esp→txt）、`trim`（txt→精简覆盖）、`ext`（原+译+topics→ext）、`fix`（ext 标点规范，原地）、`mod`（原+ext→译 txt）、`topic`（`check_topic` 成功后覆盖 txt）、`enc`（txt→esp）。
-
----
-
-## 4. 工具参考
-
-### 4.1 TES3 主流程脚本
-
-| 脚本 / 用法 | 行为与要点 |
-|---|---|
-| `tes3dec.lua <文件> [1252\|gbk\|jis\|utf8] [raw] > out.txt` | 通用解包器，支持 TES3/4/5、Fallout3/NV/4、OpenMW `.omwsave`；按 `stringTags/binaryTags` 判断字符串或 `[HEX]`；编码参数决定如何识别字符串（原版 `1252`、汉化 `gbk`、omwsave `utf8`）。`raw` 输出 `-ACTI`/`{GRUP`/` FIELD "v"`，后续脚本只认 raw；非 raw 带偏移量。`escapeKeys` 白名单处理个别名字中的 0xE9/0xFA 等字节。统计输出到 stderr。 |
-| `tes3trim.lua <in.txt> > <trim.txt>` | 只保留 `reserved` 类（`ACTI…WEAP`、`DIAL INFO GMST SCPT` 等），丢弃 `CELL/LAND/PGRD` 等；不改原文件，需重定向后 `move` 覆盖。 |
-| `check_topic.lua topics.txt [src.txt dst.txt fix.txt] > errors.txt` | 无 `topics.txt` 时自动生成初版映射；存在时校验映射/关键词呼应，不匹配处把 `{译词,...}` 追加到译文行尾写入 `fix.txt`（无错则不生成）。可传单组文件参数；默认处理 Morrowind/Tribunal/Bloodmoon（缺失时尝试 `../` 前缀）。`delete_tags = CELL, LAND, PGRD` 在 fix 时删除这些行。报 `ERROR` 时退出码非 0，bat 不覆盖 txt。规则见 §5.4。 |
-| `tes3ext.lua <原.txt> <译.txt> [topics.txt] <out.ext.txt>` | 生成双语对照；原/译可用 `+` 连接多个 txt。输出名以 `.diff.txt` 结尾进入 diff 模式（只输出差异、不报未匹配警告），用于 Mod/补丁差分。抽取 `NAME→FNAM`、`BOOK FNAM+TEXT`、`CLAS/RACE/BSGN FNAM+DESC`、`GMST.STRV`、`FACT.FNAM/RNAM`、`MGEF/SKIL.DESC`、`INFO.NAME/BNAM` 等；脚本内 `SCTX/BNAM` 用 `extScr` 抽取 `MessageBox/Say/Choice`（键后缀 `m1/s1/c1`）。topics 以 `[中文]=>[英文]` 反向使用；`noTrans` 白名单跳过确认无需翻译项。输出规则见 §5.3。 |
-| `tes3fix.lua <in.txt>` | **原地**规范 `*.ext.txt` 中文标点/空格（全角句读、`%PCxxx` 周围、多余空格等），保留行尾 `{...}` 并只处理正文；GBK 编码脚本；`fixQuot` 当前未启用（直接 `return line`）。打印 `done! (N fixed)`。 |
-| `tes3mod.lua <原.txt> <译.ext.txt> [topics.txt] <out.txt>` | 按 ext 替换 `NAME/FNAM/DESC/TEXT/STRV/RNAM/INFO.NAME/INFO.BNAM/SCTX` 等字段，并在脚本/对话（`AddTopic/MessageBox/Say/Choice`）中做话题/文本替换；topics 以 `[英文]=>[中文]` 正向使用。特殊处理：`CLAS.FNAM` 空值、`FACT.RNAM` 序号、`DIAL.DATA [00]` 行的话题名替换、`modScr` 逐行扫描（保留 `;` 注释）。打印替换计数与 WARN（见 §5.5）。 |
-| `tes3enc.lua <in.txt> <out.esm\|esp>` | 写回二进制，自动回填 `GRUP`/`XXXX` 长度并忽略 `<`/`>` 压缩标记。参数含 `tes3cn` 时报告非 GB2312 字符；`goodGBK` 是「霞鹜文楷 GB」允许的非 GB2312 字符白名单（呣、啰、嘚…），更换字体时维护。输入须为 GBK 字节。 |
-
-### 4.2 辅助/校验/术语工具
-
-**批量与 AI**
-- `tes3ext2.lua`：把 ext 拆成按 tag 的批次文件（`*.FNAM/DESC/SCTX` 等纯文本；`INFO/` 下按话题输出 `.k.txt/.e.txt` 每行一条；`BOOK/` 按书名一文件）并生成 `terms.csv`；多行用 `<n/>` 标记。**GBK 脚本**。
-- `tes3mod2.lua`：把同结构译文文件（行数需一致）按指定 tag 合并回 ext（UTF-8↔本地代码页转换）；参数 `ext 文件 tag 原文.txt 译文.txt`。
-- `openai.lua`：通过 `curl` + Windows FFI 调 OpenAI 兼容接口（默认 `http://127.0.0.1:8080/v1/chat/completions`，即 llama-server）；`luajit openai.lua [settings.lua] in.txt out.txt` 按行批量，自动控制上下文（临时文件 `openai.tmp.json`）。
-- `openai.trans.lua`：翻译预设；硬编码读取当前目录 `terms_td_tr_f.csv` 构建术语树并注入提示词，要求输出 ```` ``` ```` 代码块且行数一致，过滤 `<think>`。修改时同步检查 `filter_lines_in/filter_line_out` 的换行逻辑。
-
-**校验/一致性**
-- `tes3check.lua [minLen=20] [maxLen]`：检查 ext 中相同原文的不同译文，打印到 stdout。
-- `tes3match.lua "英文词" "中文词"`：在 3 个基础 ext 中查找"出现英文但未出现指定译文"的条目。
-- `tes3forbid.lua`：扫描 `topics.txt`、`Morrowind.cel`、基础 ext、`terms.csv`，按 `forbids` 的字符串/函数规则报告禁用译名（改译名规范时维护，**GBK**）。
-- `tes3merge.lua old.txt new.txt patch_from.txt patch_to.txt`：把两个 ext 版本的差异合并进补丁/发布版，冲突仅计数。
-- `tes3name.lua`：从 `NPC_.FNAM` 抽取人名并检查一致性（`fixed` 词表 + 词频），stdout 输出（常用 `> name.txt`）。**GBK**。
-- `tes3quest.lua`：用 ext 任务名翻译覆盖生成 `mods/SkyrimStyleQuest/Scripts/SSQN/qnamelist_cn.lua`。
-- `check_topic2.lua`（ext 中译文含译词而原文缺失对应英文词）、`check_topic3.lua`（统计/筛选 `{...}` 话题标注数量）。`check_topic3.lua` 为 **GBK**。
-
-**地名（`.cel`）与 topic**
-- `tes3ext_cel.lua`：从 raw txt 的 `-CELL/CELL.NAME` 与脚本 `PositionCell` 提取地名，输出 `原文\t原文` 的 `.cel`。
-- `diff_cel.lua A.cel B.cel`：输出 `- / +` 差异。
-- `merge_cel.lua A.cel [B.cel ...] AB.cel`：合并，`ADD/OVERWRITE` 常量控制是否只取 A/覆盖。
-- `trim_cel.lua A.cel [B.cel ...] Z.cel`：从 Z 中删除 A/B 已有条目（原地写 Z）。
-- `merge_topic.lua A.txt [B.txt ...] AB.txt`：合并 topics（冲突报错、保留已有非自身映射、排序输出）；bat 注释有 `merge_topic.lua ..\nexus\topics.txt topics.txt topics_TD.txt` 示例。
-- `update_topic.lua topicA.txt topicB.txt`：用 A 覆盖更新 B（原地写 B）。
-
-**术语与词频**
-- `terms_ext.lua terms.json terms.csv`：Paratranz JSON → 三列 CSV。
-- `terms_split.lua <terms.csv|*.cel> <out.csv>`：拆分 `'s`/逗号列表/`·` 等为细粒度术语（含 `addIgnored/subIgnored` 例外）。**GBK**。
-- `terms_merge.lua <out.csv> <in1.csv> ... [-] ...`：合并去重计数为 `译1[n]|译2[m]` 格式，`-` 后表示 ifAbsent。
-- `words.lua`：读 `../ECDICT/ecdict.csv` 生成 `words.txt`；当前默认调用 `calcWords()` 统计未翻译英文词频输出 `words1.txt`（切换调用 `extWords()`）。
-
-**其他游戏字符串与杂项**
-- `str_dec.lua <STRINGS|ILSTRINGS|DLSTRINGS> <out.txt>`：解包为 `<index> text`（`.strings` 无长度前缀自动识别）。
-- `str_enc.lua <in.txt> <out>`：重新打包为对应字符串文件（重复串去重）。
-- `str_ext.lua <esm.txt> <en前缀> <zh前缀> <out.ext.txt>`：对齐 Skyrim/Fallout4/Starfield 的 `esm txt + *.strings.txt` 生成 ext（`tags` 表定义字段类别，多行 `'''`，缺失 `<NA>`；前缀用 `-` 表示无译文）。
-- `str_mux.lua <input.1.ext.txt> ... <output.mux.ext.txt>`：多列译文合并为混合 ext。
-- `mods/yaml_trans.lua`：用 `"key": "译文"` 对照表（arg1）回填 OpenMW 模板 yaml（arg2）生成 arg3（默认覆盖 arg2）。
-- `mods/PatchForPurists/filterdiff.py` / `sortdiff.py`：解析 `> key` + 原文 + 修正文 diff 文本（UTF-8，仅标准库）。`--prefix` 删除指定前缀条目；`sortdiff.py` 按字符频次绝对差降序输出（产物 `sort.diff.txt` 未跟踪）。
-
----
-
-## 5. 格式、编码与规则（**修改前必读**）
-
-### 5.1 编码与换行
-
-- **GBK(CP936) + CRLF**：所有数据 `.txt`、`*.ext.txt`、`topics*.txt`、`terms*.csv`。原版抽取文本（`Morrowind.txt` 等）为 **Windows-1252**（非 ASCII 用 `$XX` 转义）。
-- `.cel` 为 GBK + LF（`英文\t中文`）；`README.md`、多数 Lua、`OblivionRemastered/ai_prompt.txt` 为 UTF-8。
-- **GBK 编码的 Lua 脚本（含中文字面量，禁止以 UTF-8 重存）**：`check_topic3.lua`、`terms_split.lua`、`tes3ext2.lua`、`tes3fix.lua`、`tes3forbid.lua`、`tes3name.lua`。LuaJIT 对字节透明，但中文字符串比较依赖原字节。
-- 编辑/脚本处理时明确指定编码且不做转换（Python 用 `encoding='gbk'/'utf-8'` + `newline=''`）。
-
-### 5.2 raw `.txt`（`tes3dec` 格式）
-
-```
--ACTI
- NAME "item_id"
- FNAM "显示名称"
--INFO
- INFO.INAM "123$00"
- INFO.NAME "..."
-```
-- 字符串两端 `"`，内部 `"` 写 `""`；不可显示字节写 `$XX`：`$0A` LF、`$0D` CR、`$85` …、`$92` ’、`$93` “、`$94` ”、`$AD` soft hyphen、`$E9` é、`$EF` ï、`$FA` ú、`$$` 表示 `$`；`\r\n` 可原样。
-- 二进制为 `[HEX ...]`；`#` 开头为注释行（`tes3dec` 为 `INFO.SCVR` 条件生成注释说明）。
-- 多行字符串在 ext 中用 `"""..."""`（TES3）或 `'''...'''`（Skyrim/Fallout/Starfield）包裹，内容不得含对应三连引号。
-
-### 5.3 `.ext.txt` 双语对照
-
-```
-> KEY
-English original
-中文翻译 或 ###
-```
-- 块间空行分隔；`###` = 未翻译（沿用原文）；多行/空串用三引号。
-- 键示例：`NPC_.FNAM <name>`、`BOOK.TEXT <name>`、`INFO.NAME <小写对话名或 greeting 0> <INFO.INAM数字ID>`、`SCPT.SCTX <script> m1/s1/c1`、`FACT.RNAM <name> <idx>`；Skyrim/Fallout/Starfield 键含 `<idx>`/`<i idx>`/`<d idx>`；Oblivion 为 `ST_Kind::LOC_XX_...`。
-- **`INFO.INAM` 当前是数字 ID（`$00` 结尾），不是话题文字，禁止翻译**；对话话题在 `DIAL.NAME`（§5.4）。
-- **`{译词1,译词2}` 后缀**：`check_topic` 生成的"译文缺少关键词呼应"待办标注，`tes3fix` 保留并只改正文。**`tes3mod.lua` 不会剥离它**（实测会原样写进 `INFO.NAME`），出 esp 前必须处理并从 ext 译文删除；仓库 ext 中现存数千条属正常待办。
-- `tes3mod2.lua` 拆分/回填用 `<n/>` 作行分隔占位符；`str_mux` 混合格式另有 `<NA>`。
-
-### 5.4 关键词（topic）专题规则
-
-- **定义**：只有 `DIAL` 且 `DIAL.DATA [00]`（Topic）的 `DIAL.NAME`（去尾部 `$00`）是关键词。`DIAL.DATA` 01 Voice / 02 Greeting / 03 Persuasion / 04 Journal **不进入 topics 体系，不要翻译其 `DIAL.NAME`**（否则 `unmatched DIAL.NAME`）。`INFO.INAM` 是数字匹配 ID，不译。
-- **映射文件**：每行 `[英文原词] => [中文译名]`，GBK+CRLF、无 BOM、行尾无多余字符；左侧英文**必须全小写**（脚本用 `lowerGBK` 仅折叠 ASCII，大写会 `undefined topic`）；右侧 ASCII 字母亦保持小写一致。译名内避免 `[ ]`、换行、`$`、`$00`，避免生僻非 GB2312 字符（会显示在 UI）。
-- **严格双向唯一**：同表内左、右两侧都不得重复（`duplicated topic` / `duplicated checkTopic` / `merge_topic` 冲突）。两个英文话题不得译成同一中文名（语义相同也要区分）；重复关键词曾导致任务卡死（提交 `6349b90`）。未翻译话题可写 `[x] => [x]`，但不能缺行。
-- **两种方向**：`tes3ext` 用 `[中文]=>[英文]`（还原 `DIAL.NAME` 以拼 `INFO.NAME` 键）；`tes3mod` 用 `[英文]=>[中文]`（改写 `DIAL.NAME` 与脚本 `AddTopic` 等）。任一环节用旧表都会键不匹配。
-- **全链路同步**：改 `topics*.txt` → `check_topic` 无 `ERROR` → `tes3cn_topic.bat` 覆盖 txt → `check_topic` 重建/`tes3ext` 重建 ext → 同步正文中文话题名与术语表（`terms*.csv`、`.cel`、`tes3forbid.lua`）→ `tes3mod` → `tes3enc`。不要手改 `tes3cn_*.txt` 的 `DIAL.NAME` 却不更新 topics/ext。
-- **子项目表层级**：根 `topics.txt`（基础游戏）；各子项目本地 `topics.txt` + 合并表——`TamrielData/topics_TD.txt`、`TamrielRebuilt/topics_TD_TR.txt`、`Sky_Main/topics_TD_Sky.txt`、`Cyr_Main/topics_TD_Cyr.txt`、`TamrielRebuiltFactions/topics_TD_TR_F.txt`、`OAABData/topics_OD.txt`。合并表由 `merge_topic.lua` 生成；改上游表后需重新合并下游并确认 bat 引用表名。跨表已有不一致（`[1000-drake pledge]` 根表“承诺金”、OAAB 表“押金”），以目标流程所用表为准。
-- **正文呼应**：`check_topic` 扫描 `INFO.NAME` 中出现的 topic，译文须出现对应中文译名，缺失则向 `*.fix.txt` 行尾追加 `{译名,...}`。中文按 GBK 子串匹配（无词边界），译名避免过短/过泛（如“事”“工作”“卫兵”）导致误判；含空格/连字符/撇号的原词（`1000-drake pledge`、`kagrenac's enchantments`）合法。
-- **`AddTopic` 必须可映射**：`check_topic` 对 txt 中 `AddTopic ""xxx""` 查不到映射报 `WARN: not found topic at line`（`;AddTopic""` 注释行除外）；`tes3mod` 改脚本时找不到会报 `not found topic(1/2/3)` 并保留英文，导致中文版指向不存在的话题、破坏任务/话题解锁；发布前应清零此类 WARN。
-- **自检**：`check_topic` 无 `ERROR`/未处理 `TOPIC UNMATCHED`；`tes3mod` 无 `not found topic`/`unmatched translation key`；`tes3enc` 无非预期 GB2312 告警；辅以 `tes3forbid/tes3check/tes3name`。
-
-### 5.5 常见告警与错误
-
-- `check_topic.lua`：`ERROR:`（topics 无效/重复/未定义）中断流程；`WARN: not found topic at line`、`unmatched DIAL.NAME`、stdout 的 `TOPIC UNMATCHED`/`NOT FOUND KEY` 需人工核对。
-- `tes3ext.lua`：`unmatched key`、`unused key`、`duplicated key`、`ERROR: found """ in string`。
-- `tes3mod.lua`：`unmatched translation key`（ext 原文与当前 txt 不一致，常见于 Mod 更新）、`not found translation key`（ext 缺条目）、`not found topic`、`unused key`、`unmatched lines(N)`。
-- `tes3enc.lua`：`chars not in GB2312: [...]`（提示）；`ERROR: invalid header/param/binary at line N`（txt 被破坏/手改错）。
-- `tes3fix.lua`：`ERROR: unknown end/mark`（原文标点组合不在 `trans`）、`unexpected half char`（GBK 半个字符）、`WARN: too many space in translation`。
-- **大量 `WARN` 属正常**，需区分“真缺翻译”和“原文版本变动”；`ERROR:`/`error()` 才会中断。
-
----
-
-## 6. 各子工程说明
-
-### 6.1 TES3 子目录、`nexus/` 与 `mods/`
-
-- **子目录**：结构/流程见 §2.2；其中 `TamrielRebuilt/l10n`、`TamrielData/l10n` 是随 Mod 发布的 OpenMW 多语言 YAML 快照（`en.yaml`、`zh_CN.yaml` 及 `.2608.yaml` 版本）。
-- **`nexus/`**：发布快照。`nexus/README.md` 记录发布顺序（`Morrowind.cel` 去重排序；`tes3cn_*.esp` → dec/trim/topic/ext/fix）。其中的 `.txt/.ext.txt/.esp` 是发布版本，勿与根目录工作文件混淆；bat 位于 `nexus/`，引用 `..\tes3*.lua`，无 enc 脚本。
-- **`mods/`（OpenMW Mod）**：
-  - 多数 Mod 翻译 `l10n/<ModId>/zh_CN.yaml`（部分有 `en.yaml`/`ru.yaml`）；只改 value，保持 key/缩进/引号/`\n` 转义与 `en.yaml` 对应；`yaml_trans.lua` 可批量回填。`DynamicActors` 等为无引号标识符 + 多行拼接，`BetterBars` 等为带引号平铺键。
-  - `PatchForPurists/`、`UnofficialMorrowindPatch/`：插件补丁模式，含 `.esm`、`*.txt/.diff.txt` 与 `tes3cn_dec/diff/trim.bat`。用根目录 `tes3ext.lua "Morrowind.txt+Tribunal.txt+Bloodmoon.txt" <Mod.txt> ../../topics.txt <Mod.diff.txt>` 生成差异（`PatchForPurists` 先 `tes3trim`），翻译 diff 后再构建汉化补丁；配套 `filterdiff.py`/`sortdiff.py`。
-  - 其余 Mod 目录自带 `.omwscripts`、`scripts/`、l10n 及贴图/网格/声音等原 Mod 资源，**不要为汉化擅改资源**。
-  - `QuickLoot` 分支对应该 Mod，但当前 `main` 已含该目录，切换/合并前先看 `git log`。
-
-### 6.2 `OblivionRemastered/`（UE `.locres`）
-
-- 外部工具（非本仓库源码，见脚本注释）：`repak.exe`、`UE4localizationsTool.exe`+`Csv.dll`、`UnrealLocres.exe`、`oo2core_9_win64.dll`；`.pak`、`*_P/`、`oo2core_9_win64.dll` 被 `.gitignore` 忽略。
-- 流程：`Game.en.locres`/`Game.locres` → `UE4localizationsTool export` 得 `*.locres.txt`（`key=value`）→ `luajit tes4ext.lua Game.en.locres.txt Game.locres.txt Game.ext.txt`（键 `ST_Kind::LOC_XX_...`，`<lf>` 转换行，多行 `"""`）。补丁解包：`extract_patch.bat` → `Game.fix.ext.txt`；`extract_patch_tc.bat` → 繁体 `Game.tc.ext.txt`。回写：`make_patch.bat` 用 `UE4localizationsTool import Game.locres.txt` → `Game_NEW.locres` 放入 `zh-Hans_P/.../zh-Hans/Game.locres` → `repak pack zh-Hans_P`（注释保留 UnrealLocres CSV 备选流程）。字体资源见 `make_patch.bat` 注释（`NotoSerifSC-*.ufont`）。
-- `tes4ext.lua` 参数顺序为 `en_txt locres_txt out_ext`（与 `tes3ext` 不同）；`tes4trim.lua` 是**未完成 TODO 骨架**，不可用。
-- `ai_prompt.txt`：英→简中 AI 翻译提示词模板；`misc.txt`：用 `tes3dec` 批量解 Oblivion DLC/补丁 esp 的命令及日志。
-- `Game.ja.locres(.txt)`、`Game.ru.locres(.txt)` 为未跟踪的其他语言参考，勿提交/覆盖。
-
-### 6.3 `Fallout4/`、`Starfield/`
-
-- 仅 `*.ext.txt`（Fallout4+6 DLC+`LondonWorldSpace.ext.txt`；Starfield 单文件），由 `tes3dec`+`str_dec`+`str_ext` 产出（命令见 `str_ext.lua` 顶部注释）；多行 `'''`，缺失 `<NA>`。
-
----
-
-## 7. 修改约束（AI 硬约束清单）
-
-1. **编码**：不得重编码/统一换行；GBK 数据与 §5.1 的 GBK 脚本必须按原字节编辑。
-2. **不要手改二进制**：`.esm/.esp` 只由 `tes3enc`/外部工具生成；`.esp` 默认被忽略，覆盖前确认。
-3. **原地写入风险**：`tes3fix.lua`、`tes3mod2.lua`、`merge_cel.lua`、`trim_cel.lua`、`update_topic.lua`、`terms_merge.lua` 与各 `.bat`（`move /y`）会覆盖文件；未跟踪/忽略产物无法靠 `git checkout` 恢复，改动前先备份或复制到临时目录测试。
-4. **工作目录敏感**：脚本依赖相对路径（`topics.txt`、`tes3cn_*.ext.txt`、`terms_td_tr_f.csv`、`../ECDICT/ecdict.csv`、`mods/SkyrimStyleQuest/...`），必须在数据目录执行；bat 已 `pushd %~dp0`。
-5. **解包参数**：原版 `1252`、汉化 `gbk`、存档 `utf8`；`tes3trim/ext/fix/mod` 只接受 `tes3dec raw` 文本。
-6. **topic 变更**：严格遵循 §5.4 全链路，不单改一处；注意 `{}` 标注不得留在最终 ext 译文（§5.3）。
-7. **译名规范**：同步维护 `topics*.txt`、`*.cel`、`terms*.csv`、`tes3forbid.lua`、`tes3name.lua` 并跑校验脚本。
-8. **区分 WARN/ERROR**：处理策略见 §5.5。
-9. **未跟踪/生成物**：`errors.txt`、`*.esp`、`~$*`、`OblivionRemastered` 的 `pak/_P/dll`、`openai.tmp.json` 已忽略；当前 `git status` 还有本地实验文件（`name.txt`、`tes3cn.txt`、`tes3cn.ext.txt`、`tes3cn_Morrowind1.txt`、`test*.omwsave*`、`Quicksave*`、`work.eeWorkspace`、`OblivionRemastered/Game.{ja,ru}.*`、`PatchForPurists/sort.diff.txt` 等），勿当正式产物；**不要 `git clean -fdx`**。
-10. **大文件/性能**：`TR_Mainland.txt` ~69MB、`tes3cn_TR_Mainland.txt` ~65MB、`Morrowind.txt` ~21MB；全量脚本可能耗时数秒到数分钟，调试先用小样本/副本。
-11. **AI 翻译脚本**：依赖本机 `curl` 与本地 OpenAI 兼容服务，失败报 `callAiFile failed`；`openai.trans.lua` 硬编码 `terms_td_tr_f.csv`，改提示词/解析时同步核对换行与空行逻辑。
-12. **外部资源**：`OblivionRemastered` 工具为他方软件；`mods/` 含原 Mod 版权资源与强制跟踪的 `.esm`，勿擅改或传播。
-13. **平台**：项目假设 Windows（bat、`move /y`、`2>nul`、FFI、zlib1）；bash 下等价命令需自行调整。
-14. **Git**：有双远端与 `QuickLoot` 分支；不 amend/强推已推送历史（除非用户明确要求）。
-
----
-
-## 8. 常用命令速查
+下例在根目录的 **Windows cmd** 中执行，演示单文件合成和检查。先确认示例输出名未被占用。命令中的 `>` 是重定向符，Windows PowerShell 5.1 的 `>` 会转换文本编码，处理原始字节时用 cmd 或批处理。
 
 ```bat
-:: 基础游戏（根目录；实际 .bat 已封装）
-luajit tes3dec.lua Morrowind.esm 1252 raw ^> Morrowind.txt
-luajit tes3trim.lua Morrowind.txt ^> Morrowind.trim.txt ^&^& move /y Morrowind.trim.txt Morrowind.txt
-luajit check_topic.lua topics.txt ^> errors.txt
-luajit tes3ext.lua Morrowind.txt tes3cn_Morrowind.txt topics.txt tes3cn_Morrowind.ext.txt
-luajit tes3fix.lua tes3cn_Morrowind.ext.txt
-luajit tes3mod.lua Morrowind.txt tes3cn_Morrowind.ext.txt topics.txt tes3cn_Morrowind.txt
-luajit tes3enc.lua tes3cn_Morrowind.txt tes3cn_Morrowind.esp
-
-:: 子目录示例（TamrielData）
-cd TamrielData
-..\luajit ..\check_topic.lua topics_TD.txt Tamriel_Data.txt tes3cn_Tamriel_Data.txt tes3cn_Tamriel_Data.fix.txt ^> errors.txt
-..\luajit ..\tes3ext.lua Tamriel_Data.txt tes3cn_Tamriel_Data.txt topics_TD.txt tes3cn_Tamriel_Data.ext.txt
-..\luajit ..\tes3mod.lua Tamriel_Data.txt tes3cn_Tamriel_Data.ext.txt topics_TD.txt tes3cn_Tamriel_Data.txt
-..\luajit ..\tes3enc.lua tes3cn_Tamriel_Data.txt tes3cn_Tamriel_Data.esp
-
-:: 拆分批次 / 合并回 ext
-luajit tes3ext2.lua tes3cn_Morrowind.ext.txt ~$ext2
-luajit tes3mod2.lua tes3cn_Morrowind.ext.txt ACTI.FNAM ~$ext2\ACTI.FNAM.txt ~$ext2\ACTI.FNAM.c.txt
-
-:: 校验 / 术语 / AI
-luajit tes3check.lua 20
-luajit tes3forbid.lua
-luajit tes3name.lua ^> name.txt
-luajit tes3match.lua "Dwemer" "锻莫"
-luajit terms_ext.lua terms.json terms.csv
-luajit terms_split.lua terms.csv terms_split.csv
-luajit terms_merge.lua terms.csv part1.csv part2.csv - terms.csv
-luajit openai.lua openai.trans.lua input.txt output.txt
+luajit tes3mod.lua Morrowind.txt tes3cn_Morrowind.ext.txt topics.txt tes3cn_Morrowind.review.txt
+luajit check_topic.lua topics.txt Morrowind.txt tes3cn_Morrowind.review.txt tes3cn_Morrowind.review.fix.txt > review.log
 ```
 
-> cmd 中 `^>`/`^&` 为转义写法；bash 直接用 `>`、`&&`。
+单文件适合定位问题。基础三部曲共享话题，核对差异并将改动合入正式工作文本后，用 `luajit check_topic.lua topics.txt > errors.txt` 一起检查三组文件。此命令不读上例的 `.review.txt`。打包命令为 `luajit tes3enc.lua 输入文本 输出插件`，若本轮没有生成修正版，使用已核对的中文工作文本。
+
+### 从插件初始化或更新
+
+- `tes3dec.lua` 解包须带 `raw`。英文原版用 `1252 raw`，汉化插件用 `gbk raw`。需要地名时先在完整文本上运行 `tes3ext_cel.lua` 提取 `CELL.NAME` 和 `PositionCell`，再用 `tes3trim.lua` 精简。精简会丢弃 `CELL/LAND/PGRD` 等记录，保留完整原文以备核对。
+- 重新导出 `Morrowind.txt` 时按 README 修正 `Give her the land deed` 后接选项 `1` 的引号。库中该行已修正，另有选项 `3` 的同名文本。
+- 首次建表时，给 `check_topic.lua` 一个**尚不存在的新表名**，按顺序传入英文文本、已有中文文本和修正输出名。没有译本时两份输入都用英文文本。脚本会用首条 `INFO.INAM` 辅助推断对应关系，输出候选表后立即返回。核对缺失或多个候选项，保留已有人工译名，不要删除旧表。
+- 用 `tes3ext.lua 原文.txt 工作文本.txt 话题表.txt 新对照.ext.txt` 抽取对照。无译本时同样用两份英文输入。更新 Mod 时先比较新旧键、原文和译文，尤其留意脚本选项序号变化。`tes3merge.lua 旧对照 新对照 待更新对照 输出对照` 可按键迁移译文差异，冲突保留待更新版本并计数。
+
+根目录 `tes3cn_*.bat` 一次处理三部曲。`dec` 和 `trim` 默认处理中文文本，`enc` 输出 `.enc.esp`，`dec` 读取的是 `.esp`，回读时核对文件名。大型 Mod 的 `enc` 直接输出 `.esp`。批处理用 `pushd %~dp0` 定位，手动调用时进入数据目录，子目录通常用 `..\luajit ..\脚本.lua`。`OAABData/` 已有原文和对照，需先用 `mod` 生成中文工作文本，才能据此检查或反向抽取。
+
+## 3. 对话关键词（topic）
+
+### 先分清名称、ID 和正文
+
+以根目录的 `ash statue` 为例，以下几处属于同一个话题。
+
+| 位置 | 实际内容与用途 |
+|---|---|
+| `Morrowind.txt` | `DIAL.NAME "ash statue$00"` 后接 `DIAL.DATA [00]`，定义话题 |
+| `topics.txt` | `[ash statue] => [灰烬雕像]`，去掉末尾 `$00`，表内英文小写 |
+| `tes3cn_Morrowind.ext.txt` | `> INFO.NAME ash statue 1430113310772418621`，沿用英文对话名和 `INFO.INAM` 数字 ID，仅翻译下方正文 |
+| `tes3cn_Morrowind.txt` | `DIAL.NAME "灰烬雕像$00"`，`INFO.INAM` 保持原值。脚本里的 `AddTopic ""Ash Statue""` 也应变成 `AddTopic ""灰烬雕像""` |
+
+**只有 `DIAL.DATA [00]` 定义 topic。** `[01]` Voice、`[02]` Greeting、`[03]` Persuasion、`[04]` Journal 的 `DIAL.NAME` 保持原样。其下可翻译的 `INFO.NAME` 正文照常处理。`INFO.INAM` 是匹配 ID，不翻译，也不能只凭它跨话题匹配。
+
+- **词表格式**为每行一组 `[英文] => [译名]`，无 BOM、空行或行尾注释。两侧 ASCII 字母小写，保留原词中的连字符和撇号。左列和右列各自唯一。暂不翻译可用 `[x] => [x]`，不要让两个话题共用一个译名。重复关键词曾导致任务卡死，见提交 `6349b90`。
+- **OpenMW 匹配时保留首尾空格**。自动发现话题和对话高亮都使用 `KeywordSearch`，默认按 `DIAL.NAME` 匹配正文，忽略 ASCII 大小写，不做 trim。`AddTopic` 直接按话题 ID 查找，首尾空格也必须一致。
+- **英文原词保留空格，中文译名去掉首尾空格**。例如 `[telvanni mouths ] => [泰瓦尼的发言人]`，左侧 `]` 前的空格来自原版，词表和对照键中都要保留。合成时 `DIAL.NAME` 和 `AddTopic` 都按右侧译名写入。若中文译名也带尾空格，就匹配不到“泰瓦尼的发言人。”中的关键词。
+- **抽取与合成方向相反**。`tes3ext.lua` 用译名反查英文名，构造 `INFO.NAME`、`INFO.BNAM` 等键。`tes3mod.lua` 用英文查译名，替换 `[00]` 的 `DIAL.NAME` 及 `SCPT.SCTX`、`INFO.BNAM` 中的 `AddTopic`。两者省略表参数时读当前目录的 `topics.txt`。正文仍取自对照，改词表不会自动替换句子里的旧译名。
+- **改名顺序**。需要从旧工作文本提取译文时，先用旧表提取。再改本地表、核对合并表，按上下文修改对照里引用此话题的正文。用新表运行 `mod`，在新工作文本上运行 `check_topic`。直接拿新表检查旧译本可能报 `undefined check topic`。抽查话题定义、正文和脚本引用三处是否一致。
+
+### 选对话题表
+
+根目录和 `nexus/` 各读本目录的 `topics.txt`。下表中的 Mod 也各有本地 `topics.txt`，但 `ext`、`mod`、`topic` 实际使用第三列。第四列来自 `tes3cn_topic.bat` 的合并示例，**这些命令是注释，不会自动运行**。
+
+| 目录 | 原文文件名 | 实际使用表 | 与本地表合并的上游 |
+|---|---|---|---|
+| `TamrielData/` | `Tamriel_Data.txt` | `topics_TD.txt` | `nexus/topics.txt` |
+| `TamrielRebuilt/` | `TR_Mainland.txt` | `topics_TD_TR.txt` | `TamrielData/topics_TD.txt` |
+| `TamrielRebuiltFactions/` | `TR_Factions.txt` | `topics_TD_TR_F.txt` | `TamrielRebuilt/topics_TD_TR.txt` |
+| `Sky_Main/` | `Sky_Main.txt` | `topics_TD_Sky.txt` | `TamrielData/topics_TD.txt` |
+| `Cyr_Main/` | `Cyr_Main.txt` | `topics_TD_Cyr.txt` | `TamrielData/topics_TD.txt` |
+| `OAABData/` | `OAAB_Data.txt` | `topics_OD.txt` | 批处理未给出合并来源，核对现表 |
+
+改上游时沿依赖关系检查受影响的下游。`merge_topic.lua 上游表 本地表 新表` 优先采用已有译名，译名冲突时打印 `ERROR` 并跳过写出，**仍可能返回 0**。先输出到新路径，确认出现 `saving` 并比较差异。`update_topic.lua A B` 只用 A 更新 B 中已有的同名项，原地覆盖 B。
+
+合并前要检查括号内的空格。例如 `sea of ghosts` 在 `nexus/topics.txt` 的译名前有一个空格，与 `TamrielData/topics.txt` 的 `幽魂之海` 直接合并会冲突。需要处理这类冲突时，在副本中调整合并输入，保留 Nexus 版原表。
+
+### 读懂 `check_topic.lua`
+
+检查对象是原文和中文工作文本。脚本按 `INFO.INAM @ DIAL.NAME` 配对，从本次加载的原、译文本各自建立话题集合，再比较正文命中。合并表里有某词，不代表这次单文件检查会扫描到它。脚本跳过 Voice 正文，对首条带 `INFO.QSTN [01]` 标记的任务名也有特殊处理。
+
+| 输出 | 判断与处理 |
+|---|---|
+| `ERROR: invalid topic file`、`duplicated topic/checkTopic`、`undefined topic/check topic` | 分别检查行格式、左/右列重复、原/译文本中的话题是否有映射。表中可以有当前插件没用到的词。这些错误会中止检查 |
+| `NOT FOUND KEY` | 按 ID 和对话名核对两侧记录、版本及表。根目录的 `11111 test journal` 为 `[04]`，但表中也有同名映射，脚本优先查表，导致两条测试日志按中文名查找失败。不要据此改日志 ID |
+| `TOPIC UNMATCHED` | 找到了记录，但英文正文命中的话题在译文中未匹配。查原句、对应译名和上下文，注意短词、词形、重叠和误匹配。尽量把准确译名自然写入正文 |
+| `WARN: not found topic at line` 或 `tes3mod` 的 `not found topic(1/2/3)` | 检查拼写、依赖和用表。`(1)/(2)` 是带引号或不带引号的 `AddTopic`，`(3)` 是话题定义。合成可能保留英文。检查器能识别表中任一侧，未报警也要核对合成结果 |
+| `CHECK DONE (n1 + n2 errors)` | 两项依次为缺键和正文未匹配数。详情写到标准输出，进度、警告和汇总主要写到标准错误。退出码为 0 也可能有这两类问题，`fixed 0 texts` 只表示本次计数的修正没有变化 |
+
+**花括号里的补词会进入插件。** 检查时先忽略旧的尾缀 `{词一,词二}`，按正文仍缺的译词重新生成。`tes3fix.lua` 保留尾缀，`tes3mod.lua` 不会剥离它，按 README 直接编码修正版也会保留它。工作稿中已有大量补词，不要批量删除。整理最终对照时，逐条把必要的关键词融入正文，确认误匹配项，清除已处理的尾缀并复查。
+
+**不要盲目移动修正文件。** 只有对应文件存在待写修正时才生成 `.fix.txt`，单有缺键不保证写出。写出时还会过滤 `CELL/LAND/PGRD` 等行。`tes3cn_topic.bat` 仅看退出码就尝试 `move /y`，可能找不到文件或误用旧文件。先确认是本轮输出并比较差异，采纳后把需要保留的改动同步回对照，避免下次 `mod` 覆盖。
+
+## 4. 格式与验证
+
+`.gitattributes` 用 `* -text` 禁用 Git 换行转换。按目标文件的实际字节编辑，禁止整库统一编码或换行。
+
+| 文件 | 编码与格式 |
+|---|---|
+| TES3 中文工作文本、对照、话题表 | 通常为 GBK（CP936）+ CRLF。原版插件按 Windows-1252 解读。raw 中可能有无法按 GBK 严格解码的字节，遇到时按字节局部修改，不用替换字符重存 |
+| `*.cel`、根目录 `terms*.csv` | 现有中文表为 GBK + LF。地名表用制表符分列，供术语参考，`mod` 不直接读取 |
+| Lua 和 Markdown | 本文和根 README 为 UTF-8 + LF。`check_topic3.lua`、`terms_split.lua`、`tes3ext2.lua`、`tes3fix.lua`、`tes3forbid.lua`、`tes3name.lua` 含 GBK 字面量，保持 GBK + LF |
+| OpenMW YAML、其他游戏文本 | 分别核对。YAML 有 LF 和 CRLF 两种。`Fallout4/`、`Starfield/` 对照为 UTF-8 + LF，`OblivionRemastered/` 的 UTF-8 对照中存在混合换行 |
+
+- **raw** 用 `-记录名` 和带前导空格的 `记录名.字段名`。字符串外加 `"`，内部 `"` 写成 `""`。保留 `$00`、`$XX` 字节转义和 `$$` 字面美元符号，二进制字段保持 `[HEX ...]`。转义表见 README。
+- **TES3 对照**每块依次为 `> 键`、原文、译文，块间空行。空串或多行用 `"""` 包裹，内容不能有连续三个双引号。保留变量、格式符、书籍标记和脚本参数。`m1/s1/c1` 分别是 `MessageBox/Say/Choice` 的文本序号。
+- **检查合成结果**。`unmatched translation key` 表示键相同、原文已变，脚本仍会写入旧译文。`not found translation key` 也可能来自 `###`。对 `unused key`、`duplicated key`、`unmatched lines` 查看上下文并和改动前比较。`tes3enc.lua` 在输入路径含 `tes3cn` 时会提示部分非 GB2312 字符，结合 `goodGBK` 和目标字体核对。
+- **验证改动**。仓库没有统一测试入口。先用副本或新输出名试跑，比较变更前后的键、译文、告警和字节差异。涉及转换脚本时可用 `mod → ext` 往返核对，涉及打包时用 `enc → dec gbk raw` 回读。提交前检查 `git diff --stat` 和目标文件的实际差异。
+
+## 5. 其他入口
+
+- **校对**。`check_topic2.lua 话题表 对照` 反查译文出现而原文未命中的话题，`check_topic3.lua 对照 3` 筛选含多个补词的行。`tes3check.lua`、`tes3match.lua`、`tes3forbid.lua`、`tes3name.lua` 分别查同文异译、指定词对、禁用译名和人名，默认针对基础游戏。改译名时按涉及范围核对术语表、地名表和校验规则。
+- **批量翻译**。`tes3ext2.lua` 拆分对照，事先建好输出目录及 `BOOK/`、`INFO/`。`openai.lua` 配合 `openai.trans.lua` 按文件名选择提示词，读取当前目录 `terms_td_tr_f.csv`，默认连接本机兼容服务。`tes3mod2.lua 对照 标签 原文批次 译文批次` 按行配对后按原文回填，译文按 UTF-8 转本地代码页，保留行序及 `<n/>`。它会原地改对照，同一原文的不同语境要人工复核。
+- **术语**。`terms_ext.lua`、`terms_split.lua`、`terms_merge.lua` 用于抽取、拆分和合并。`terms_merge.lua` 的**第一个参数是输出**，读取输入前就打开写入，不能与输入同名。地名另有 `diff_cel.lua`、`merge_cel.lua`、`trim_cel.lua`，后者改写最后一个文件。
+- **OpenMW**。`mods/` 及 Tamriel Data、Tamriel Rebuilt 的 `l10n/` 优先对照同版本 `en.yaml`，只改 `zh_CN.yaml` 的值，保留键内空格、缩进、占位符和转义。`mods/yaml_trans.lua` 只适合双引号平铺键，省略第三个参数会覆盖模板。`tes3quest.lua` 会重写 SkyrimStyleQuest 的中文任务名表。
+- **插件差异**。`mods/PatchForPurists/`、`mods/UnofficialMorrowindPatch/` 参考各自的 `tes3cn_diff.bat`。`tes3ext.lua` 可用 `+` 连接三部曲原文，输出名以 `.diff.txt` 结尾时进入差异模式。这里对照的是原版和补丁。
+- **其他游戏**。`OblivionRemastered/tes4ext.lua` 从两份 `.locres.txt` 生成对照，`make_patch.bat` 实际导入 `Game.locres.txt` 后用 `repak` 打包。Skyrim、Fallout 4、Starfield 的独立字符串表见 `str_ext.lua` 文件头，配合 `str_dec.lua`、`str_enc.lua`、`str_mux.lua`，多行使用 `'''`。

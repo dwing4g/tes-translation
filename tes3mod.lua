@@ -47,6 +47,15 @@ for line in io.lines(#arg > 3 and arg[3] or "topics.txt") do
 	end
 end
 
+local function translateTopic(s, kind, lineId)
+	local t = topics[lowerGBK(s)]
+	if t then
+		return t
+	end
+	warn("not found topic(", kind, ") '", s, "' at line ", lineId, " in '", arg[1], "'")
+	return s
+end
+
 local function readStr(line, isFirst)
 	local s
 	if isFirst then
@@ -192,24 +201,12 @@ local function modScr(line, p, lineId)
 			local first = true
 			str = str:gsub('"(.-)"', function(s)
 				first = false
-				local t = topics[lowerGBK(s)]
-				if t then
-					s = t
-				else
-					warn("not found topic(1) '", s, "' at line ", lineId, " in '", arg[1], "'")
-				end
-				return '"' .. s .. '"'
+				return '"' .. translateTopic(s, 1, lineId) .. '"'
 			end)
 			if first and not str:find '"' then
 				str = str:gsub('(%S+)', function(s)
 					s = s:gsub("%$00.*$", "")
-					local t = topics[lowerGBK(s)]
-					if t then
-						s = t
-					else
-						warn("not found topic(2) '", s, "' at line ", lineId, " in '", arg[1], "'")
-					end
-					return '"' .. s .. '"'
+					return '"' .. translateTopic(s, 2, lineId) .. '"'
 				end)
 			end
 			return pre .. str
@@ -375,13 +372,7 @@ for line in io.lines(arg[1]) do
 		elseif tag == "DIAL.DATA" then
 			if line:find "%[00%]" then
 				dl = dl:gsub('"(.-)([%$"])', function(s, e)
-					local t = topics[lowerGBK(s)]
-					if t then
-						s = t
-					else
-						warn("not found topic(3) '", s, "' at line ", i, " in '", arg[1], "'")
-					end
-					return '"' .. s .. e
+					return '"' .. translateTopic(s, 3, i) .. e
 				end)
 			end
 			line = dl .. "\r\n" .. line
